@@ -107,7 +107,7 @@ const DAYS=[
 {t:'第 5 站',h:'维多利亚州立图书馆',p:'地图 5'},
 {t:'第 6 站',h:'QV',p:'地图 6。Swanston St 和 Lonsdale St 路口的商场'},
 {t:'最后',h:'回到酒店'}]},
-{d:'12/29',g:PIC,c:'出了免费电车区，每人 A$2.85，三人 A$8.55，元旦前半价。维妈到酒店在免费区内',w:'周二',h:'Uni Melb，Carlton Gardens，Fitzroy，维妈',n:'最高约 40°C，有大风。户外都排在上午，约 13:30 回酒店。电车按周六班次开，时间是估算，出门前看 PTV App。',l:[
+{d:'12/29',g:PIC,c:'出了免费电车区，每人 A$2.85，三人 A$8.55，元旦前半价。维妈到酒店在免费区内',w:'周二',h:'Uni Melb，Carlton Gardens，Fitzroy，维妈',n:'最高约 41°C，有大风。户外都排在上午，约 13:30 回酒店。电车按周六班次开，时间是估算，出门前看 PTV App。',l:[
 {t:'9:00',h:'从酒店出发，坐 19 路去墨尔本大学',p:'走约 4 分钟到 Elizabeth St 和 La Trobe St 路口，坐往北的 19 路，在 Parkville Station 旁的 Grattan St 一带下车，含等车约 20 分钟。要刷 myki'},
 {t:'约 9:20',h:'墨尔本大学',p:'地图 1。从西边进，经 Old Quad，从东边 Swanston St 出，约 35 分钟。学校放假，楼里多半不开，看外观'},
 {t:'约 10:00',h:'坐电车去 Carlton Gardens',p:'在 Melbourne University 总站坐任意一路南行电车，到 La Trobe St 换往东的 30 路，在 10 号站 Nicholson St 和 Victoria Pde 路口下，约 20 分钟'},
@@ -185,7 +185,9 @@ const md=k=>+k.slice(5,7)+' 月 '+ +k.slice(8)+' 日';
 function wx(){const e=$('wx'),k=WK[day],W=WX&&WX.days[k];e.hidden=!W||k<today();if(e.hidden)return;const far=(Date.parse(k)-Date.parse(W.updated||WX.updated))/864e5>7;e.innerHTML=`<svg viewBox="0 0 24 24" aria-hidden="true">${WI[W.icon]||WI.c}</svg><p class="t">${W.low}–${W.high}°C</p><div class="tx"><p><b>${W.text}，降雨概率 ${W.rain}</b></p><p class="sub">${W.tip}</p></div><p class="src">${md(k)}市区天气，${md(W.updated||WX.updated)}更新${far?'。离得远，只供参考':''}</p>`}
 const WI={s:'<circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.4 1.4M17.6 17.6 19 19M19 5l-1.4 1.4M6.4 17.6 5 19"/>',c:'<path d="M7 19a4.5 4.5 0 0 1-.5-9 6 6 0 0 1 11.4 1.6A3.8 3.8 0 0 1 17.5 19z"/>'};
 WI.p='<path d="M9 3v1.5M3.5 8.5H5M5 4.6l1 1M13.2 4.6l-1 1M5.8 10.5a3.6 3.6 0 0 1 6.3-3.2"/><path d="M8.5 20a3.8 3.8 0 0 1-.4-7.6 5 5 0 0 1 9.5 1.3A3.2 3.2 0 0 1 17.5 20z"/>';WI.r='<path d="M7 15a4.5 4.5 0 0 1-.5-9 6 6 0 0 1 11.4 1.6A3.8 3.8 0 0 1 17.5 15zM8 18.5 7 21M12.5 18.5l-1 2.500M17 18.500 16 21"/>';
-let day=0,onDay=()=>{};
+// 默认打开墨尔本当天；不在行程日期内就看第一天
+const dayNow=()=>Math.max(0,WK.indexOf(today()));
+let day=dayNow(),onDay=()=>{};
 function tabs(f){$('tabs').innerHTML=DAYS.map((x,i)=>`<button type="button" role="tab" id="t${i}" data-d="${i}" aria-controls="day" aria-selected="${i==day}" tabindex="${i==day?0:-1}">${x.d}<small>${x.w}</small></button>`).join('');
  const x=DAYS[day];$('day').setAttribute('aria-labelledby','t'+day);$('day').innerHTML=`<h3>${x.d} ${x.w}，${x.h}</h3>${x.n?`<p class="note">${x.n}</p>`:''}${x.g?`<figure class="pic">${x.g}</figure>`:''}<ol>${x.l.map(y=>`<li class="e${y.o?' open':''}${/^三人.*饭/.test(y.h)?' eat':''}"><time>${y.t}</time><div><b>${y.h}${vt(y.v)}${y.r?`<i class="tg${y.r=='要预约'?' on':''}">${y.r}</i>`:''}</b>${y.p?`<span class="sub">${y.p}</span>`:''}${bk(y.b)}${y.m?y.m.map(order).join(''):''}</div></li>`).join('')}</ol><p class="fare"><b>当天交通费</b><span>${x.c}</span></p>`;if(f){$('t'+day).focus({preventScroll:true});onDay()}}
 $('tabs').addEventListener('click',v=>{const b=v.target.closest('button');if(b){day=+b.dataset.d;tabs(1)}});
@@ -312,6 +314,7 @@ box.addEventListener('wheel',v=>{if(v.target.closest('#info'))return;const d=v.d
 cv.addEventListener('dblclick',v=>zoom(z+1,...at(v)));
 const i0=V=>V.length>1?'day':V[0][0];
 onDay=()=>{wx();const V=VW(day);view=(V.find(v=>v[0]=='day')||V[0])[0];$('tt').textContent=DAYS[day].d+' Timetable';$('mt').textContent=DAYS[day].d+' 路线图'+(view=='city'?'，地点定了再画':'');document.querySelector('.views').innerHTML=V.length>1?V.map(v=>`<button type="button" data-v="${v[0]}">${v[1]}</button>`).join(''):'';show(null);if(w)fit()};onDay();
+let seen=today();document.addEventListener('visibilitychange',()=>{if(!document.hidden&&today()!=seen){seen=today();day=dayNow();tabs();onDay()}});
 let first=1;const ro=new ResizeObserver(()=>{w=cv.clientWidth;h=cv.clientHeight;first?(first=0,fit()):req()});ro.observe(cv);
 matchMedia('(prefers-color-scheme:dark)').addEventListener('change',req);const mo=new MutationObserver(req);mo.observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
 }
