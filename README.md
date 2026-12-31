@@ -9,6 +9,7 @@
 - [墨尔本跨年行程](melbourne-nye-trip/)
 - [墨尔本午晚餐行程](melbourne-lunch-dinner-plan/)
 - [墨尔本跨年酒店对比](melbourne-nye-hotels/)
+- [墨尔本跨年烟花推测地图](melbourne-nye-fireworks-map/)
 - [墨尔本美食清单](melbourne-food-guide/)
 - [墨尔本吃饭地图](melbourne-eating-map/)
 - [墨尔本男士理发比价](melbourne-mens-haircut-prices/)
@@ -28,6 +29,7 @@
 ## 表格
 
 - [伯克希尔哈撒韦 持仓占比 长期表（2000–2026）](sheets/berkshire-holdings-2000-2026.xlsx)：导出文件不含图表
+- [MEB Module 4 成绩构成与计算表](sheets/meb-module-4-grades.xlsx)
 - [全球城市犯罪指数对比 2026](sheets/city-crime-index-2026.xlsx)
 - [墨尔本公共安全事件（累计记录）](sheets/melbourne-safety-log.xlsx)
 - [墨尔本公共安全事件（近60天）2026-12-14](sheets/melbourne-safety-60-days-2026-12-14.xlsx)
