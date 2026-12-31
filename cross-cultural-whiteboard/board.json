@@ -1,0 +1,524 @@
+{
+  "meta": {
+    "order": [
+      "e5",
+      "e9",
+      "e14",
+      "e19",
+      "e32",
+      "e33",
+      "e1",
+      "e2",
+      "e3",
+      "e4",
+      "e6",
+      "e7",
+      "e8",
+      "e10",
+      "e11",
+      "e12",
+      "e13",
+      "e15",
+      "e16",
+      "e17",
+      "e18",
+      "e20",
+      "e21",
+      "e22",
+      "e23",
+      "e24",
+      "e25",
+      "e26",
+      "e27",
+      "e28",
+      "e29",
+      "e30",
+      "e31",
+      "e34",
+      "e35",
+      "e36",
+      "e37",
+      "e38",
+      "e39",
+      "e40",
+      "e41",
+      "e42",
+      "e43",
+      "e44",
+      "e45",
+      "e47"
+    ],
+    "title": "Cross-cultural barriers｜Tutorial Discussion 思路图",
+    "v": 1
+  },
+  "elements": {
+    "e1": {
+      "color": "blue",
+      "h": 80,
+      "kind": "rounded",
+      "size": "large",
+      "text": "**1 · Shira 开头**",
+      "type": "shape",
+      "w": 300,
+      "x": -80,
+      "y": 0
+    },
+    "e10": {
+      "color": "pink",
+      "h": 300,
+      "kind": "rounded",
+      "size": "body",
+      "text": "**Stereotyping 刻板印象**\nA form of categorisation that organises experience and guides behaviour toward ethnic and national groups. It describes a group norm, never an individual.\nIt is neutral and natural; it becomes a barrier when it is unconscious, evaluative, inaccurate, applied to the wrong person, or not updated.",
+      "textAlign": "left",
+      "type": "shape",
+      "w": 516,
+      "x": 650,
+      "y": 230
+    },
+    "e11": {
+      "color": "pink",
+      "h": 300,
+      "kind": "rounded",
+      "size": "body",
+      "text": "**Misperception 误感知**\nSeeing a situation inaccurately, because culture filters what we notice: we miss what exists and “see” what doesn’t.\nTest: did he **notice** the other person’s signals?",
+      "textAlign": "left",
+      "type": "shape",
+      "w": 516,
+      "x": 1190,
+      "y": 230
+    },
+    "e12": {
+      "color": "pink",
+      "h": 300,
+      "kind": "rounded",
+      "size": "body",
+      "text": "**Misinterpretation 误解读**\nGiving the wrong meaning to what is observed, by applying our own cultural assumptions (often projected similarity: assuming others think and act like us).\nTest: he **saw** the signal, but read it the wrong way?",
+      "textAlign": "left",
+      "type": "shape",
+      "w": 516,
+      "x": 650,
+      "y": 554
+    },
+    "e13": {
+      "color": "pink",
+      "h": 300,
+      "kind": "rounded",
+      "size": "body",
+      "text": "**Misevaluation 误评判**\nJudging someone or something as good or bad, using our own culture to decide the “right” way (self-reference criterion: what is like us is normal and good; what differs is bad).\nTest: are there value judgements like “rude” or “lazy”?",
+      "textAlign": "left",
+      "type": "shape",
+      "w": 516,
+      "x": 1190,
+      "y": 554
+    },
+    "e14": {
+      "h": 968,
+      "text": "",
+      "type": "container",
+      "w": 1460,
+      "x": 300,
+      "y": 962
+    },
+    "e15": {
+      "color": "gray",
+      "h": 80,
+      "kind": "rounded",
+      "size": "body",
+      "text": "**他的判断合理吗？**",
+      "type": "shape",
+      "w": 220,
+      "x": 340,
+      "y": 1052
+    },
+    "e16": {
+      "color": "gray",
+      "h": 80,
+      "kind": "rounded",
+      "size": "body",
+      "text": "Dif Cultural B.g. + Stereotyping ⇒ **有合理性**",
+      "textAlign": "left",
+      "type": "shape",
+      "w": 480,
+      "x": 640,
+      "y": 1002
+    },
+    "e17": {
+      "color": "gray",
+      "h": 80,
+      "kind": "rounded",
+      "size": "body",
+      "text": "没做到下方 Recommends ⇒ **不应该**",
+      "textAlign": "left",
+      "type": "shape",
+      "w": 480,
+      "x": 640,
+      "y": 1106
+    },
+    "e18": {
+      "color": "gray",
+      "h": 150,
+      "kind": "rounded",
+      "size": "body",
+      "text": "Stereotype 本身：\n- consciously held（Natural）\n- neutral\n- need to be modified → 见 ⑦",
+      "textAlign": "left",
+      "type": "shape",
+      "w": 520,
+      "x": 1184,
+      "y": 982
+    },
+    "e19": {
+      "h": 576,
+      "text": "",
+      "type": "container",
+      "w": 1396,
+      "x": 340,
+      "y": 1330
+    },
+    "e2": {
+      "color": "blue",
+      "h": 80,
+      "kind": "rounded",
+      "size": "large",
+      "text": "**2 · Personal State**",
+      "type": "shape",
+      "w": 300,
+      "x": -80,
+      "y": 390
+    },
+    "e20": {
+      "size": "small",
+      "text": "→ 修正 Misperception",
+      "type": "text",
+      "x": 364,
+      "y": 1354
+    },
+    "e21": {
+      "size": "small",
+      "text": "→ 修正 Misinterpretation",
+      "type": "text",
+      "x": 703,
+      "y": 1354
+    },
+    "e22": {
+      "size": "small",
+      "text": "→ 修正 Misevaluation",
+      "type": "text",
+      "x": 1042,
+      "y": 1354
+    },
+    "e23": {
+      "size": "small",
+      "text": "→ 修正 Stereotyping",
+      "type": "text",
+      "x": 1381,
+      "y": 1354
+    },
+    "e24": {
+      "color": "green",
+      "h": 150,
+      "kind": "rounded",
+      "size": "body",
+      "text": "**① Assume Difference**\n先假设“对方和我不一样”，直到证明相似，才会去留意没预料到的信号",
+      "textAlign": "left",
+      "type": "shape",
+      "w": 315,
+      "x": 364,
+      "y": 1386
+    },
+    "e25": {
+      "color": "green",
+      "h": 150,
+      "kind": "rounded",
+      "size": "body",
+      "text": "**② Describe first**\n先描述实际说了、做了什么，再谈含义；用多种渠道沟通，避免漏掉信号",
+      "textAlign": "left",
+      "type": "shape",
+      "w": 315,
+      "x": 364,
+      "y": 1560
+    },
+    "e26": {
+      "color": "green",
+      "h": 150,
+      "kind": "rounded",
+      "size": "body",
+      "text": "**③ Role reversal**\n想象对方的背景、教育和目标，从他的角度看问题",
+      "textAlign": "left",
+      "type": "shape",
+      "w": 315,
+      "x": 703,
+      "y": 1386
+    },
+    "e27": {
+      "color": "green",
+      "h": 150,
+      "kind": "rounded",
+      "size": "body",
+      "text": "**④ Converging Meanings**\n把自己的解释当作假设，和他人核实；让对方复述，而不只问“懂了吗”",
+      "textAlign": "left",
+      "type": "shape",
+      "w": 315,
+      "x": 703,
+      "y": 1560
+    },
+    "e28": {
+      "color": "green",
+      "h": 150,
+      "kind": "rounded",
+      "size": "body",
+      "text": "**⑤ Delay Judgement**\n从双方文化的角度都看过之后，再下结论",
+      "textAlign": "left",
+      "type": "shape",
+      "w": 315,
+      "x": 1042,
+      "y": 1386
+    },
+    "e29": {
+      "color": "green",
+      "h": 150,
+      "kind": "rounded",
+      "size": "body",
+      "text": "**⑥ Respect Difference**\n“不同 ≠ 错”；可以理解、尊重对方观点，但不必照做",
+      "textAlign": "left",
+      "type": "shape",
+      "w": 315,
+      "x": 1042,
+      "y": 1560
+    },
+    "e3": {
+      "color": "blue",
+      "h": 80,
+      "kind": "rounded",
+      "size": "large",
+      "text": "**3 · Freestyle**",
+      "type": "shape",
+      "w": 300,
+      "x": -80,
+      "y": 1400
+    },
+    "e30": {
+      "color": "green",
+      "h": 324,
+      "kind": "rounded",
+      "size": "body",
+      "text": "**⑦ Stereotype 要不断修正**\n有用的刻板印象需要：\n- Consciously held 有意识\n- Descriptive 不带褒贬\n- Accurate 准确\n- First best guess 只作第一猜测\n- Modified 接触真人后更新",
+      "textAlign": "left",
+      "type": "shape",
+      "w": 315,
+      "x": 1381,
+      "y": 1386
+    },
+    "e31": {
+      "color": "yellow",
+      "h": 148,
+      "kind": "rounded",
+      "size": "body",
+      "text": "**⑧ Behind all four**：learn to see, understand & control your own cultural conditioning · **Stand back from yourself**\n自我文化觉察是上面所有建议的共同前提：先意识到“我的看法也是被自己的文化塑造的”，才能发现自己在哪一步出了偏差。",
+      "textAlign": "left",
+      "type": "shape",
+      "w": 1332,
+      "x": 364,
+      "y": 1734
+    },
+    "e32": {
+      "size": "title",
+      "text": "Cross-cultural barriers｜Tutorial Discussion 思路图",
+      "type": "text",
+      "x": 0,
+      "y": -210
+    },
+    "e33": {
+      "text": "按笔记顺序：Shira 开头 → Personal State（Describe → Analyse → Evaluate）→ Freestyle（判断是否合理 + 9 条 Recommend）→ Shira 总结。蓝色是发言环节，粉色是四个 barrier 的定义，绿色是对应的 fix，黄色是所有建议的共同前提。",
+      "type": "text",
+      "wrap": 1500,
+      "x": 0,
+      "y": -120
+    },
+    "e34": {
+      "from": "e1",
+      "fromSide": "bottom",
+      "to": "e2",
+      "toSide": "top",
+      "type": "arrow"
+    },
+    "e35": {
+      "from": "e2",
+      "fromSide": "bottom",
+      "to": "e3",
+      "toSide": "top",
+      "type": "arrow"
+    },
+    "e36": {
+      "from": "e3",
+      "fromSide": "bottom",
+      "to": "e4",
+      "toSide": "top",
+      "type": "arrow"
+    },
+    "e37": {
+      "dash": true,
+      "from": "e2",
+      "fromSide": "right",
+      "to": "e5",
+      "toSide": "left",
+      "type": "arrow"
+    },
+    "e38": {
+      "dash": true,
+      "from": "e3",
+      "fromSide": "right",
+      "to": "e14",
+      "toSide": "left",
+      "type": "arrow"
+    },
+    "e39": {
+      "from": "e6",
+      "fromSide": "bottom",
+      "to": "e7",
+      "toSide": "top",
+      "type": "arrow"
+    },
+    "e4": {
+      "color": "blue",
+      "h": 70,
+      "kind": "rounded",
+      "size": "large",
+      "text": "**4 · Shira Sum**",
+      "type": "shape",
+      "w": 300,
+      "x": -80,
+      "y": 2000
+    },
+    "e40": {
+      "from": "e7",
+      "fromSide": "bottom",
+      "to": "e8",
+      "toSide": "top",
+      "type": "arrow"
+    },
+    "e41": {
+      "from": "e7",
+      "fromSide": "right",
+      "to": "e9",
+      "toSide": "left",
+      "type": "arrow"
+    },
+    "e42": {
+      "from": "e15",
+      "fromSide": "right",
+      "to": "e16",
+      "toSide": "left",
+      "type": "arrow"
+    },
+    "e43": {
+      "from": "e15",
+      "fromSide": "right",
+      "to": "e17",
+      "toSide": "left",
+      "type": "arrow"
+    },
+    "e44": {
+      "from": "e16",
+      "fromSide": "right",
+      "to": "e18",
+      "toSide": "left",
+      "type": "arrow"
+    },
+    "e45": {
+      "color": "green",
+      "h": 120,
+      "kind": "rounded",
+      "size": "body",
+      "text": "**⑨ Prepare**\n交流前先了解对方的文化背景（Dif Cultural B.g.）",
+      "textAlign": "left",
+      "type": "shape",
+      "w": 520,
+      "x": 1184,
+      "y": 1156
+    },
+    "e47": {
+      "from": "e16",
+      "fromSide": "right",
+      "to": "e45",
+      "toSide": "left",
+      "type": "arrow"
+    },
+    "e48": {
+      "size": "large",
+      "text": "**2 · Personal State：Describe → Analyse → Evaluate**",
+      "type": "text",
+      "x": 300,
+      "y": 74
+    },
+    "e49": {
+      "size": "body",
+      "text": "**Analyse 用到的四个概念**（粉色 = barrier 定义）",
+      "type": "text",
+      "x": 620,
+      "y": 168
+    },
+    "e5": {
+      "h": 782,
+      "text": "",
+      "type": "container",
+      "w": 1460,
+      "x": 300,
+      "y": 120
+    },
+    "e50": {
+      "size": "large",
+      "text": "**3 · Freestyle：判断是否合理 + Recommend**",
+      "type": "text",
+      "x": 300,
+      "y": 914
+    },
+    "e51": {
+      "size": "body",
+      "text": "**Recommend**（绿色 = 对应 barrier 的 fix，说明参考 Adler 整理页）",
+      "type": "text",
+      "x": 340,
+      "y": 1298
+    },
+    "e6": {
+      "color": "gray",
+      "h": 80,
+      "kind": "rounded",
+      "size": "body",
+      "text": "**Describe**\n描述发生了什么",
+      "type": "shape",
+      "w": 200,
+      "x": 340,
+      "y": 170
+    },
+    "e7": {
+      "color": "gray",
+      "h": 80,
+      "kind": "rounded",
+      "size": "body",
+      "text": "**Analyse**\n用四个概念分析",
+      "type": "shape",
+      "w": 200,
+      "x": 340,
+      "y": 330
+    },
+    "e8": {
+      "color": "gray",
+      "h": 110,
+      "kind": "rounded",
+      "size": "body",
+      "text": "**Evaluate**\n对双方感受的推测",
+      "type": "shape",
+      "w": 200,
+      "x": 340,
+      "y": 500
+    },
+    "e9": {
+      "h": 678,
+      "text": "",
+      "type": "container",
+      "w": 1110,
+      "x": 620,
+      "y": 200
+    }
+  }
+}

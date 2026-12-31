@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>墨尔本跨年酒店对比</title>
+<meta name="claude:search" content="墨尔本 CBD 六家四星酒店在 2026 年 12 月 27 日至 2027 年 1 月 2 日六晚双人大床房的价格对比页。可在含早与不含早之间切换，查看总价条形图、到 198 A'Beckett St 的步行与公共交通通勤时间和距离、每家酒店所有双人床房型在含早与不含早、可退与不可退下的价格，以及评分与优缺点。风格类似 iOS 设置里的分组列表与分段控件。">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f2f2f7,#000);--card:light-dark(#fff,#1c1c1e);--ink:light-dark(#000,#fff);--ink2:light-dark(#3c3c43cc,#ebebf5cc);--ink3:light-dark(#3c3c4399,#ebebf599);--sep:light-dark(#3c3c434a,#5458589e);--fill:light-dark(#7878801f,#7878803d);--blue:light-dark(#007aff,#0a84ff);--green:light-dark(#248a3d,#30d158);--orange:light-dark(#c93400,#ff9f0a);--bar:light-dark(#8e8e93,#636366)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.47 -apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang SC","Helvetica Neue","Noto Sans SC",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+main{max-width:980px;margin:0 auto;padding:0 max(16px,env(safe-area-inset-left,0px)) 48px}
+h2{font-size:22px;line-height:1.2;font-weight:700;margin:36px 4px 10px}
+.foot{font-size:13px;color:var(--ink3);margin:8px 4px 0}
+.group{background:var(--card);border-radius:12px;overflow:hidden}
+.scroll{overflow-x:auto}
+a{color:var(--blue)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:light-dark(#f9f9f9d1,#1d1d1fd1);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);border-bottom:.5px solid var(--sep)}
+nav div{max-width:980px;margin:0 auto;display:flex;gap:4px;padding:6px 12px;overflow-x:auto}
+nav a{flex:none;min-height:44px;display:flex;align-items:center;padding:0 12px;border-radius:10px;text-decoration:none;font-size:15px;font-weight:500}
+nav a:hover{background:var(--fill)}
+</style>
+<nav aria-label="页面导航"><div>
+<a href="#overview">总价</a><a href="#commute">通勤</a><a href="#table">全部房型</a><a href="#hotels">优缺点</a><a href="#tips">预订建议</a><a href="#sources">来源</a>
+</div></nav>
+
+<main>
+<style>
+header{padding:28px 4px 8px}
+.kick{font-size:15px;color:var(--ink2);margin:0 0 6px}
+h1{font-size:clamp(30px,5.2vw,40px);line-height:1.08;font-weight:700;letter-spacing:-.02em;margin:0}
+.sub{color:var(--ink2);margin:10px 0 0;max-width:46em}
+</style>
+<header>
+<p class="kick">27 Dec 2026 – 2 Jan 2027 · 6 晚 · 2 位成人 · 1 间大床房</p>
+<h1>最便宜是携程上的 Hotel Grand Chancellor：含早 ¥5,304，可免费取消</h1>
+<p class="sub">价格全部换算成人民币 6 晚总价，每格取 Booking.com 和携程里更低的一个，并在价格旁标出来源。携程的登录会员价普遍比 Booking 低 20–35%，6 家里有 5 家的最低价来自携程。只看房费，Grand Chancellor（¥4,584）和 Mercure Therry Street（¥5,076）最便宜；含早餐的话，Grand Chancellor（¥5,304）之后是 Holiday Inn Express（¥6,168）和 Mercure City Centre（¥6,408）。</p>
+</header>
+
+<style>
+.seg{display:inline-grid;grid-auto-flow:column;grid-auto-columns:1fr;background:var(--fill);border-radius:9px;padding:2px;margin:18px 4px 12px;min-width:min(100%,320px)}
+.seg button{font:inherit;font-size:15px;font-weight:500;color:var(--ink);background:none;border:0;border-radius:7px;min-height:36px;padding:6px 14px;cursor:pointer}
+.seg button[aria-pressed=true]{background:light-dark(#fff,#636366);box-shadow:0 3px 8px #0000001f,0 3px 1px #0000000a;font-weight:600}
+.bars{padding:6px 16px}
+.row{display:grid;grid-template-columns:minmax(0,9.5em) minmax(0,1fr);gap:4px 12px;align-items:center;padding:11px 0;border-bottom:.5px solid var(--sep)}
+.row:last-child{border:0}
+.nm{font-size:15px;font-weight:600;line-height:1.25}
+.nm small{display:block;font-weight:400;color:var(--ink3);font-size:13px}
+.track{display:flex;align-items:center;gap:8px}
+.fillbar{height:22px;border-radius:6px;background:var(--bar)}
+.fillbar.best{background:var(--blue)}
+.val{flex:none;font-size:15px;font-variant-numeric:tabular-nums;font-weight:600}
+.na{font-size:15px;color:var(--ink3)}
+@media(max-width:520px){.row{grid-template-columns:1fr}}
+</style>
+<section id="overview" aria-labelledby="h-ov">
+<h2 id="h-ov">6 晚总价（人民币，含税）</h2>
+<div class="seg" role="group" aria-label="早餐">
+<button id="b-bf" type="button" aria-pressed="true">含早餐</button>
+<button id="b-ro" type="button" aria-pressed="false">不含早餐</button>
+</div>
+<div class="group bars" id="bars" aria-live="polite"></div>
+<p class="foot">每家取所有双人床房型里的最低价，房型和取消政策见下方“全部房型”。Booking 价格按携程页面显示的汇率 A$1 ≈ ¥4.339 换算。查价时间：2026-12-20（墨尔本时间）；价格随时变动，仅作比较。</p>
+</section>
+
+<style>
+.cm{padding:4px 16px}
+.cr{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1.6fr);gap:4px 14px;padding:12px 0;border-bottom:.5px solid var(--sep);align-items:start}
+.cr:last-child{border:0}
+.cr .h{font-weight:600;font-size:15px;line-height:1.3}
+.cr .w,.cr .t{font-size:15px}
+.cr b{font-variant-numeric:tabular-nums}
+.cr small{display:block;color:var(--ink3);font-size:13px;line-height:1.4}
+.mini{height:6px;border-radius:3px;background:var(--blue);margin-top:6px}
+@media(max-width:600px){.cr{grid-template-columns:1fr}}
+</style>
+<section id="commute" aria-labelledby="h-cm">
+<h2 id="h-cm">到 198 A'Beckett St 的通勤</h2>
+<div class="group cm" id="cm"></div>
+<p class="foot">数据来自 Google Maps，查询时间是周日 10:49 出发。公交时间包含两端步行和候车，换个时段会有变化；Google 对部分电车线路标注了服务提醒。路线都在 CBD 免费电车区（Free Tram Zone）内，搭电车不用刷 myki。</p>
+</section>
+
+<style>
+table{width:100%;border-collapse:collapse;font-size:15px;background:var(--card)}
+th,td{text-align:left;padding:10px 12px;border-bottom:.5px solid var(--sep);vertical-align:top}
+th{font-size:13px;font-weight:600;color:var(--ink2);background:light-dark(#fafafa,#232325)}
+td.n{font-variant-numeric:tabular-nums;white-space:nowrap}
+td.n.lo{color:var(--blue);font-weight:700}
+.src{display:inline-block;margin-left:6px;padding:1px 6px;border-radius:5px;background:var(--fill);color:var(--ink2);font-size:12px;font-weight:500;vertical-align:1px}
+tr.hh td{background:light-dark(#f2f2f7,#2c2c2e);font-weight:700;font-size:15px}
+tr:last-child td{border:0}
+.rt{font-weight:600}
+td.n .oth{display:block;font-size:12px;color:var(--ink3);font-weight:400}
+.rt small{display:block;font-weight:400;color:var(--ink3);font-size:13px}
+@media(max-width:700px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:.5px solid var(--sep)}.stack td{display:flow-root;border:0;padding:3px 12px;padding-inline-start:calc(7.5em + 12px)}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;color:var(--ink3);font-size:13px}.stack tr.hh td{padding-inline-start:12px}.stack tr.hh td::before{display:none}.stack td.rt{padding-inline-start:12px}.stack td.rt::before{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+<section id="table" aria-labelledby="h-tb">
+<h2 id="h-tb">全部双人床房型（6 晚总价，人民币，含税）</h2>
+<div class="group scroll">
+<table class="stack">
+<thead><tr><th>房型</th><th>不含早 · 不可退</th><th>不含早 · 可取消</th><th>含早 · 不可退</th><th>含早 · 可取消</th></tr></thead>
+<tbody id="tbody"></tbody>
+</table>
+</div>
+<p class="foot">只列一张 Queen、King 或双人床、可住两人的房型，双床（Twin）和单人入住价不列。每格大字是 Booking 和携程里的最低价，旁边标出来源；小字是另一个平台的价格。蓝色数字是该酒店的最低价，“—”表示两个平台都没有这种组合。如果可免费取消的价格反而更低，“不可退”一列也显示这个价，并标“可取消”。<br>换算方法：Booking 显示 “Excluded: 10% VAT”，已加 10% GST 后按 A$1 ≈ ¥4.339 换算；携程是登录会员看到的“含税/费”每晚均价 ×6，已含惊喜优惠，下单时可能还有优惠券。携程“可取消”只算免费取消：Novotel 在携程上只有“取消收一晚房费”的价，所以可取消一列用 Booking 价。免费取消截止日：大多是 24–26 Dec 2026，以订单页为准。Hotel Grand Chancellor 的 Booking 价是 Genius 会员价。飞猪按你的要求不再比较。</p>
+</section>
+
+<style>
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px}
+.card{background:var(--card);border-radius:14px;padding:16px 16px 14px}
+.card h3{font-size:19px;line-height:1.25;margin:0}
+.addr{font-size:13px;color:var(--ink3);margin:2px 0 10px}
+.card ul{margin:0;padding:0;list-style:none}
+.card li{position:relative;padding:5px 0 5px 22px;font-size:15px;line-height:1.45;border-top:.5px solid var(--sep)}
+.card li::before{position:absolute;left:2px;top:5px;font-weight:700}
+.card li.p::before{content:"+";color:var(--green)}
+.card li.c::before{content:"−";color:var(--orange)}
+.fit{margin:10px 0 0;font-size:15px;color:var(--ink2)}
+.fit b{color:var(--ink)}
+</style>
+<section id="hotels" aria-labelledby="h-ht">
+<h2 id="h-ht">优缺点</h2>
+<div class="cards" id="cards"></div>
+</section>
+
+<style>
+.tips{padding:4px 16px}
+.tips p{margin:0;padding:12px 0;border-bottom:.5px solid var(--sep);font-size:16px}
+.tips p:last-child{border:0}
+.tips b{font-weight:600}
+</style>
+<section id="tips" aria-labelledby="h-tp">
+<h2 id="h-tp">怎么选</h2>
+<div class="group tips">
+<p><b>预算优先：</b>携程订 Hotel Grand Chancellor 经典大床房，含早 ¥5,304、不含早 ¥4,584，都能在 26 Dec 14:00 前免费取消。这间只剩 1 间，订不到就选经典特大床或双床间（含早 ¥5,490，确认是大床）。</p>
+<p><b>行程可能变：</b>上面 Grand Chancellor 已经是可取消价。其他可取消含早价：Holiday Inn Express ¥6,696、Mercure City Centre ¥6,552（都在携程，24 Dec 23:59 前免费取消），Pegasus ¥6,414（携程，26 Dec 14:00 前）。</p>
+<p><b>想自己做饭：</b>Mercure Therry Street 公寓带厨房，携程 ¥5,076 可取消，步行 8 分钟到 198 A'Beckett St；Pegasus 有泳池、就在隔壁，携程含早 ¥6,414。</p>
+<p><b>想要 King 床：</b>Grand Chancellor 经典特大床或双床间含早 ¥5,490（下单备注大床）；Mercure City Centre 标准特大床房含早 ¥6,918；Novotel 标准特大床房含早 ¥7,764。</p>
+<p><b>携程和 Booking 差多少：</b>这次查价携程普遍便宜 20–35%，因为有“惊喜优惠”会员折扣；Novotel 两边几乎一样。携程价已含税，下单页可能还能叠加优惠券；Booking 要付澳元，信用卡可能有外币手续费。</p>
+<p><b>跨年夜提醒：</b>31 Dec 晚上 CBD 人很多，这 6 家都在免费电车区内或旁边，可以步行回酒店。离入住只有一周，便宜房型剩得不多，决定了就尽快订。</p>
+</div>
+</section>
+
+<style>
+.srcs{padding:4px 16px}
+.srcs a{display:flex;align-items:center;min-height:44px;border-bottom:.5px solid var(--sep);text-decoration:none;font-size:15px}
+.srcs a:last-child{border:0}
+</style>
+<section id="sources" aria-labelledby="h-src">
+<h2 id="h-src">来源</h2>
+<div class="group srcs">
+<a href="https://www.booking.com/hotel/au/pegasus-suites.html?checkin=2026-12-27&checkout=2027-01-02&group_adults=2&no_rooms=1">Booking.com · Pegasus Apart-Hotel</a>
+<a href="https://www.booking.com/hotel/au/welcome-melbourne.html?checkin=2026-12-27&checkout=2027-01-02&group_adults=2&no_rooms=1">Booking.com · Mercure Melbourne City Centre</a>
+<a href="https://www.booking.com/hotel/au/grand-chancellor-melbourne.html?checkin=2026-12-27&checkout=2027-01-02&group_adults=2&no_rooms=1">Booking.com · Hotel Grand Chancellor Melbourne</a>
+<a href="https://www.booking.com/hotel/au/holiday-inn-express-melbourne-little-collins-an-ihg.html?checkin=2026-12-27&checkout=2027-01-02&group_adults=2&no_rooms=1">Booking.com · Holiday Inn Express Melbourne Little Collins</a>
+<a href="https://www.booking.com/hotel/au/novotel-melbourne-central.html?checkin=2026-12-27&checkout=2027-01-02&group_adults=2&no_rooms=1">Booking.com · Novotel Melbourne Central</a>
+<a href="https://www.booking.com/hotel/au/mercure-melbourne-therry-street.html?checkin=2026-12-27&checkout=2027-01-02&group_adults=2&no_rooms=1">Booking.com · Mercure Melbourne Therry Street</a>
+<a href="https://hotels.ctrip.com/hotels/detail/?hotelId=735296&checkIn=2026-12-27&checkOut=2027-01-02&adult=2&crn=1&curr=CNY">携程 · 墨尔本大臣阁酒店（Grand Chancellor）</a>
+<a href="https://hotels.ctrip.com/hotels/detail/?hotelId=736300&checkIn=2026-12-27&checkOut=2027-01-02&adult=2&crn=1&curr=CNY">携程 · 飞马公寓式酒店（Pegasus）</a>
+<a href="https://hotels.ctrip.com/hotels/detail/?hotelId=2081208&checkIn=2026-12-27&checkOut=2027-01-02&adult=2&crn=1&curr=CNY">携程 · 墨尔本市中心美居酒店</a>
+<a href="https://hotels.ctrip.com/hotels/detail/?hotelId=1613476&checkIn=2026-12-27&checkOut=2027-01-02&adult=2&crn=1&curr=CNY">携程 · 墨尔本泰瑞街美居酒店</a>
+<a href="https://hotels.ctrip.com/hotels/detail/?hotelId=23225914&checkIn=2026-12-27&checkOut=2027-01-02&adult=2&crn=1&curr=CNY">携程 · 墨尔本中央诺富特酒店</a>
+<a href="https://hotels.ctrip.com/hotels/detail/?hotelId=77534802&checkIn=2026-12-27&checkOut=2027-01-02&adult=2&crn=1&curr=CNY">携程 · 智选假日酒店墨尔本小柯林斯</a>
+<a href="https://www.google.com/maps/dir/198+A'Beckett+St,+Melbourne+VIC+3000/">Google Maps · 通勤路线</a>
+<a href="https://all.accor.com/hotel/A0B1/index.en.shtml">ALL Accor · Novotel Melbourne Central</a>
+<a href="https://all.accor.com/hotel/9376/index.en.shtml">ALL Accor · Mercure Melbourne Therry Street</a>
+<a href="https://www.pointhacks.com.au/?p=62039">Point Hacks · Novotel Melbourne Central 房间测评</a>
+</div>
+</section>
+</main>
+
+<script>
+{
+const RATE=4.339;
+const R=[
+["Pegasus Apart'Hotel",[["Apartment – Disability Access","1 张双人床（1.31 m）· 带厨房 · 携程剩 3 间；含早价反而比不含早便宜",[null,1704,null,1956],[null,1233,null,1069]]]],
+["Mercure Melbourne Therry Street",[["Standard Queen Room（携程：一室大床房）","Queen 床 · 26 m² 公寓带厨房 · 酒店无餐厅，两个平台都没有含早价",[null,1203,null,null],[null,846,null,null]]]],
+["Mercure Melbourne City Centre",[["Standard Queen（标准大床房）","Queen 床（1.52 m）· 23 m²",[1300,1334,1540,1575],[902,926,1068,1092]],["Standard King（标准特大床房）","King 床（1.83 m）· 23–26 m²",[1390,1449,1630,1689],[983,null,1153,1194]],["Superior King（高级特大床房）","King 床（1.82 m）· 26 m²",[1450,1506,1690,1746],[1025,null,1195,1234]],["Superior Room – Accessible","King 床 · 26 m² · 无障碍 · 只在 Booking 有，剩 1 间",[1450,1506,1690,1746],[null,null,null,null]]]],
+["Hotel Grand Chancellor Melbourne",[["Classic Queen（经典大床房）","Queen 床（1.51 m）· 28 m² · 阳台 · 携程剩 1 间",[1152,1440,1332,1663],[null,764,937,884]],["Classic King（经典特大床或双床间）","King 床或两张单人床 · 25–28 m² · 携程剩 1 间",[1201,1498,1379,1723],[844,795,970,915]],["Superior Queen（高级大床房）","Queen 床（1.51 m）· 28 m² · 房量紧张",[1247,1558,1426,1782],[877,827,1004,946]],["Premier King（尊贵特大床房）","King 床（1.83 m）· 40 m² · 城景",[1386,1736,1571,1960],[977,922,1104,1042]]]],
+["Novotel Melbourne Central",[["Standard King（标准特大床房）","King 床（1.81 m）· 20–23 m²",[1504,1769,1790,2099],[1088,null,1294,null]],["Deluxe King（豪华特大床房）","King 床（1.81 m）· 26–28 m² · 城景",[1812,2131,2097,2467],[1310,null,1517,null]]]],
+["Holiday Inn Express Little Collins（房价均含早）",[["Standard Queen（标准大床房）","Queen 床（1.51 m）· 20 m²",[null,null,1645,1784],[null,null,1028,1116]],["Standard King – High Floor（标准特大床房 - 高层）","King 床（1.81 m）· 高楼层",[null,null,1896,2044],[null,null,1186,1278]],["Standard Room（标准房）","1 张双人床或两张单人床",[null,null,1935,2085],[null,null,1210,1303]],["标准特大床房（只在携程有）","King 床（1.78 m）",[null,null,null,null],[null,null,null,1479]]]]
+];
+/* 每格取最低价：不可退一列也可用更便宜的可取消价 */
+const best=(b,c,i)=>{const js=i%2?[i]:[i,i+1];const k=[];for(const j of js){if(b[j])k.push({v:Math.round(b[j]*RATE),s:'Booking',f:j!==i});if(c[j])k.push({v:c[j]*6,s:'携程',f:j!==i});}if(!k.length)return null;k.sort((x,y)=>x.v-y.v);const w=k[0];const o=k.find(x=>x.s!==w.s);return {...w,o};};
+for(const [,rooms] of R)for(const r of rooms)r.p=[0,1,2,3].map(i=>best(r[2],r[3],i));
+const short={"Pegasus Apart'Hotel":"Pegasus Apart'Hotel","Mercure Melbourne Therry Street":"Mercure Therry Street","Mercure Melbourne City Centre":"Mercure City Centre","Hotel Grand Chancellor Melbourne":"Hotel Grand Chancellor","Novotel Melbourne Central":"Novotel Melbourne Central","Holiday Inn Express Little Collins（房价均含早）":"Holiday Inn Express Little Collins"};
+const pick=(rooms,cols)=>{let m=null;for(const r of rooms)for(const i of cols){const x=r.p[i];if(x&&(!m||x.v<m.v))m={...x,room:r[0].replace(/（.*）/,''),i};}return m;};
+const H=R.map(([h,rooms])=>({n:short[h],ro:pick(rooms,[0,1]),bf:pick(rooms,[2,3])}));
+const M=[
+["Pegasus Apart'Hotel",33,1,"就在隔壁，不用坐车",""],
+["Novotel Melbourne Central",400,6,"Google 建议直接步行（6 分钟）","沿 Queen St"],
+["Mercure Therry Street",600,8,"Google 建议直接步行（8 分钟）","沿 Queen St、Therry St"],
+["Mercure City Centre",1000,14,"<b>12 分钟</b>：步行到 Melbourne Central Station/Elizabeth St，搭 19、57、59 路电车（约 4 分钟一班）；或 220 路巴士 12 分钟","沿 A'Beckett St、Elizabeth St"],
+["Hotel Grand Chancellor",1200,18,"<b>13 分钟</b>：步行到 Melbourne Central Station/La Trobe St，搭 30 或 35 路电车（约 8 分钟一班）","沿 A'Beckett St、Swanston St、Lonsdale St"],
+["Holiday Inn Express Little Collins",1200,17,"<b>13–15 分钟</b>：58 路电车 13 分钟；或在 William St/A'Beckett St 搭 220 路巴士 15 分钟（约 20 分钟一班）","沿 William St、Little Collins St"]
+];
+
+const C=[
+{n:"Pegasus Apart'Hotel",a:"206 A'Beckett St · 近 Flagstaff 站",p:["公寓带厨房（灶台、微波炉、厨具），能自己做饭","室内恒温泳池、按摩池、健身房","步行约 5 分钟到 Queen Victoria Market，Booking 位置分 9.0"],c:["不含早 ¥7,394 是这组最贵；携程含早反而只要 ¥6,414","只剩无障碍公寓","位于 CBD 西北边缘，到 Bourke Street Mall 步行约 15 分钟"],f:"想做饭、要泳池"},
+{n:"Mercure Melbourne Therry Street",a:"43 Therry St · Queen Victoria Market 对面",p:["只看房费是第二便宜：携程 ¥5,076，可免费取消（26 Dec 21:00 前）","26 m² 公寓式房间，带厨房（灶台、微波炉、冰箱）","离 198 A'Beckett St 步行 8 分钟"],c:["评分是这组最低档（Booking 7.5、Google 3.7），有住客说床不算舒服","酒店没有餐厅，也没有含早房价","只有 Standard Queen 一种房型可订"],f:"只订房、在乎价格"},
+{n:"Mercure Melbourne City Centre",a:"265 Little Bourke St · Bourke Street Mall",p:["位置分 9.2，在 Bourke Street Mall，门口就有电车站","早餐自助有亚洲菜，携程含早可取消 ¥6,552","房量较多（Saver 价还有 7 间以上）"],c:["总评分最低（Booking 7.1）","酒店回复过空调、房间温度和噪音方面的投诉","标准间 23 m²，偏小"],f:"要逛街、要可取消"},
+{n:"Hotel Grand Chancellor",a:"131 Lonsdale St · 唐人街旁",p:["这组最便宜：携程含早 ¥5,304、不含早 ¥4,584，而且都能免费取消（26 Dec 14:00 前）","房间 28 m² 带阳台，是这组最大的标准间","Booking 8.5，员工 9.3、位置 9.3"],c:["携程最低价的 Classic Queen 只剩 1 间，订不到就选 Classic King（含早 ¥5,490）","最低价要登录携程才能看到","早餐单买每人 A$35（约 ¥152），最贵"],f:"预算优先"},
+{n:"Novotel Melbourne Central",a:"399 Little Lonsdale St · Melbourne Central 站旁",p:["2018 年开业，标准间就是 King 床；Booking 8.4，Google 4.3 是这组最高","离 198 A'Beckett St 步行 6 分钟，到 Melbourne Central 步行 2 分钟","早餐有热菜（Full English / American）"],c:["含早最低 ¥7,764（携程、不可退），是这组最贵的含早价","携程只有“取消收一晚房费”的价，要免费取消得走 Booking（¥9,108）","标准间约 23 m²","停车每天 A$80"],f:"要 King 床、要新"},
+{n:"Holiday Inn Express Little Collins",a:"589–599 Little Collins St · 近 Southern Cross 站",p:["所有房价都含早餐，不用另算","Booking 8.5，位置分 9.4，步行约 300 m 到 Southern Cross 站，去机场搭 SkyBus 方便","可选 King 高楼层房"],c:["房间 20 m²，是这组最小","早餐是 continental（欧陆式）自助","位于 CBD 西端，到唐人街、Bourke St 稍远"],f:"要省心含早"}
+];
+const bars=document.getElementById('bars'),bb=document.getElementById('b-bf'),br=document.getElementById('b-ro');
+const fmt=v=>'¥'+v.toLocaleString('zh-CN');
+function draw(k){
+const rows=H.map(h=>({...h,x:h[k]})).sort((a,b)=>(a.x?a.x.v:1e9)-(b.x?b.x.v:1e9));
+const max=Math.max(...rows.map(r=>r.x?r.x.v:0));
+const min=Math.min(...rows.filter(r=>r.x).map(r=>r.x.v));
+bars.innerHTML=rows.map(r=>`<div class="row"><div class="nm">${r.n}<small>${r.x?r.x.room+' · '+(r.x.i%2||r.x.f?'可免费取消':'不可退'):''}</small></div>${r.x?`<div class="track"><div class="fillbar${r.x.v===min?' best':''}" style="width:${(r.x.v/max*70).toFixed(1)}%"></div><span class="val">${fmt(r.x.v)}<span class="src">${r.x.s}</span></span></div>`:`<div class="na">${k==='ro'?'无不含早价，房价均含早':'两个平台都没有含早价'}</div>`}</div>`).join('');
+bb.setAttribute('aria-pressed',k==='bf');br.setAttribute('aria-pressed',k==='ro');
+try{localStorage.setItem('mh-bf',k)}catch(e){}
+}
+bb.addEventListener('click',()=>draw('bf'));br.addEventListener('click',()=>draw('ro'));
+let start='bf';try{start=localStorage.getItem('mh-bf')||'bf'}catch(e){}
+draw(start);
+const cell=(x,lo)=>x?`<td class="n${x.v===lo?' lo':''}">${fmt(x.v)}<span class="src">${x.s}</span>${x.f?'<span class="src">可取消</span>':''}${x.o?`<small class="oth">${x.o.s} ${fmt(x.o.v)}</small>`:''}</td>`:'<td class="n">—</td>';
+document.getElementById('tbody').innerHTML=R.map(([h,rooms])=>{const lo=Math.min(...rooms.flatMap(r=>r.p.filter(Boolean).map(x=>x.v)));return `<tr class="hh"><td colspan="5">${h}</td></tr>`+rooms.map(r=>`<tr><td class="rt">${r[0]}<small>${r[1]}</small></td>${r.p.map(x=>cell(x,lo)).join('')}</tr>`).join('')}).join('');
+document.getElementById('cm').innerHTML=M.map(m=>`<div class="cr"><div class="h">${m[0]}</div><div class="w">步行 <b>${m[2]} 分钟</b> · <b>${m[1]>=1000?(m[1]/1000).toFixed(1)+' km':m[1]+' m'}</b>${m[4]?`<small>${m[4]}</small>`:''}<div class="mini" style="width:${(m[1]/1200*100).toFixed(0)}%;min-width:4px"></div></div><div class="t">${m[3]}</div></div>`).join('');
+
+document.getElementById('cards').innerHTML=C.map(h=>`<article class="card"><h3>${h.n}</h3><p class="addr">${h.a}</p><ul>${h.p.map(x=>`<li class="p">${x}</li>`).join('')}${h.c.map(x=>`<li class="c">${x}</li>`).join('')}</ul><p class="fit">适合：<b>${h.f}</b></p></article>`).join('');
+}
+</script>
+</body>
+</html>

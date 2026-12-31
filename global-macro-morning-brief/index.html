@@ -1,0 +1,497 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>全球宏观金融早报</title>
+<meta name="claude:search" content="每日更新的全球宏观金融早报，覆盖美国、中国大陆、欧盟、日本、澳洲、中东与东盟的央行政策、经济数据、金融市场与重要财经新闻。界面遵循 Apple 设计规范，采用柔和黏土风格的分层卡片与悬浮 tab bar（窄屏在底部、宽屏在顶部）：顶部是今日结论与三条核心判断，随后是主要资产隔夜涨跌列表，下方按经济体分节，每条新闻附经济学与金融学理论分析，并有理论专栏与当日数据日历。最新一期（第 15 期，12 月 31 日周四版）聚焦美联储 12 月会议纪要显示几乎所有官员认为还需加息、美股与芯片股在对华芯片出口管制法案下收跌、A 股与港股受政策托底反弹、人民银行警示债市投机、西班牙 12 月 CPI 降至 3.5%、日经 225 年末收于 61,022、ASX 持平与铁矿石四年低点、Brent 因美国库存大增跌约 2%、黄金跌至一个月低点，以及理论专栏用泰勒规则与泰勒原则解读加息逻辑。类似投行晨报、宏观日报或 daily macro brief。">
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#f2f2f7,#000);--card:light-dark(#fff,#1c1c1e);--fill:light-dark(#e9e9ee,#2c2c2e);
+--ink:light-dark(#000,#fff);--ink2:light-dark(#636366,#98989d);--sep:light-dark(rgba(60,60,67,.18),rgba(84,84,88,.6));
+--tint:light-dark(#0066cc,#2997ff);--up:light-dark(#248a3d,#30d158);--dn:light-dark(#d70015,#ff453a);
+--bar:light-dark(rgba(242,242,247,.78),rgba(22,22,24,.72));--r:16px;--clay:light-dark(#fff,#2c2c2e);--hi:light-dark(rgba(255,255,255,.95),rgba(255,255,255,.07));--press:light-dark(#ececf1,#3a3a3c);--hov:light-dark(rgba(0,0,0,.04),rgba(255,255,255,.06));--bgsolid:light-dark(rgba(242,242,247,.97),rgba(0,0,0,.95));--glassline:light-dark(rgba(0,0,0,.08),rgba(255,255,255,.14));
+--upbg:light-dark(#1f7a37,#1f7a37);--dnbg:light-dark(#d70015,#c4000f);
+--e1:inset 0 1px 0 var(--hi),0 1px 2px light-dark(rgba(0,0,0,.04),rgba(0,0,0,.4)),0 10px 28px light-dark(rgba(0,0,0,.07),rgba(0,0,0,.55));--e2:inset 0 1px 0 var(--hi),0 1px 3px light-dark(rgba(0,0,0,.06),rgba(0,0,0,.45));--well:inset 0 1px 2px light-dark(rgba(0,0,0,.1),rgba(0,0,0,.5))}
+@media (prefers-contrast:more){:root{--ink2:light-dark(#3a3a3c,#d1d1d6);--sep:light-dark(rgba(60,60,67,.5),rgba(235,235,245,.45));--tint:light-dark(#0040dd,#409cff)}}
+@media (prefers-reduced-transparency:reduce){:root{--bar:var(--bg);--bgsolid:var(--bg)}}
+@media (prefers-contrast:more){.dock{border-color:var(--sep)!important}}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.0625rem/1.5 -apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang SC","Microsoft YaHei",system-ui,sans-serif;letter-spacing:0;overflow-x:clip;-webkit-font-smoothing:antialiased}
+.band{padding-block:clamp(1.25rem,3vw + .5rem,2.25rem);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1080px;margin:0 auto}
+h1,h2,h3{margin:0;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","PingFang SC","Microsoft YaHei",system-ui,sans-serif}
+a{color:var(--tint);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible{outline:3px solid var(--tint);outline-offset:2px;border-radius:6px}
+summary:focus-visible{outline:3px solid var(--tint);outline-offset:-3px;border-radius:var(--r)}
+.dock a:focus-visible{border-radius:999px}
+article .src a{display:inline-block;padding-block:12px;line-height:1.5}
+#src li a{display:inline-block;padding-block:10px}
+a:active{opacity:.6}
+.skip{position:absolute;left:-999px;top:8px;z-index:20;background:var(--card);padding:12px 16px;border-radius:12px}.skip:focus{left:16px}
+.scroll{overflow-x:auto;scrollbar-width:none}.scroll::-webkit-scrollbar{display:none}
+.card{background:var(--card);border-radius:var(--r)}
+/* 材质分层（统一采用柔和黏土，静态阴影、无实时模糊）：L0 背景平面；L1 重点卡片（核心判断、理论专栏）高凸起；L2 内容卡片（市场分组、新闻、地区索引、日历、来源）低凸起；L3 卡内元素平面或内凹；控件层（dock、标题栏）悬浮 */
+.thesis div,#theory .wrap{box-shadow:var(--e1)}
+.grp,article,.index,.tw,.srcbox{box-shadow:var(--e2)}
+.track{box-shadow:var(--well)}
+@media (prefers-contrast:more){.thesis div,#theory .wrap,.grp,article,.index,.tw,.srcbox{outline:1px solid var(--sep);outline-offset:-1px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media(max-width:600px){table{font-size:0.9375rem}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;white-space:normal;color:var(--ink2);font-size:0.8125rem;padding-top:2px}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<style>
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:11}
+/* 控件层：悬浮玻璃 tab bar，内容层不用玻璃 */
+nav.tabs{position:fixed;z-index:10;left:0;right:0;display:flex;justify-content:center;pointer-events:none;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+nav.tabs::before{content:"";position:fixed;left:0;right:0;height:96px;pointer-events:none;z-index:-1}
+/* 柔和黏土（soft clay）：实色凸起表面 + 顶部内高光 + 柔和双层投影；选中项轻微内凹。无实时模糊，滚动更顺滑 */
+.dock{pointer-events:auto;display:flex;gap:4px;padding:5px;border-radius:999px;background:var(--clay);border:.5px solid var(--glassline);box-shadow:inset 0 1px 0 var(--hi),inset 0 -2px 3px light-dark(rgba(0,0,0,.04),rgba(0,0,0,.25)),0 10px 24px light-dark(rgba(0,0,0,.1),rgba(0,0,0,.5)),0 2px 6px light-dark(rgba(0,0,0,.06),rgba(0,0,0,.35))}
+.dock a{transition:background-color .2s,color .2s,box-shadow .2s;display:flex;align-items:center;justify-content:center;gap:6px;min-height:44px;min-width:44px;padding:0 16px;border-radius:999px;color:var(--ink);font-size:.9375rem;font-weight:500;text-decoration:none}
+.dock svg{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.dock a:hover{background:var(--hov);text-decoration:none}
+.dock a[aria-current=location]{color:var(--tint);background:var(--press);box-shadow:inset 0 2px 4px light-dark(rgba(0,0,0,.08),rgba(0,0,0,.35)),inset 0 -1px 0 var(--hi)}
+.dock a[aria-current=location] svg{stroke-width:2.2}
+/* 宽屏（regular）：顶部，图标与文字并排 */
+@media(min-width:700px){nav.tabs{top:calc(env(safe-area-inset-top,0px) + 12px)}nav.tabs::before{top:0;background:linear-gradient(var(--bg) 35%,transparent)}html{scroll-padding-top:96px}header{padding-top:calc(clamp(1.25rem,4vw + .5rem,3rem) + 64px)!important}.mini{display:none!important}}
+/* 窄屏（compact）：底部 tab bar，图标在上、文字在下 */
+@media(max-width:699px){nav.tabs{bottom:calc(env(safe-area-inset-bottom,0px) + 10px)}nav.tabs::before{bottom:0;background:linear-gradient(transparent,var(--bg) 70%)}.dock{width:100%;max-width:440px;justify-content:space-between}.dock a{flex:1;flex-direction:column;gap:2px;padding:6px 0;min-height:52px;font-size:.8125rem}body{padding-bottom:calc(env(safe-area-inset-bottom,0px) + 96px)}}
+/* 滚动后出现的标准标题（对应 iOS large title 收起） */
+.mini{position:fixed;z-index:9;top:0;left:0;right:0;padding-top:env(safe-area-inset-top,0px);height:calc(env(safe-area-inset-top,0px) + 44px);display:flex;align-items:center;justify-content:center;background:var(--bgsolid);border-bottom:.5px solid var(--sep);box-shadow:0 4px 14px light-dark(rgba(0,0,0,.06),rgba(0,0,0,.45));font-weight:600;font-size:1.0625rem;opacity:0;visibility:hidden;transition:opacity .2s,visibility .2s}
+.mini.on{opacity:1;visibility:visible}
+header .top{display:grid;gap:8px}
+header h1{font-size:clamp(1.875rem,4.6vw + .5rem,2.875rem);font-weight:700;line-height:1.08;letter-spacing:-.01em;max-width:22ch}
+header .meta{color:var(--ink2);font-size:0.9375rem}
+header .meta b{color:var(--ink);font-weight:600}
+.thesis{margin-top:24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:12px}
+.thesis div{background:var(--card);border-radius:var(--r);padding:18px 20px;font-size:1rem;line-height:1.5}
+.thesis div span{display:block;color:var(--ink2);font-size:0.8125rem;font-weight:600;margin-bottom:6px}
+</style>
+<a class="skip" href="#mkt">跳到正文</a>
+<div class="mini" aria-hidden="true">全球宏观金融早报</div>
+<nav class="tabs" aria-label="主要栏目">
+ <div class="dock">
+  <a href="#top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l5 5v12a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z"/><path d="M14 3v5h5M9 13h7M9 17h5"/></svg><span>概览</span></a>
+  <a href="#mkt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V11M10 20V5M15 20v-7M20 20V9M3 20.5h18"/></svg><span>市场</span></a>
+  <a href="#regions"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.7 5.6 3.7 9s-1.2 6.4-3.7 9c-2.5-2.6-3.7-5.6-3.7-9S9.5 5.6 12 3z"/></svg><span>地区</span></a>
+  <a href="#theory"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10 5 7.5 4.5 4 4.5v14c3.5 0 6 .5 8 2 2-1.5 4.5-2 8-2v-14c-3.5 0-6 .5-8 2zM12 6.5v14"/></svg><span>专栏</span></a>
+  <a href="#cal"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2.5"/><path d="M4 10h16M8.5 3v4M15.5 3v4"/></svg><span>日历</span></a>
+ </div>
+</nav>
+<header class="band" id="top">
+ <div class="wrap">
+  <div class="top">
+   <h1 id="headline">美联储纪要偏鹰，美股收跌油金齐降</h1>
+   <!-- SLOT:meta -->
+   <div class="meta">第 <b>15</b> 期 · 2026年12月31日 星期四 · 数据截至墨尔本时间 08:58</div>
+<!-- /SLOT:meta -->
+  </div>
+  <!-- SLOT:thesis：今日三条核心判断，每条 <div><span>标签</span>一句话判断</div> -->
+  <div class="thesis">
+   <div><span>政策：加息周期延续</span>FOMC 12 月纪要称“几乎所有”与会者认为还需进一步加息，少数人不排除单次超过 25 bp；纪要公布前市场隐含的 1 月加息概率约 84%，美债 10Y 维持在约 5.08%。</div>
+   <div><span>风险资产：利率与芯片法案双压</span>S&amp;P 500 约 −0.8%（CFD 报价），Nvidia 约 −2.5%，KOSPI −1.16%；亚洲分化，恒指 +1.0%、沪深 300 +0.98% 受政策托底，日经年末收于 61,022。</div>
+   <div><span>商品：能源与黄金同步回落</span>EIA 库存大增、海峡油流未中断，Brent 跌约 2% 至 US$85.4；西班牙 12 月 CPI 降至 3.5% 低于预期；黄金跌至一个月低点，铁矿石跌至四年低点。</div>
+  </div>
+<!-- /SLOT:thesis -->
+ </div>
+</header>
+
+<style>
+.sh{display:flex;flex-wrap:wrap;gap:2px 12px;align-items:baseline;margin:0 0 14px}
+.sh h2,#mkt h2{font-size:clamp(1.5rem,3vw + .5rem,1.875rem);font-weight:700;letter-spacing:-.005em;line-height:1.15}
+#mkt .note{color:var(--ink2);font-size:0.8125rem;margin:4px 0 16px}
+.bars{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:12px;align-items:start}
+.grp{background:var(--card);border-radius:var(--r);padding:6px 0}
+.grp h3{font-size:0.8125rem;font-weight:600;color:var(--ink2);padding:10px 20px 4px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr) auto;gap:12px;align-items:center;padding:10px 20px;position:relative}
+.row+.row::before{content:"";position:absolute;top:0;left:20px;right:0;border-top:.5px solid var(--sep)}
+.row .n{font-weight:600;font-size:1rem;line-height:1.25}
+.row .n small{display:block;color:var(--ink2);font-size:0.8125rem;font-weight:400}
+.track{position:relative;height:6px;border-radius:3px;background:var(--fill)}
+.track::after{content:"";position:absolute;left:50%;top:-3px;bottom:-3px;border-left:1px solid var(--sep)}
+.bar{position:absolute;top:0;height:6px;border-radius:3px}
+.v{display:grid;justify-items:end;gap:4px;font-variant-numeric:tabular-nums;font-size:0.9375rem;font-weight:500}
+.pill{min-width:76px;text-align:center;border-radius:7px;padding:3px 8px;font-size:0.875rem;font-weight:600;color:#fff}
+.pill.na{background:var(--fill);color:var(--ink2)}
+.empty{color:var(--ink2);padding:24px 20px}
+@media(max-width:600px){.row{grid-template-columns:minmax(0,1fr) auto;padding:10px 16px}.row .track{grid-column:1/-1;grid-row:2}.row+.row::before{left:16px}.grp h3{padding-inline:16px}}
+</style>
+<main>
+<section id="mkt" class="band" aria-labelledby="mkt-title">
+ <div class="wrap">
+  <h2 id="mkt-title">隔夜市场</h2>
+  <p class="note" id="mkt-note">12 月 30 日收盘与当日涨跌幅（%），收益率为基点变动（bp）；部分指数为 Trading Economics 的 CFD 报价或新闻条目数值，可能与交易所官方收盘略有差异；条形长度按同组最大变动缩放，绿色上涨、红色下跌</p>
+  <div class="bars" id="bars"></div>
+ </div>
+</section>
+
+<style>
+.region .wrap>h2{font-size:clamp(1.5rem,3vw + .5rem,1.875rem);font-weight:700;letter-spacing:-.005em;line-height:1.15;display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline}
+.region h2 small{font-size:0.9375rem;color:var(--ink2);font-weight:400;letter-spacing:0}
+.items{display:grid;gap:12px;margin-top:14px}
+section.region{content-visibility:auto;contain-intrinsic-size:auto 1400px}
+article{background:var(--card);border-radius:var(--r);padding:clamp(1.125rem,2.4vw + .5rem,1.5rem)}
+article h3{font-size:1.25rem;font-weight:600;line-height:1.3;letter-spacing:0}
+article .fact{margin:10px 0 14px;font-size:1rem}
+article dl{display:grid;grid-template-columns:minmax(0,5.5em) minmax(0,1fr);margin:0;font-size:0.96875rem;border-top:.5px solid var(--sep)}
+article dt,article dd{padding:10px 0;border-bottom:.5px solid var(--sep)}
+article dt{color:var(--ink2);font-size:0.875rem;padding-top:12px}
+article dd{margin:0}
+article dd p{margin:0 0 10px}
+article dd p:last-child{margin-bottom:0}
+article dl>:nth-last-child(-n+2){border-bottom:0}
+article dd b{color:var(--ink);font-weight:600}
+article .src{margin:12px 0 0;font-size:0.8125rem;color:var(--ink2)}
+@media(max-width:600px){article dl{grid-template-columns:1fr}article dt{border:0;padding:10px 0 0}article dd{padding-top:2px}}
+</style>
+<style>
+#regions h2{font-size:clamp(1.5rem,3vw + .5rem,1.875rem);font-weight:700;letter-spacing:-.005em}
+.index{list-style:none;margin:14px 0 0;padding:0;overflow:hidden;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));column-gap:0;background:var(--card);border-radius:var(--r)}
+.index li{position:relative;margin-top:-1px;border-top:.5px solid var(--sep)}
+.index a{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:2px 12px;min-height:56px;padding:10px 20px;color:var(--ink);text-decoration:none}
+.index a:hover{background:var(--fill)}
+.index b{font-weight:600}
+.index small{grid-column:1;color:var(--ink2);font-size:.875rem;line-height:1.35}
+.index svg{grid-column:2;grid-row:1/span 2;width:14px;height:14px;fill:none;stroke:var(--ink2);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+</style>
+<section id="regions" class="band" aria-labelledby="regions-title">
+ <div class="wrap">
+  <h2 id="regions-title">各地区</h2>
+  <ul class="index">
+   <li><a href="#us"><b>美国</b><small></small><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M5 2.5 9.5 7 5 11.5"/></svg></a></li>
+   <li><a href="#cn"><b>中国大陆</b><small></small><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M5 2.5 9.5 7 5 11.5"/></svg></a></li>
+   <li><a href="#eu"><b>欧盟</b><small></small><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M5 2.5 9.5 7 5 11.5"/></svg></a></li>
+   <li><a href="#jp"><b>日本</b><small></small><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M5 2.5 9.5 7 5 11.5"/></svg></a></li>
+   <li><a href="#au"><b>澳洲</b><small></small><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M5 2.5 9.5 7 5 11.5"/></svg></a></li>
+   <li><a href="#me"><b>中东</b><small></small><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M5 2.5 9.5 7 5 11.5"/></svg></a></li>
+   <li><a href="#asean"><b>东盟</b><small></small><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M5 2.5 9.5 7 5 11.5"/></svg></a></li>
+   <li><a href="#global"><b>全球其他</b><small></small><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M5 2.5 9.5 7 5 11.5"/></svg></a></li>
+  </ul>
+ </div>
+</section>
+<!-- SLOT:regions
+每个地区一个 <section class="band region" id="us|cn|eu|jp|au|me|asean|global">，内含 <div class="wrap"><h2>地区名<small>一句话概括</small></h2><div class="items">若干 article</div></div>
+每条 article 结构：
+<article>
+ <h3>新闻标题（陈述结论）</h3>
+ <p class="fact">事实：发生了什么、关键数字、与预期/前值对比</p>
+ <dl>
+  <dt>理论框架</dt><dd><b>理论名称（English term）</b>：如何解释该事件</dd>
+  <dt>传导机制</dt><dd>利率/汇率/信贷/资产价格/预期等渠道</dd>
+  <dt>市场含义</dt><dd>对利率、汇率、股市、商品的含义</dd>
+  <dt>不确定性</dt><dd>反方观点、数据局限、需观察的指标</dd>
+ </dl>
+ <p class="src">来源：<a href="URL">机构 · 标题</a></p>
+</article>
+-->
+<section class="band region" id="us"><div class="wrap"><h2>美国<small>FOMC 纪要显示“几乎所有”官员认为还需加息；利率与芯片法案压制科技股</small></h2><div class="items">
+ <article>
+ <h3>FOMC 12 月纪要：“几乎所有”与会者认为进一步加息可能是合适的，少数人不排除单次超过 25 bp</h3>
+ <p class="fact">事实：美联储于美东 12 月 30 日 14:00（墨尔本 12 月 31 日 06:00）公布 12 月 8–9 日会议纪要。该次会议以 12–0 一致通过加息 25 bp 至 4.00%–4.25%，为 2026 年第二次加息。纪要称多数与会者认为通胀回落进展已经“停滞”（stalled），“几乎所有”与会者判断在基准情形下进一步加息可能合适；有两位左右官员表示，若通胀没有令人信服的进展，单次加息幅度大于 25 bp 也可能合适。几乎所有人认为通胀风险偏上行；增长方面的下行风险包括 AI 投资被重新评估、能源与地缘风险、网络安全事件和消费动能减弱。资产负债表方面，委员会维持“充足准备金”框架，可在需要时购买短期国债。The National 报道，经济预测中委员在 2027 年再加息两次还是三次之间存在分歧；11 月通胀 3.8%，为近三年高位。Trading Economics 报道纪要公布前市场隐含 1 月加息概率约 83.8%，2027 年合计定价约 56 bp 加息；核心 PCE 为 3.4%，是三年高位。</p>
+ <dl>
+  <dt>理论框架</dt><dd><p><b>泰勒规则与泰勒原则（Taylor rule; Taylor principle）</b>：当通胀持续高于目标时，名义政策利率的上调幅度应大于通胀的上升幅度，使实际利率上升，才能抑制需求。纪要里“进展停滞”和“可能需要更大幅度加息”的表述，正是官员认为当前实际利率还不够紧的信号。</p><p><b>前瞻指引（forward guidance）与预期渠道</b>：纪要本身不改变利率，但通过公布委员的倾向改变市场对未来路径的预期，从而提前影响长端利率和美元。</p></dd>
+  <dt>传导机制</dt><dd>预期渠道：短端利率期货上调 1 月及 2027 年加息定价 → 利率渠道：美债 10Y 维持在约 5.08% → 汇率渠道：美元指数接近 22 个月高位 → 资产价格渠道：贴现率上升压低长久期股票估值，并降低无息资产黄金的吸引力。</dd>
+  <dt>市场含义</dt><dd>纪要公布当天美债 10Y 基本持稳在 5.05% 上方（Trading Economics），说明鹰派信息大部分已被定价；美元与黄金的反应（美元走强、黄金跌至一个月低点）更明显。这是解读，不构成交易建议。</dd>
+  <dt>不确定性</dt><dd>纪要反映的是三周前的信息，此后的数据可能改变判断；“几乎所有”没有给出具体人数。反方观点认为，11 月非农减少约 6,000 人、工资增长偏弱，若就业继续转弱，过度加息可能引发衰退（参见 Hürriyet 对就业数据的报道）。接下来看：美东 12 月 31 日初请失业金、1 月 26–27 日 FOMC 议息。</dd>
+ </dl>
+ <p class="src">来源：<a href="https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261209.pdf">Federal Reserve · FOMC 12 月 8–9 日会议纪要（PDF）</a> · <a href="https://www.thenationalnews.com/business/economy/2026/12/30/fed-minutes-rate-hikes/">The National · &#39;Almost all&#39; US Fed officials see more interest rate increases needed</a> · <a href="https://tradingeconomics.com/united-states/government-bond-yield">Trading Economics · US 10-Year Yield Holds Increase</a> · <a href="https://www.hurriyetdailynews.com/federal-reserve-takes-its-fight-against-inflation-into-2027-231060">Hürriyet Daily News · Federal Reserve takes its fight against inflation into 2027</a></p>
+ </article>
+ <article>
+ <h3>美股收跌约 0.8%，芯片股领跌：高利率叠加对华芯片出口管制法案</h3>
+ <p class="fact">事实：12 月 30 日（美东周三），按 Trading Economics 的 CFD 报价，S&amp;P 500 约 7,325.92（−0.84%），Nasdaq-100 约 27,525（−0.72%）；道指约 −0.9%（该站两处数据不一致）。CFD 报价可能与交易所官方收盘略有差异。个股方面，Nvidia 约 −2.5% 至 −2.7%，Applied Materials、Lam Research 各约 −3%，Meta 约 −2.3%，Alphabet 约 −1.2%（延续 Gemini 代码被窃报道的影响）；网络安全股 Palo Alto、Fortinet、CrowdStrike 约 +3% 至 +3.4%。背景是新的对华芯片出口管制立法：据 Quartz 报道，该法案把芯片分为“restricted”（含 Blackwell）和“covered”（含 H200）两档，商务部不得向中国境内企业发放 restricted 芯片许可，并禁止向总部在中国等国的企业出售先进制造设备；其中设备限制设有 150 天盟友协调期，可能推迟到 2027 年末才落地。</p>
+ <dl>
+  <dt>理论框架</dt><dd><p><b>股利贴现模型与久期（dividend discount model; equity duration）</b>：成长股的现金流更多分布在远期，贴现率上升对其现值的压缩更大，所以加息预期下科技股跌幅通常大于大盘。</p><p><b>政策不确定性溢价（policy uncertainty premium）</b>：出口管制降低了中国市场收入的可得性，也增加了监管路径的不确定性，投资者要求更高的风险溢价，相关公司估值因此下调。</p></dd>
+  <dt>传导机制</dt><dd>利率渠道（贴现率上升）与盈利预期渠道（对华销售受限）同时作用于半导体板块；网络安全股上涨反映资金向“安全需求”板块轮动，与纪要把网络安全列为风险之一相呼应。</dd>
+  <dt>市场含义</dt><dd>美股节前成交清淡，单日波动可能被放大；半导体供应链（日韩台）对此类消息更敏感，当天 KOSPI 中 SK hynix、三星明显下跌即为例证。</dd>
+  <dt>不确定性</dt><dd>法案生效日期各方报道不一（1 月 1 日或 2 日），且设备条款有豁免空间，实际影响取决于商务部执行细则和中方反应。节假日行情的信号意义有限，可在 1 月首周成交恢复后再看。</dd>
+ </dl>
+ <p class="src">来源：<a href="https://tradingeconomics.com/united-states/stock-market">Trading Economics · US stock market（12/30）</a> · <a href="https://qz.com/what-the-new-law-does-to-nvidia-chip-sales-to-china">Quartz · The new U.S. chip law tightens Nvidia sales to China in several ways</a></p>
+ </article>
+</div></div></section>
+
+<section class="band region" id="cn"><div class="wrap"><h2>中国大陆<small>政策托底助 A 股反弹，沪深 300 +0.98%；央行警示债市投机，10Y 小升</small></h2><div class="items">
+ <article>
+ <h3>沪深 300 涨 0.98%：国企增持回购与以旧换新补贴延续至 2027 年提振情绪</h3>
+ <p class="fact">事实：12 月 30 日上证指数收于约 3,584（+0.59%），沪深 300 收于 3,950.52（+0.98%），深证成指 +0.1%（Trading Economics）。该站报道的利好包括：鼓励国有企业加大股票回购与增持；消费品以旧换新补贴延续至 2027 年，首批 400 亿元 2027 年超长期特别国债已发行。科技股疲弱和中美芯片管制摩擦限制了涨幅。两大指数仍有望录得 2022 年以来最差年度表现，上证年内约 −10%。同日港股恒生指数涨约 1.0% 至 22,724。</p>
+ <dl>
+  <dt>理论框架</dt><dd><p><b>财政乘数（fiscal multiplier）</b>：以旧换新补贴是定向的消费刺激，其效果取决于边际消费倾向以及是否只是把未来消费提前（跨期替代）。</p><p><b>信号理论（signalling theory）</b>：国企回购和增持向市场传递“管理层或股东认为股价被低估”的信号，可以在短期内降低风险溢价。</p></dd>
+  <dt>传导机制</dt><dd>财政资金 → 耐用品消费 → 相关行业盈利预期；回购 → 流通股供给减少与信心改善 → 股票风险溢价下降。</dd>
+  <dt>市场含义</dt><dd>政策托底更多体现在指数下方的支撑，而非趋势反转；煤炭、汽车玻璃、石化等板块领涨，偏向价值和周期。</dd>
+  <dt>不确定性</dt><dd>以往补贴存在“透支效应”，2027 年的边际效果可能递减。外部方面，美国芯片法案生效后中方是否采取反制仍不确定。今天中午公布的 12 月官方 PMI 将检验需求是否改善。</dd>
+ </dl>
+ <p class="src">来源：<a href="https://tradingeconomics.com/china/stock-market">Trading Economics · China stock market（12/30）</a> · <a href="https://tradingeconomics.com/hong-kong/stock-market">Trading Economics · Hang Seng（12/30）</a></p>
+ </article>
+ <article>
+ <h3>人民银行警示债市过度投机，中债 10Y 小升至约 1.5545%</h3>
+ <p class="fact">事实：据 Trading Economics，12 月 30 日中国 10 年期国债收益率约 1.5545%，上升约 1 bp；一个月下降约 2 bp，一年下降约 31 bp。报道称人民银行提醒防范债市过度投机，表示将关注主要机构的非理性交易；收益率曾于 12 月中旬短暂跌破 1.5%。2027 年超长期特别国债开始发行，也引发对供给增加的担忧。该页面未给出具体公开市场操作规模。</p>
+ <dl>
+  <dt>理论框架</dt><dd><p><b>利率期限结构中的期限溢价（term premium）</b>：当长端收益率因“宽松预期 + 资金追逐”被压到很低时，期限溢价可能接近零甚至为负；央行的口头提醒等于提示久期风险，促使期限溢价回升。</p><p><b>宏观审慎（macroprudential policy）</b>：央行在不改变政策利率的情况下，通过窗口指导抑制金融体系内单边押注带来的系统性风险。</p></dd>
+  <dt>传导机制</dt><dd>口头指引 → 机构降低杠杆和久期 → 长端收益率小幅回升 → 银行等持债机构的估值风险下降；同时新增国债供给对价格形成压力。</dd>
+  <dt>市场含义</dt><dd>1.5% 一带成为观察“央行容忍底线”的位置；中美利差仍在约 350 bp 以上（5.08% 对 1.55%），这对人民币构成持续压力（解读）。</dd>
+  <dt>不确定性</dt><dd>基本面上通缩压力（11 月 PMI 出厂价格分项 46.3）仍支持低利率，央行警示的效果可能是短期的；若 PMI 再度走弱，市场可能重新压低收益率。</dd>
+ </dl>
+ <p class="src">来源：<a href="https://tradingeconomics.com/china/government-bond-yield">Trading Economics · China 10Y（12/30）</a> · <a href="https://tradingeconomics.com/china/business-confidence">Trading Economics · China NBS Manufacturing PMI（11 月分项）</a></p>
+ </article>
+</div></div></section>
+
+<section class="band region" id="eu"><div class="wrap"><h2>欧盟<small>西班牙 12 月 CPI 降至 3.5%，低于预期；Euro Stoxx 50 九连涨</small></h2><div class="items">
+ <article>
+ <h3>西班牙 12 月 CPI 初值降至 3.5%（预期 3.7%，前值 4.0%），HICP 降至 3.4%</h3>
+ <p class="fact">事实：据 Trading Economics 12 月 30 日报道，西班牙 12 月 CPI 同比初值 3.5%，低于市场预期 3.7%，前值 4.0%（由 4.1% 修正）；环比 −0.2%。主要原因是私人车辆燃料价格降幅大于去年同期，旅游套餐价格涨幅放缓。欧盟统一口径 HICP 由 4.1% 降至 3.4%，为 3 月以来最低。页面列示核心通胀为 2.6%，与 11 月持平。同日 Euro Stoxx 50 约 6,325（约 +0.44%），为第九个连续上涨交易日；德国 10Y Bund 约 3.29%（约 +1 bp）。ECB 政策利率为 2.90%，市场预期 2 月暂停、3 月再加 25 bp 的概率约 60%。</p>
+ <dl>
+  <dt>理论框架</dt><dd><p><b>供给冲击与“看穿”原则（supply shock; looking through）</b>：能源价格带来的通胀是供给冲击，央行通常只在其扩散到核心通胀和工资时才回应。本次总体通胀下降主要来自燃料，而核心持平在 2.6%，说明能源对总体指标的拉动在减弱。</p><p><b>预期增广菲利普斯曲线（expectations-augmented Phillips curve）</b>：只要通胀预期没有上移，总体通胀可随能源回落而回落，无需以大幅失业为代价。</p></dd>
+  <dt>传导机制</dt><dd>油价下跌 → 燃料价格 → 总体 CPI 回落 → 市场下调对 ECB 3 月加息的预期 → 欧元区短端利率与欧元汇率受压。</dd>
+  <dt>市场含义</dt><dd>若 1 月初的德国、法国和欧元区数据同样偏软，ECB 3 月加息定价可能下降，对欧元形成压力；欧元兑美元已跌至约 1.0598。</dd>
+  <dt>不确定性</dt><dd>西班牙只是欧元区一个成员国，且为初值；能源价格受中东局势影响波动大，可能很快反转。还需关注欧元区 1 月初公布的 12 月 HICP 初值（日期未核实）。</dd>
+ </dl>
+ <p class="src">来源：<a href="https://tradingeconomics.com/spain/inflation-cpi">Trading Economics · Spain Inflation Rate（12 月初值）</a> · <a href="https://tradingeconomics.com/euro-area/stock-market">Trading Economics · Euro area stock market（12/30）</a> · <a href="https://tradingeconomics.com/germany/government-bond-yield">Trading Economics · Germany 10Y（12/30）</a></p>
+ </article>
+</div></div></section>
+
+<section class="band region" id="jp"><div class="wrap"><h2>日本<small>日经 225 全年收于 61,022，年涨逾 20%；JGB 10Y 回落至约 2.79%</small></h2><div class="items">
+ <article>
+ <h3>日经 225 年末收于 61,022（+0.44%），全年上涨逾 20%；航运股领涨</h3>
+ <p class="fact">事实：12 月 30 日为东京市场 2026 年最后交易日，日经 225 收于 61,022，上涨 267 点（+0.44%），连续第二日上涨；1 月 4 日恢复交易（Trading Economics）。商船三井、川崎汽船、日本邮船涨约 3.9%–4.8%；欧姆龙、村田制作所、夏普跌约 1.7%–2.0%。全年驱动包括 AI 相关投资（半导体设备、存储芯片、数据中心）、企业盈利与治理改革、加息带来的银行利润改善；Kioxia 年内上涨逾 150%。日本 10Y 国债收益率约 2.785%，下跌约 1 bp，从三周高点回落，科技股疲弱带来避险需求。BoJ 12 月加息 25 bp 至 1.50%，会议意见摘要显示委员认为日元疲弱可能推高进口成本与通胀。</p>
+ <dl>
+  <dt>理论框架</dt><dd><p><b>公司治理与估值重估（corporate governance; valuation re-rating）</b>：东证所推动企业提升资本效率（如市净率低于 1 的整改要求），提高股东回报，被认为降低了日本股票的风险溢价。</p><p><b>汇率传导（exchange rate pass-through）</b>：日元贬值抬高进口价格，同时以日元计价增厚出口企业盈利，这两点分别解释了 BoJ 的通胀担忧和日股的盈利支撑。</p></dd>
+  <dt>传导机制</dt><dd>弱日元 → 出口商日元盈利上升 → 股指走强；弱日元 → 进口通胀 → BoJ 加息 → JGB 收益率上行 → 银行净息差改善。</dd>
+  <dt>市场含义</dt><dd>美日利差仍大（5.08% 对 2.79%），这是 USD/JPY 维持在 162 附近的重要原因；若 BoJ 1 月继续加息，日元可能获得支撑，出口股的汇率红利减少（解读）。</dd>
+  <dt>不确定性</dt><dd>该站 CFD 报价与指数收盘不一致（JP225 CFD 当天 −0.34%），以指数收盘为准。AI 估值偏高和美国芯片出口管制是 2027 年的主要风险；节假日期间（1 月 1–3 日）休市，海外消息可能在 1 月 4 日集中反映。</dd>
+ </dl>
+ <p class="src">来源：<a href="https://tradingeconomics.com/japan/stock-market">Trading Economics · Nikkei 225（12/30）</a> · <a href="https://tradingeconomics.com/japan/government-bond-yield">Trading Economics · Japan 10Y（12/30）</a></p>
+ </article>
+</div></div></section>
+
+<section class="band region" id="au"><div class="wrap"><h2>澳洲<small>ASX 200 持平于 9,075.8，七连涨结束；铁矿石跌至四年低点</small></h2><div class="items">
+ <article>
+ <h3>ASX 200 微跌 0.02%：能源股上涨，矿业股受铁矿石四年低点拖累</h3>
+ <p class="fact">事实：12 月 30 日 ASX 200 收于约 9,075.8，下跌 0.02%，结束七连涨（Trading Economics 称“几乎持平于 9,076”，该站另一处 9,019 的数字与之不符，本页以前者为准）。能源、必需消费和零售上涨，Woodside +1.4%、Santos +1.3%、Ampol +1.2%；科技、商业服务和矿业下跌，BHP −0.3%、Rio Tinto −0.5%、Fortescue −1.8%。铁矿石跌至 US$88.30/吨，为 2022 年 11 月以来最低，12 个月下跌约 17.4%。澳洲 10Y 国债收益率约 4.86%。12 月 31 日为缩短交易时段。RBA 现金利率为 4.85%（今年加息五次），12 月会议纪要称利率可能已高到足以压低通胀，但政策需在一段时间内保持限制性；市场对 2027 年 5 月降息的概率约为一半。</p>
+ <dl>
+  <dt>理论框架</dt><dd><p><b>贸易条件（terms of trade）</b>：铁矿石是澳洲最大出口商品，价格下跌意味着贸易条件恶化，国民收入和政府税收（矿业特许权使用费、公司税）随之受压，并通常伴随澳元走弱。</p><p><b>荷兰病的逆向调整（Dutch disease, in reverse）</b>：资源价格下行时，资源部门收缩、澳元贬值，反而有利于非资源可贸易部门（如教育、旅游）恢复竞争力。</p></dd>
+  <dt>传导机制</dt><dd>铁矿石价格 → 矿企盈利与股价 → ASX 指数中的资源权重；贸易条件 → 澳元（AUD/USD 约 0.6472，−0.35%）→ 进口价格 → 通胀，这会使 RBA 的降息判断更复杂。</dd>
+  <dt>市场含义</dt><dd>对 Monash 学生较实际的含义：澳元走弱时，以人民币换澳元的学费与生活费成本相对下降；但进口商品价格可能上升（解读，不构成换汇建议）。</dd>
+  <dt>不确定性</dt><dd>铁矿石价格高度依赖中国钢铁需求与地产周期，今天中午中国 PMI 是近期指标。澳洲本土重要数据要到 1 月上旬才恢复发布（据 Trading Economics），节前行情信号有限。</dd>
+ </dl>
+ <p class="src">来源：<a href="https://tradingeconomics.com/australia/stock-market">Trading Economics · ASX 200（12/30）</a> · <a href="https://tradingeconomics.com/commodity/iron-ore">Trading Economics · Iron Ore Hits 4-year Low</a> · <a href="https://tradingeconomics.com/australia/government-bond-yield">Trading Economics · Australia 10Y</a></p>
+ </article>
+</div></div></section>
+
+<section class="band region" id="me"><div class="wrap"><h2>中东<small>海峡油流未中断、美国库存大增，Brent 跌约 2% 至 US$85.4</small></h2><div class="items">
+ <article>
+ <h3>Brent 跌约 2% 至约 US$85.4：EIA 原油库存大增 496 万桶，霍尔木兹航运仍在运转</h3>
+ <p class="fact">事实：12 月 30 日 Brent 约 US$85.4/桶，日跌约 2.0%（该站两处为 −2.01% 和 −2.13%），一个月下跌约 9.9%，但同比仍上涨约 40%。驱动因素：EIA 报告美国原油库存增加 496 万桶，为 8 月初以来最大单周增幅；尽管伊朗方面报告两艘油轮在海峡附近发生爆炸，另有一艘船只在沙特吉赞（Jazan）炼厂附近被击中，但霍尔木兹海峡的石油流动未中断，缓解了即时供应担忧。美伊冲突已接近第 11 个月，外交进展有限；市场预期 2027 年全球供应过剩，区域供应在恢复。该页面未提及 OPEC+ 新的政策变化。</p>
+ <dl>
+  <dt>理论框架</dt><dd><p><b>库存理论与便利收益（theory of storage; convenience yield）</b>：库存越高，持有现货的便利收益越低，现货价格相对期货承压。库存意外大增直接削弱“供应紧张”的定价。</p><p><b>地缘风险溢价（geopolitical risk premium）</b>：袭船事件推高的是“可能断供”的概率；只要实物流动未中断，风险溢价会逐步消退，这解释了“袭击持续但油价下跌”的现象。</p></dd>
+  <dt>传导机制</dt><dd>库存上升 → 期限结构走软 → 现货价格下跌 → 能源通胀回落预期（与西班牙 CPI 下降方向一致）→ 对央行的通胀压力略有减轻。</dd>
+  <dt>市场含义</dt><dd>油价回落利好原油进口国（日本、印度、东盟多数国家）的贸易收支；对海湾产油国财政和澳洲能源股（当天反而上涨，可能受前一日油价影响）偏负面（解读）。</dd>
+  <dt>不确定性</dt><dd>伊朗方面关于爆炸的说法与美方此前声明存在分歧，事件细节难以独立核实；若海峡航运真正受阻，风险溢价可能迅速回升。下一个检验点是 OPEC+ 1 月初会议（日期未核实）和下周 EIA 数据。</dd>
+ </dl>
+ <p class="src">来源：<a href="https://tradingeconomics.com/commodity/brent-crude-oil">Trading Economics · Brent crude oil（12/30）</a></p>
+ </article>
+</div></div></section>
+
+<section class="band region" id="asean"><div class="wrap"><h2>东盟<small>今日无重大事件</small></h2><div class="items">
+ <article>
+ <h3>今日无重大事件</h3>
+ <p class="fact">过去 24 小时未找到东盟各国央行或统计机构的重要发布。背景提示：印尼盾 12 月 29 日收于约 18,447.6（Trading Economics），仍接近历史低位；越南国家统计局通常在 1 月初公布全年 GDP。</p>
+ <p class="src">来源：<a href="https://tradingeconomics.com/indonesia/currency">Trading Economics · Indonesian Rupiah（12/29）</a></p>
+ </article>
+</div></div></section>
+
+<section class="band region" id="global"><div class="wrap"><h2>全球其他<small>黄金跌至一个月低点，全年料创 2013 年以来最大跌幅；美元年涨约 8.6%</small></h2><div class="items">
+ <article>
+ <h3>黄金跌至约 US$3,523，一个月低点；全年料录得 2013 年以来最大年度跌幅</h3>
+ <p class="fact">事实：12 月 30 日现货黄金约 US$3,523/盎司，日跌约 0.57%，一个月下跌约 2.3%，一年下跌约 18.4%，较 1 月约 US$5,595 的历史高点低 36% 以上；有望录得连续第四个月下跌（Trading Economics）。驱动因素是 FOMC 纪要显示进一步加息、美元走强和美债收益率高企；部分投资者在股市下跌时卖出黄金筹集现金。同日美元指数约 106.98（+0.16%），接近 22 个月高位，全年有望上涨约 8.6%，为 2015 年以来最强；韩国 KOSPI 下跌 1.16% 至约 5,177.80，SK hynix −3.46%、三星电子 −2.48%。</p>
+ <dl>
+  <dt>理论框架</dt><dd><p><b>实际利率与持有成本（real interest rate; opportunity cost of holding gold）</b>：黄金不产生利息，实际利率上升时持有黄金的机会成本上升，金价通常承压。</p><p><b>非抛补利率平价与 carry trade（uncovered interest parity; carry trade）</b>：美国利率相对其他经济体上升，吸引资本流入美元资产；UIP 理论上预示高息货币未来会贬值，但实证上常见“远期溢价之谜”，即高息货币反而继续升值一段时间。</p></dd>
+  <dt>传导机制</dt><dd>加息预期 → 美国实际利率与美元上行 → 以美元计价的黄金对非美买家更贵、需求下降；美元走强 → 新兴市场资本外流压力（印尼盾、韩元）。</dd>
+  <dt>市场含义</dt><dd>“强美元 + 高实际利率”组合对黄金、新兴市场货币和高估值成长股同时不利，这与当天的跨资产表现一致（解读）。</dd>
+  <dt>不确定性</dt><dd>央行购金和地缘风险可能在中期支撑金价，2026 年初金价创新高就与避险需求有关。美元已大幅上涨，若美国就业数据转弱、加息预期回落，美元可能回调。</dd>
+ </dl>
+ <p class="src">来源：<a href="https://tradingeconomics.com/commodity/gold">Trading Economics · Gold Falls to One-Month Low on Hawkish Fed Minutes</a> · <a href="https://tradingeconomics.com/united-states/currency">Trading Economics · Dollar Nears 22-Month High on Hawkish Fed Outlook</a> · <a href="https://tradingeconomics.com/south-korea/stock-market">Trading Economics · KOSPI（12/30）</a></p>
+ </article>
+</div></div></section>
+<!-- /SLOT:regions -->
+
+<style>
+#theory .wrap{background:var(--card);border-radius:var(--r);padding:clamp(1.25rem,3.4vw + .5rem,2.5rem)}
+#theory h2{font-size:clamp(1.5rem,3vw + .5rem,1.875rem);font-weight:700;letter-spacing:-.005em;line-height:1.2;max-width:28ch}
+#theory .body{max-width:68ch;margin-top:16px;font-size:1.0625rem}
+#theory .body p{margin:0 0 14px}
+#theory .body b{font-weight:600}
+#theory .refs{color:var(--ink2);font-size:0.875rem;border-top:.5px solid var(--sep);padding-top:14px;margin:18px 0 0}
+</style>
+<section id="theory" class="band">
+ <div class="wrap">
+  <!-- SLOT:theory：今日理论专栏，挑当天最重要的一条事件深入展开，含模型、文献（作者, 年份）与实证证据 -->
+  <h2>理论专栏：通胀“停滞”时，为什么央行要加得比通胀更多？</h2>
+  <div class="body">
+   <p><b>模型逻辑。</b>Taylor（1993）提出一个简单规则：政策利率 = 中性实际利率 r* + 当前通胀 + 0.5 ×（通胀 − 目标）+ 0.5 × 产出缺口。关键在于通胀前面的总系数是 1.5，大于 1。这就是<b>泰勒原则（Taylor principle）</b>：通胀每上升 1 个百分点，名义利率要上调超过 1 个百分点，实际利率才会上升，需求才会被压下来。若系数小于 1，通胀上升反而让实际利率下降，进一步刺激需求，通胀预期可能失去锚定。</p>
+   <p><b>放到今天的纪要里。</b>纪要说通胀回落进展已经“停滞”，并有官员提到单次加息可能超过 25 bp。用泰勒规则做一个纯示意计算：假设 r* = 1%、产出缺口为 0、通胀取核心 PCE 3.4%，规则利率 = 1 + 3.4 + 0.5 × 1.4 = 5.1%，高于当前 4.00%–4.25% 的区间。这只是在上述假设下的算术，r* 和产出缺口都无法直接观测，假设稍变结果就会明显不同；但它说明了为什么“多数官员认为政策还不够紧”在规则框架下是讲得通的。</p>
+   <p><b>实证证据。</b>Clarida、Galí 与 Gertler（2000）估计美联储的反应函数后发现，1979 年以前对通胀的反应系数小于 1，Volcker–Greenspan 时期明显大于 1，并认为前者与 1970 年代的通胀失控有关。这是支持泰勒原则最常被引用的证据之一，但也有争议：估计结果对使用实时数据还是修订数据、以及对模型设定较为敏感。另一大难点是 r*：Laubach 与 Williams（2003）用状态空间模型估计自然利率，发现其随时间变化且估计区间很宽。如果 r* 实际上比假设更高（例如因 AI 投资和财政赤字推高了投资需求），当前政策就比表面上更松；如果更低，继续加息就有过度紧缩的风险。这也正是纪要中委员在“再加两次还是三次”之间分歧的理论根源。</p>
+   <p class="refs">参考文献：Clarida, R., Galí, J., &amp; Gertler, M. (2000). Monetary policy rules and macroeconomic stability: Evidence and some theory. <i>The Quarterly Journal of Economics, 115</i>(1), 147–180. https://doi.org/10.1162/003355300554692<br>Laubach, T., &amp; Williams, J. C. (2003). Measuring the natural rate of interest. <i>The Review of Economics and Statistics, 85</i>(4), 1063–1070. https://doi.org/10.1162/003465303772815934<br>Taylor, J. B. (1993). Discretion versus policy rules in practice. <i>Carnegie-Rochester Conference Series on Public Policy, 39</i>, 195–214. https://doi.org/10.1016/0167-2231(93)90009-L</p>
+  </div>
+<!-- /SLOT:theory -->
+ </div>
+</section>
+
+<style>
+#cal h2,#src h2{font-size:clamp(1.5rem,3vw + .5rem,1.875rem);font-weight:700;letter-spacing:-.005em}
+.tw{overflow-x:auto;margin-top:14px;background:var(--card);border-radius:var(--r)}
+table{width:100%;border-collapse:collapse;font-size:0.9375rem}
+th,td{text-align:left;padding:12px 16px;border-bottom:.5px solid var(--sep);vertical-align:top}
+tr:last-child td{border-bottom:0}
+th{color:var(--ink2);font-weight:500;font-size:0.8125rem}
+.srcbox{margin-top:14px;background:var(--card);border-radius:var(--r)}
+.srcbox summary{display:flex;align-items:center;justify-content:space-between;min-height:52px;padding:0 20px;cursor:pointer;color:var(--tint);font-weight:500;list-style:none}
+.srcbox summary::-webkit-details-marker{display:none}
+.srcbox summary::after{content:"";width:8px;height:8px;border-right:2px solid var(--ink2);border-bottom:2px solid var(--ink2);transform:rotate(45deg);transition:transform .2s}
+.srcbox[open] summary::after{transform:rotate(-135deg)}
+.srcbox summary span{color:var(--ink2);font-weight:400;margin-left:8px;margin-right:auto}
+#src ol{margin:0;border-top:.5px solid var(--sep);padding:8px 20px 8px 2.6em;font-size:0.875rem;color:var(--ink2);background:var(--card);border-radius:var(--r)}
+#src li{padding:6px 0;border-bottom:.5px solid var(--sep)}
+#src li:last-child{border-bottom:0}
+footer{color:var(--ink2);font-size:0.8125rem;padding-top:0}
+@media(max-width:600px){.stack tr{padding-inline:16px;border-bottom:.5px solid var(--sep)}.stack tr:last-child{border-bottom:0}}
+</style>
+<section id="cal" class="band region">
+ <div class="wrap">
+  <h2>今日日历<small> 墨尔本时间</small></h2>
+  <div class="tw">
+  <!-- SLOT:calendar：<tr><td>时间</td><td>经济体</td><td>事件</td><td>前值 / 预期</td><td>关注点</td></tr> -->
+  <table class="stack"><thead><tr><th scope="col">时间</th><th scope="col">经济体</th><th scope="col">事件</th><th scope="col">前值 / 预期</th><th scope="col">关注点</th></tr></thead>
+  <tbody>
+   <tr><td>周四 12 月 31 日 10:00</td><td>澳洲</td><td>ASX 跨年夜缩短交易时段（收市时间未核实）</td><td>ASX 200 前收约 9,075.8</td><td>矿业股对铁矿石四年低点的反应</td></tr>
+   <tr><td>周四 12 月 31 日 约 12:30（北京 09:30，按惯例，未核实）</td><td>中国</td><td>12 月官方制造业与非制造业 PMI</td><td>制造业前值 49.4 / 预期 49.5</td><td>新订单、出口订单与出厂价格分项</td></tr>
+   <tr><td>周五 1 月 1 日 00:30（美东 12 月 31 日 08:30）</td><td>美国</td><td>初请失业金人数（截至 12 月 26 日当周）</td><td>前值 181K / 预期 185K</td><td>劳动力市场是否支撑 1 月加息</td></tr>
+   <tr><td>2027 年 1 月 1 日</td><td>全球</td><td>新年假期，多数市场休市；中国 2027 年关税调整方案实施</td><td>—</td><td>美国芯片出口管制法案生效日期报道不一（1 月 1 日或 2 日）</td></tr>
+   <tr><td>2027 年 1 月 4 日</td><td>日本</td><td>东京市场恢复交易</td><td>日经 225 年末收 61,022</td><td>假期海外消息集中反映</td></tr>
+   <tr><td>2027 年 1 月上旬（日期未核实）</td><td>澳洲</td><td>恢复重要数据发布，含 11 月 CPI</td><td>前值 4.9% / 预期 4.4%</td><td>RBA 2027 年 5 月降息概率</td></tr>
+   <tr><td>2027 年 1 月 14 日</td><td>西班牙</td><td>12 月 CPI 终值</td><td>初值 3.5% / 预期 3.5%</td><td>是否确认能源带动的回落</td></tr>
+   <tr><td>2027 年 1 月 21–22 日</td><td>日本</td><td>BoJ 议息</td><td>政策利率 1.50%</td><td>弱日元是否促成连续加息</td></tr>
+   <tr><td>2027 年 1 月 28 日 06:00（美东 1 月 27 日 14:00）</td><td>美国</td><td>FOMC 议息</td><td>4.00%–4.25%</td><td>加息 25 bp 还是更大幅度</td></tr>
+  </tbody></table>
+<!-- /SLOT:calendar -->
+  </div>
+ </div>
+</section>
+
+<section id="src" class="band region">
+ <div class="wrap">
+  <h2>来源</h2>
+  <details class="srcbox"><summary>查看全部来源<span id="srcn"></span></summary>
+  <!-- SLOT:sources：<ol><li><a href="URL">机构 · 标题 · 发布日期</a></li></ol> -->
+  <ol>
+   <li><a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm">Federal Reserve · Minutes of the FOMC, December 8–9, 2026（新闻稿）· 2026-12-30</a></li>
+   <li><a href="https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261209.pdf">Federal Reserve · FOMC 会议纪要 PDF · 2026-12-30</a></li>
+   <li><a href="https://www.thenationalnews.com/business/economy/2026/12/30/fed-minutes-rate-hikes/">The National · &#39;Almost all&#39; US Fed officials see more interest rate increases needed, minutes show · 2026-12-30</a></li>
+   <li><a href="https://tradingeconomics.com/united-states/government-bond-yield">Trading Economics · US 10-Year Yield Holds Increase · 2026-12-30</a></li>
+   <li><a href="https://tradingeconomics.com/united-states/interest-rate">Trading Economics · FOMC Sees More Rate Hikes Likely · 2026-12-30</a></li>
+   <li><a href="https://www.hurriyetdailynews.com/federal-reserve-takes-its-fight-against-inflation-into-2027-231060">Hürriyet Daily News · Federal Reserve takes its fight against inflation into 2027 · 2026-12-27</a></li>
+   <li><a href="https://tradingeconomics.com/united-states/stock-market">Trading Economics · US stock market · 2026-12-30</a></li>
+   <li><a href="https://qz.com/what-the-new-law-does-to-nvidia-chip-sales-to-china">Quartz · The new U.S. chip law tightens Nvidia sales to China in several ways · 2026-12-29</a></li>
+   <li><a href="https://tradingeconomics.com/united-states/jobless-claims">Trading Economics · US initial jobless claims calendar · 2026-12-30</a></li>
+   <li><a href="https://tradingeconomics.com/china/stock-market">Trading Economics · China stock market · 2026-12-30</a></li>
+   <li><a href="https://tradingeconomics.com/hong-kong/stock-market">Trading Economics · Hang Seng · 2026-12-30</a></li>
+   <li><a href="https://tradingeconomics.com/china/government-bond-yield">Trading Economics · China 10Y · 2026-12-30</a></li>
+   <li><a href="https://tradingeconomics.com/china/business-confidence">Trading Economics · China NBS Manufacturing PMI · 2026-11-30</a></li>
+   <li><a href="https://tradingeconomics.com/spain/inflation-cpi">Trading Economics · Spain Inflation Rate (Dec flash) · 2026-12-30</a></li>
+   <li><a href="https://tradingeconomics.com/euro-area/stock-market">Trading Economics · Euro area stock market · 2026-12-30</a></li>
+   <li><a href="https://tradingeconomics.com/germany/government-bond-yield">Trading Economics · Germany 10Y · 2026-12-30</a></li>
+   <li><a href="https://tradingeconomics.com/japan/stock-market">Trading Economics · Nikkei 225 · 2026-12-30</a></li>
+   <li><a href="https://tradingeconomics.com/japan/government-bond-yield">Trading Economics · Japan 10Y · 2026-12-30</a></li>
+   <li><a href="https://tradingeconomics.com/australia/stock-market">Trading Economics · ASX 200 · 2026-12-30</a></li>
+   <li><a href="https://tradingeconomics.com/australia/government-bond-yield">Trading Economics · Australia 10Y · 2026-12-30</a></li>
+   <li><a href="https://tradingeconomics.com/commodity/iron-ore">Trading Economics · Iron Ore Hits 4-year Low · 2026-12-30</a></li>
+   <li><a href="https://tradingeconomics.com/commodity/brent-crude-oil">Trading Economics · Brent crude oil · 2026-12-30</a></li>
+   <li><a href="https://tradingeconomics.com/indonesia/currency">Trading Economics · Indonesian Rupiah · 2026-12-29</a></li>
+   <li><a href="https://tradingeconomics.com/commodity/gold">Trading Economics · Gold Falls to One-Month Low on Hawkish Fed Minutes · 2026-12-30</a></li>
+   <li><a href="https://tradingeconomics.com/united-states/currency">Trading Economics · Dollar Nears 22-Month High on Hawkish Fed Outlook · 2026-12-30</a></li>
+   <li><a href="https://tradingeconomics.com/south-korea/stock-market">Trading Economics · KOSPI · 2026-12-30</a></li>
+   <li><a href="https://tradingeconomics.com/commodity/copper">Trading Economics · Copper · 2026-12-30</a></li>
+  </ol>
+<!-- /SLOT:sources -->
+  </details>
+  </div>
+</section>
+</main>
+<footer class="band"><div class="wrap"><p>本页由定时任务每天早上自动更新，仅供学习与研究参考，不构成投资建议。市场数据以各交易所及官方发布为准。</p></div></footer>
+
+<script>
+{
+// SLOT:data —— 每天替换此数组。c = 涨跌幅(%)，收益率类 unit:"bp" 时 c 为基点变动；v = 最新收盘值文本；g = 分组
+const M=[
+ {g:"股指",n:"S&P 500",r:"美国 · 12/30（TE CFD 报价）",v:"约 7,325.92",c:-0.84},
+ {g:"股指",n:"Nasdaq-100",r:"美国 · 12/30（TE CFD 报价）",v:"约 27,525",c:-0.72},
+ {g:"股指",n:"沪深 300",r:"中国大陆 · 12/30 收盘",v:"3,950.52",c:0.98},
+ {g:"股指",n:"恒生指数",r:"香港 · 12/30 收盘（TE 新闻条目）",v:"约 22,724",c:1.01},
+ {g:"股指",n:"日经 225",r:"日本 · 12/30 年末收盘",v:"61,022",c:0.44},
+ {g:"股指",n:"ASX 200",r:"澳洲 · 12/30 收盘",v:"约 9,075.8",c:-0.02},
+ {g:"股指",n:"STOXX 600",r:"欧洲 · 12/30（涨幅约 0.1%–0.2%，未得精确值）",v:"约 663",c:null},
+ {g:"利率",n:"美债 10Y",r:"美国 · 12/30",v:"5.08%",c:1,unit:"bp"},
+ {g:"利率",n:"中债 10Y",r:"中国大陆 · 12/30",v:"1.5545%",c:1,unit:"bp"},
+ {g:"利率",n:"Bund 10Y",r:"德国 · 12/30",v:"3.29%",c:1,unit:"bp"},
+ {g:"利率",n:"JGB 10Y",r:"日本 · 12/30",v:"2.785%",c:-1,unit:"bp"},
+ {g:"利率",n:"ACGB 10Y",r:"澳洲 · 12/30（TE 报价）",v:"4.86%",c:1,unit:"bp"},
+ {g:"汇率",n:"DXY",r:"美元指数 · 12/30",v:"106.98",c:0.16},
+ {g:"汇率",n:"USD/CNY",r:"人民币 · 12/30",v:"6.6615",c:-0.15},
+ {g:"汇率",n:"AUD/USD",r:"澳元 · 12/30",v:"0.6472",c:-0.35},
+ {g:"汇率",n:"USD/JPY",r:"日元 · 12/30",v:"162.41",c:-0.22},
+ {g:"汇率",n:"EUR/USD",r:"欧元 · 12/30",v:"1.0598",c:-0.26},
+ {g:"商品",n:"Brent",r:"原油 · 12/30",v:"约 US$85.4",c:-2.01},
+ {g:"商品",n:"黄金",r:"现货 · 12/30",v:"约 US$3,523/oz",c:-0.57},
+ {g:"商品",n:"铁矿石",r:"每吨 · 12/30（四年低点）",v:"US$88.30",c:-0.23},
+ {g:"商品",n:"铜",r:"每磅 · 12/30",v:"约 US$5.45",c:1.11}
+];
+// /SLOT:data
+const esc=s=>String(s).replace(/[&<>"']/g,ch=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));
+const groups=[...new Set(M.map(x=>x.g))];
+const el=document.getElementById('bars');
+const hasData=M.some(x=>typeof x.c==='number');
+if(!hasData){el.innerHTML='<div class="grp"><p class="empty">首期生成后显示主要股指、国债收益率、汇率与大宗商品的隔夜变动</p></div>';}
+else{
+ el.innerHTML=groups.map(g=>{
+  const rows=M.filter(x=>x.g===g);
+  const mx=Math.max(0.01,...rows.map(x=>Math.abs(x.c||0)));
+  return `<div class="grp"><h3>${esc(g)}</h3>`+rows.map(x=>{
+   const has=typeof x.c==='number',c=has?x.c:0,w=Math.abs(c)/mx*50,up=c>=0;
+   const u=x.unit==='bp'?' bp':'%';
+   const txt=has?(c>0?'+':'')+c.toFixed(x.unit==='bp'?1:2)+u:'无数据';
+   return `<div class="row"><div class="n">${esc(x.n)}<small>${esc(x.r)}</small></div><div class="track" aria-hidden="true"><div class="bar" style="${up?'left:50%':'right:50%'};width:${w}%;background:${up?'var(--up)':'var(--dn)'}"></div></div><div class="v">${esc(x.v)}<span class="pill${has?'':' na'}" style="${has?'background:'+(up?'var(--upbg)':'var(--dnbg)'):''}">${esc(txt)}</span></div></div>`;
+  }).join('')+'</div>';
+ }).join('');
+}
+const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const links=[...document.querySelectorAll('.dock a')];
+const map={top:'#top',mkt:'#mkt',regions:'#regions',us:'#regions',cn:'#regions',eu:'#regions',jp:'#regions',au:'#regions',me:'#regions',asean:'#regions',global:'#regions',theory:'#theory',cal:'#cal',src:'#cal'};
+const setCur=h=>links.forEach(a=>{if(a.getAttribute('href')===h)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current');});
+setCur('#top');
+for(const a of document.querySelectorAll('.index a')){const sm=document.querySelector(a.getAttribute('href')+' h2 small');if(sm)a.querySelector('small').textContent=sm.textContent;}
+const n=document.querySelectorAll('#src ol li').length;const sn=document.getElementById('srcn');if(sn&&n)sn.textContent=n+' 条';
+/* dock 选中状态：点击立即切换；滚动时按视口 35% 处所在分节同步；到底部时选中最后一项 */
+let lock=0,tick=false;
+const order=Object.keys(map).map(id=>document.getElementById(id)).filter(Boolean);
+const sync=()=>{if(Date.now()<lock)return;const se=document.scrollingElement||document.documentElement;if(se.scrollTop>0&&se.scrollTop+innerHeight>=se.scrollHeight-4){setCur('#cal');return;}const y=innerHeight*.35;let cur='top';for(const t of order){if(t.getBoundingClientRect().top<=y)cur=t.id;}setCur(map[cur]);};
+addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(()=>{tick=false;sync();});}},{passive:true});
+const pick=h=>{const id=(h||'').replace('#','');if(map[id]){setCur(map[id]);lock=Date.now()+800;}};
+for(const a of document.querySelectorAll('.dock a,.index a'))a.addEventListener('click',()=>pick(a.getAttribute('href')));
+addEventListener('hashchange',()=>pick(location.hash));
+if(location.hash)pick(location.hash);else sync();
+if('IntersectionObserver' in window){
+ const mini=document.querySelector('.mini'),h1=document.getElementById('headline');
+ if(mini&&h1)new IntersectionObserver(es=>{mini.classList.toggle('on',!es[0].isIntersecting&&es[0].boundingClientRect.top<0);}).observe(h1);
+}
+}
+</script>
+</body>
+</html>
+
+</body></html>

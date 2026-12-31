@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "lang": "zh-CN",
+    "title": "主要经济体长期国债收益率、政策利率、通胀与利差（1990–2026）"
+  },
+  "datasets": {
+    "inflation": {
+      "description": "OECD 主要经济指标 CPI 总指数同比（经 FRED），澳大利亚为季度值、记在季度首月；空单元格表示该月无数据。",
+      "fixed": true,
+      "source": {
+        "format": "csv",
+        "kind": "file",
+        "name": "cpi_yoy_monthly.csv",
+        "url": "/_blob/9f728f1512c09da5e92877f833a4c5f7"
+      },
+      "title": "CPI 同比通胀率（月度，12 个经济体）",
+      "updated": {
+        "at": "2026-12-10T11:30:00Z",
+        "by": "Claude"
+      }
+    },
+    "policy": {
+      "description": "BIS 各国央行政策利率月末值；德、法、意 1999 年起、希腊 2001 年起为欧洲央行主要再融资利率。空单元格表示该月无政策利率。",
+      "fixed": true,
+      "source": {
+        "format": "csv",
+        "kind": "file",
+        "name": "policy_rates_monthly.csv",
+        "url": "/_blob/6bd15594d3dde6a59973893307bf3c5a"
+      },
+      "title": "央行政策利率（月末值，12个经济体）",
+      "updated": {
+        "at": "2026-12-10T09:20:00Z",
+        "by": "Claude"
+      }
+    },
+    "yields": {
+      "description": "11 个经济体为 OECD 主要经济指标长期利率月均值（经 FRED）；中国大陆为中债 10 年期国债收益率日度值（经东方财富）算成的月均值。空单元格表示该月无数据。",
+      "fixed": true,
+      "source": {
+        "format": "csv",
+        "kind": "file",
+        "name": "bond_yields_10y_monthly.csv",
+        "url": "/_blob/02cbd88dbf590e615ad8e7f09c7dd49c"
+      },
+      "title": "10年期国债收益率（月度，12个经济体）",
+      "updated": {
+        "at": "2026-12-10T08:55:00Z",
+        "by": "Claude"
+      }
+    }
+  }
+}

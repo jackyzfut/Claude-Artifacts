@@ -1,0 +1,813 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>中国市场早晚报</title>
+<meta name="claude:search" content="按华泰固收分析框架每日两次更新的中国市场早晚报，覆盖A股、港股、利率债、信用债、资金面、人民币汇率与宏观数据。采用苹果系统风格的分组卡片版式：宽屏左侧边栏、手机底部标签栏，正文有行情列表、五碗面信号、宏观象限、因子打分、关键指标、赔率胜率矩阵、事件解读和框架专栏。类似券商固收晨报或股票应用里的市场简报。">
+<meta name="color-scheme" content="light dark">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#f2f2f7,#000);--card:light-dark(#fff,#1c1c1e);--card2:light-dark(#f2f2f7,#2c2c2e);
+--label:light-dark(#000,#fff);--label2:light-dark(rgba(60,60,67,.78),rgba(235,235,245,.72));--label3:light-dark(rgba(60,60,67,.62),rgba(235,235,245,.56));
+--sep:light-dark(rgba(60,60,67,.22),rgba(84,84,88,.6));--fill:light-dark(rgba(120,120,128,.12),rgba(120,120,128,.28));
+--tint:light-dark(#0066cc,#4da3ff);--up:light-dark(#d70015,#ff6961);--dn:light-dark(#248a3d,#30d158);--upbg:#d70015;--dnbg:#1e7b34;--neu:light-dark(#636366,#8e8e93);
+--mat:light-dark(rgba(249,249,249,.78),rgba(28,28,30,.78));--r:18px;--side:264px;
+--font:-apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang SC","Hiragino Sans GB","Noto Sans SC","Microsoft YaHei",system-ui,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+@media (prefers-contrast:more){:root{--label2:light-dark(#3a3a3c,#ebebf5);--label3:light-dark(#48484a,#d1d1d6);--sep:light-dark(rgba(60,60,67,.5),rgba(235,235,245,.5));--tint:light-dark(#0040dd,#409cff)}}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--label);font:17px/1.55 var(--font);overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:var(--tint);text-decoration:none}a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--tint);outline-offset:2px;border-radius:6px}
+h1,h2,h3{margin:0;line-height:1.2;font-weight:700}
+.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.up{color:var(--up)}.dn{color:var(--dn)}
+.note{font-size:13px;color:var(--label3);margin:10px 4px 0;line-height:1.5}
+table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;padding:10px 12px;border-bottom:.5px solid var(--sep);vertical-align:top}
+tr:last-child td{border-bottom:0}th{color:var(--label2);font-weight:600;font-size:13px}td.n{font-variant-numeric:tabular-nums;white-space:nowrap}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding:10px 0;border-bottom:.5px solid var(--sep)}.stack tr:last-child{border-bottom:0}.stack td{display:flow-root;border:0;padding:3px 14px;padding-inline-start:calc(14px + 7.2em);text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6.8em;margin-inline-start:-7.2em;color:var(--label3);font-size:13px;white-space:normal}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<style>
+/* 表面材质：网页无法达到原生 Liquid Glass 的折射与流体质感（iPhone 的 WebKit 不支持背景折射），按设计原则退到第二优先级“柔和黏土”：不透明、圆润、内外双层柔和阴影，控件浮在内容之上 */
+:root{--clay:light-dark(#fbfbfd,#2a2a2d);--clay-hl:light-dark(rgba(255,255,255,1),rgba(255,255,255,.09));--clay-shade:light-dark(rgba(60,60,90,.07),rgba(0,0,0,.35));--clay-sh:light-dark(0 12px 28px rgba(60,60,90,.12),0 12px 28px rgba(0,0,0,.55));--clay-sh2:light-dark(0 2px 6px rgba(60,60,90,.08),0 2px 6px rgba(0,0,0,.4));--knob:light-dark(#fff,#3a3a3e);--lens:color-mix(in srgb,var(--tint) 12%,var(--knob))}
+.clay{position:fixed;background:var(--clay);border:.5px solid light-dark(rgba(60,60,90,.06),rgba(255,255,255,.06));box-shadow:inset 0 2px 1px var(--clay-hl),inset 0 -4px 8px var(--clay-shade),var(--clay-sh),var(--clay-sh2)}
+.clay a.on{box-shadow:inset 0 1px 0 var(--clay-hl),0 3px 8px light-dark(rgba(60,60,90,.14),rgba(0,0,0,.5)),0 1px 2px light-dark(rgba(60,60,90,.10),rgba(0,0,0,.4))}
+.clay a:active{transform:scale(.96)}
+.clay a{transition:background .2s,color .2s,transform .12s}
+@media (prefers-contrast:more){:root{--clay:var(--card)}.clay{border-color:var(--sep)}}
+/* 各层级的表面选择：L0 页面背景＝平面；L1 导航＝黏土·高浮起（上方 .clay）；L2 内容卡片＝黏土·低浮起（下方）；L3 卡片内的行、表格、标签、徽章＝平面，不叠加效果，避免层层套壳 */
+:root{padding:0;--clay-card:0 1px 2px light-dark(rgba(60,60,90,.06),rgba(0,0,0,.5)),0 6px 18px light-dark(rgba(60,60,90,.06),rgba(0,0,0,.3)),inset 0 1px 0 light-dark(rgba(255,255,255,.95),rgba(255,255,255,.06)),inset 0 -2px 5px light-dark(rgba(60,60,90,.03),rgba(0,0,0,.22))}
+@media (prefers-contrast:more){:root{--clay-card:0 0 0 1px var(--sep)}}
+.card,.thesis div,.pos div,.verdict,.qv,.pring div,.quad-wrap>.scroll,.tot div,#ind .ind-wrap>.scroll,.tw>.scroll,.q,article,#col .colcard,#fw details{box-shadow:var(--clay-card)}
+#side{top:max(12px,env(safe-area-inset-top));bottom:12px;left:max(12px,env(safe-area-inset-left));width:var(--side);border-radius:26px;padding:18px 10px 20px;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;z-index:20}
+#side .ttl{font-size:22px;font-weight:700;padding:4px 12px 12px}
+#side h3{font-size:13px;font-weight:600;color:var(--label3);margin:14px 12px 4px}
+#side a{display:flex;align-items:center;min-height:44px;padding:0 12px;border-radius:14px;color:var(--label);font-size:16px}
+#side a:hover{background:var(--fill);text-decoration:none}
+#side a.on{background:var(--lens);color:var(--tint);font-weight:600}
+#tabs,#sub{display:none}
+main{margin-left:calc(var(--side) + 24px);padding:0 max(24px,env(safe-area-inset-right)) 48px 24px}
+.wrap{max-width:1040px;margin:0 auto}
+@media(max-width:1023px){
+ #side{display:none}main{margin-left:0;padding:0 max(16px,env(safe-area-inset-right)) calc(110px + env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}
+ #tabs{display:flex;left:max(12px,env(safe-area-inset-left));right:max(12px,env(safe-area-inset-right));bottom:max(10px,env(safe-area-inset-bottom));z-index:20;border-radius:32px;padding:6px;gap:2px;max-width:560px;margin:0 auto}
+ #tabs a{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:54px;border-radius:26px;color:var(--label2);font-size:11px;font-weight:600;text-decoration:none;transition:background .2s,color .2s}
+ #tabs a svg{width:25px;height:25px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+ #tabs a.on{color:var(--tint);background:var(--lens)}
+ #sub{position:sticky;top:max(8px,env(safe-area-inset-top));z-index:15;gap:4px;margin:8px 0 0;padding:5px;border-radius:28px;overflow-x:auto;scrollbar-width:none;overscroll-behavior-x:contain}
+ #sub::-webkit-scrollbar{display:none}
+ #sub:not(:empty){display:flex}
+ #sub a{flex:none;display:inline-flex;align-items:center;min-height:44px;padding:0 15px;border-radius:22px;color:var(--label);font-size:15px;font-weight:500;white-space:nowrap;text-decoration:none;transition:background .2s,color .2s}
+ #sub a.on{background:var(--lens);color:var(--tint);font-weight:600}
+ main section{scroll-margin-top:76px}
+}
+</style>
+<nav id="side" class="clay" aria-label="报告目录">
+ <div class="ttl">中国市场早晚报</div>
+ <h3>概览</h3><a href="#top">核心结论</a><a href="#mkt">行情</a>
+ <h3>信号</h3><a href="#bowls">五碗面</a><a href="#quad">宏观象限与周期</a><a href="#factors">因子分析</a><a href="#ind">关键指标</a><a href="#inst">机构行为与供给</a><a href="#credit">信用与转债</a><a href="#global">海外、汇率与商品</a>
+ <h3>判断</h3><a href="#odds">赔率胜率矩阵</a><a href="#cycle">拐点与曲线</a><a href="#news">事件解读</a><a href="#col">框架专栏</a>
+ <h3>日程</h3><a href="#cal">接下来要看</a><a href="#arc">往期标题</a>
+ <h3>参考</h3><a href="#cover">框架覆盖</a><a href="#fw">框架速查</a><a href="#src">来源</a>
+</nav>
+<nav id="tabs" class="clay" aria-label="栏目">
+ <a href="#top" data-g="g1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V9m5 10V5m5 14v-7m5 7V8"/></svg>概览</a>
+ <a href="#bowls" data-g="g2"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h3l3-7 4 14 3-7h5"/></svg>信号</a>
+ <a href="#odds" data-g="g3"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M6 20h12M5 8h14M5 8l-3 6a3 3 0 0 0 6 0zm14 0-3 6a3 3 0 0 0 6 0z"/></svg>判断</a>
+ <a href="#cal" data-g="g4"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="3"/><path d="M4 10h16M9 3v4m6-4v4"/></svg>日程</a>
+ <a href="#cover" data-g="g5"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h9a4 4 0 0 1 4 4v12H9a4 4 0 0 1-4-4z"/><path d="M5 16a4 4 0 0 1 4-4h9"/></svg>参考</a>
+</nav>
+<main>
+<div class="wrap">
+<nav id="sub" class="clay" aria-label="本栏小节"></nav>
+
+<style>
+section{padding-top:28px}
+section>h2{font-size:22px;margin:0 4px 10px}
+section>h2 small{display:block;font-size:14px;font-weight:400;color:var(--label2);margin-top:6px;line-height:1.5}
+.card{background:var(--card);border-radius:var(--r);overflow:hidden}
+.card+.card{margin-top:12px}.grid2>.card+.card{margin-top:0}
+.pad{padding:16px}
+#top{padding-top:max(24px,env(safe-area-inset-top))}
+#top .eyebrow{font-size:15px;color:var(--label2);margin:0 4px 6px}
+#top h1{font-size:clamp(28px,4.4vw,34px);letter-spacing:-.01em;margin:0 4px 12px;max-width:26ch}
+.meta{font-size:14px;color:var(--label2);margin:0 4px}.meta b{color:var(--label);font-weight:600}
+.kind{display:inline-block;background:var(--tint);color:#fff;font-weight:600;font-size:13px;padding:2px 10px;border-radius:999px;margin-right:8px;vertical-align:1px}
+.thesis{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px;margin-top:18px}
+.thesis div{background:var(--card);border-radius:var(--r);padding:16px;font-size:16px}
+.thesis div span{display:block;font-size:13px;font-weight:600;color:var(--label2);margin-bottom:6px}
+.pos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:12px;margin-top:12px}
+.pos div{background:var(--card);border-radius:var(--r);padding:14px 16px;font-size:14px;color:var(--label2)}
+.pos div span{display:block;font-size:13px;color:var(--label3)}.pos br{display:none}.pos div b{display:block;font-size:19px;color:var(--label);margin:2px 0}
+</style>
+<header id="top" data-g="g1">
+ <p class="eyebrow">中国市场早晚报 · 华泰固收框架</p>
+ <h1 id="headline">美联储纪要放鹰，人民币升破6.67，今看PMI</h1>
+ <!-- SLOT:meta -->
+  <div class="meta"><span class="kind">早报</span>第 <b>20</b> 期 · 2026年12月31日 星期四 · 数据截至墨尔本时间 09:30（北京时间 06:30）</div>
+  <!-- /SLOT:meta -->
+ <!-- SLOT:thesis：三条核心判断，每条 <div><span>短标签</span>一句话判断</div> -->
+  <div class="thesis">
+   <div><span>外部 · 美联储纪要偏鹰</span>美东30日公布的12月会议纪要称，几乎所有与会者认为进一步加息可能合适，几位准备支持超过25bp的加息。美股三大指数跌0.8%–1.0%，美10年5.062%基本持平、30年升至5.477%，美元指数收106.999。外部约束这一项继续亮灯。</div>
+   <div><span>财政 · 2027年资金提前下达</span>六部门把四类贷款贴息延续到2027年底；发改委已下达2027年第一批超长期特别国债设备更新约490亿元、约2500个项目，另下达以旧换新资金400亿元。托底节奏前置，对债的含义仍在一季度供给。</div>
+   <div><span>资金与汇率 · 投放转正、人民币再升</span>30日央行隔夜逆回购2115亿元、净投放1085亿元。中间价6.6998，升破6.70；在岸人民币收6.6626、涨96个基点。10年国债收盘前约1.533%，在1.5%–1.55%区间内拉锯。</div>
+  </div>
+  <!-- /SLOT:thesis -->
+ <!-- SLOT:position：周期定位四格 -->
+  <div class="pos">
+   <div><span>增长</span><b>利润放缓</b><br>11月工业利润+4.9%；今天12:30看12月PMI</div>
+   <div><span>通胀</span><b>国内偏弱</b><br>PPI环比−0.3%（11月）；布伦特30日87.03美元</div>
+   <div><span>货币</span><b>宽，平稳跨年</b><br>30日净投放1085亿元；DR007 1.3561%（29日）</div>
+   <div><span>信用</span><b>紧，财政托底</b><br>贴息延续至2027年底；490亿元设备更新已下达</div>
+  </div>
+  <!-- /SLOT:position -->
+</header>
+
+<style>
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:12px}
+.list h3{font-size:13px;font-weight:600;color:var(--label2);padding:12px 16px 6px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto 6.2em;gap:12px;align-items:center;min-height:52px;padding:6px 16px;border-top:.5px solid var(--sep)}
+.row .n{font-size:16px}.row .v{font-variant-numeric:tabular-nums;font-size:16px;text-align:right}
+.pill{justify-self:end;min-width:6.2em;text-align:center;border-radius:8px;padding:4px 8px;font-weight:600;font-size:15px;font-variant-numeric:tabular-nums;color:#fff;background:var(--neu)}
+.pill.up{background:var(--upbg);color:#fff}.pill.dn{background:var(--dnbg);color:#fff}
+.sk{display:block;height:14px;border-radius:7px;background:var(--fill)}
+</style>
+<section id="mkt" data-g="g1">
+ <h2>行情<small>红色加 ▲ 表示上涨、绿色加 ▼ 表示下跌（A股习惯）；收益率与资金利率的变动单位为bp，▲ 代表利率上行、债价下跌。</small></h2>
+ <div id="board" class="grid2" aria-busy="true">
+  <div class="card list"><h3>正在载入行情</h3><div class="row"><span class="sk"></span><span class="sk" style="width:60px"></span><span class="sk"></span></div><div class="row"><span class="sk"></span><span class="sk" style="width:60px"></span><span class="sk"></span></div><div class="row"><span class="sk"></span><span class="sk" style="width:60px"></span><span class="sk"></span></div></div>
+ </div>
+ <!-- SLOT:mktnote -->
+  <p class="note">上一个中国交易日为30日（周三）。A股、港股为30日收盘；中证转债30日收盘值未取得（29日盘中曾触及404.67点的年内新低）。10年国债、10年国开、30年国债为同花顺7×24快讯30日15:36活跃券口径（10年1.533%、上行0.55bp），与上期24TopNews给出的29日1.512%来源不同、不能直接相减；新华财经30日稿称年末10年在1.5%–1.55%拉锯。国债期货30日收盘值未取得，看板列的是星岛11:38午盘值。DR001、DR007为29日加权值（21世纪经济报道引第一财经），30日值未取得；Shibor沿用29日值；沪市GC001本期未取得。在岸人民币为30日16:30收盘6.6626，31日03:00夜盘未取得；离岸只有30日16:13的6.6609。美股、美债、美元指数、原油、黄金、铜为美东30日收盘；纳斯达克中国金龙指数、富时A50夜盘、日经225当日值未取得；日本10年为29日旧值。人民币变动为美元兑人民币点数，负数代表人民币升值。</p>
+  <!-- /SLOT:mktnote -->
+</section>
+
+<style>
+.bowl{display:grid;grid-template-columns:8.5em 4.8em minmax(0,1fr);gap:12px 14px;padding:14px 16px;border-top:.5px solid var(--sep)}
+.bowl:first-child{border-top:0}
+.bowl b{font-size:16px}.bowl p{margin:0;font-size:16px}.bowl p small{display:block;color:var(--label2);margin-top:6px;font-size:14px;line-height:1.5}
+em.bull,em.bear,em.neu,.sig{font-style:normal;font-weight:600;font-size:13px;padding:3px 9px;border-radius:999px;align-self:start;text-align:center;white-space:nowrap}
+.bull{background:var(--upbg);color:#fff}.bear{background:var(--dnbg);color:#fff}.neu{background:var(--fill);color:var(--label)}
+.verdict{margin-top:12px;background:var(--card);border-radius:var(--r);padding:16px;font-size:16px}.verdict b{color:var(--tint)}
+@media(max-width:600px){.bowl{grid-template-columns:minmax(0,1fr) auto}.bowl p{grid-column:1/-1}}
+</style>
+<section id="bowls" data-g="g2">
+ <h2>五碗面：今日对债市的信号<small>基本面、政策面、投资者行为与供需、资金面、情绪估值与技术面。“偏多”指利率易下、债价易涨；“偏空”反之。</small></h2>
+ <div class="bowls-wrap"><!-- SLOT:bowls -->
+  <div class="bowls">
+   <div class="bowl"><b>① 基本面</b><em class="bull">偏多</em><p>没有新的月度数据：11月规上工业企业利润单月+4.9%（10月+20.1%），产成品存货同比+13.0%，1–11月地产投资−22.1%、固投−8.9%。今天12:30（北京9:30）公布12月官方PMI，是年内最后一次检验，重点看新订单−生产（11月为−1.1）与购进价格（11月49.5）。<small>框架：利率是债务融资的价格，看融资需求与实体回报；债市对总量“脱敏”，价重于量。</small></p></div>
+   <div class="bowl"><b>② 政策面</b><em class="neu">中性</em><p>财政：六部门把中小微企业、设备更新、服务业经营主体、个人消费四类贷款贴息延续到2027年12月31日，服务业贴息在原11类消费领域外纳入生活性服务业；发改委下达2027年第一批超长期特别国债设备更新约490亿元、约2500个项目，并下达以旧换新资金400亿元。国资委称配合证监会建立健全央企常态化稳市机制。货币：隔夜逆回购利率维持1.25%。都是延续性政策，没有总量上的超预期。<small>框架：财政已从慢变量变为快变量；降息三大约束中，汇率一项继续放松，但美联储加息预期让外部约束不降。</small></p></div>
+   <div class="bowl"><b>③ 机构行为与供需</b><em class="bear">偏空</em><p>供给：新华财经统计2026年国债发行215只、15.53万亿元，2027年1月、2月国债到期1.01万亿元、7345亿元；一季度地方债计划约1.30万亿元。资金方：新华财经称年末银行、保险提前入场锁定票息，理财、债基、保险接替为边际买盘；11月末境外机构持有银行间债券3.28万亿元。信用分层延续，万科整体方案细节未出。<small>框架：供给影响节奏不决定趋势；保险一季度集中配置，是超长端的季节性承接力量。</small></p></div>
+   <div class="bowl"><b>④ 资金面</b><em class="neu">中性</em><p>30日央行隔夜逆回购2115亿元（利率1.25%），到期1030亿元，净投放1085亿元。29日DR001 1.2490%（+0.09bp）、DR007 1.3561%（+2.37bp），DR007高于操作利率约11bp，跨年分层集中在7天。东方金诚王青预计31日DR001上行幅度控制在10bp以内；财通证券预计1月DR001在1.25%左右窄幅波动。1月5日、15日约1.2万亿元、1.4万亿元买断式逆回购到期，25日MLF到期9000亿元。<small>框架：政策利率→资金利率→短端→期限利差→长端；央行对资金面有绝对掌控力。</small></p></div>
+   <div class="bowl"><b>⑤ 情绪估值技术</b><em class="bear">偏空</em><p>10年−DR007约18bp（1.533%−29日DR007 1.3561%），远低于约73bp的中位数；30年−10年约36bp（1.897%−1.533%，同一快讯口径）。国债期货30日午盘全线上涨（30年+0.28%），但现券10年收盘前小幅上行，说明长端在1.5%附近没有新的方向。<small>框架：低利率环境下“收益率低就是最大的风险”；“一致预期未必错，要看仓位”。</small></p></div>
+  </div>
+  <div class="verdict">合成判断：<b>1 偏多 · 2 中性 · 2 偏空</b>（与上期相同）。30日的新信息有三条：财政把2027年的贴息与第一批特别国债资金提前落地，托底节奏前置；央行由净回笼转为净投放，资金平稳跨年；美联储纪要偏鹰，外部约束未降，但人民币继续逆美元升值。三者都不改变利率方向，10年在1.5%–1.55%区间拉锯。接下来决定方向的变量：今天12:30的12月PMI（新订单与购进价格）、元旦后DR007能否回到1.25%附近、1月5日买断式逆回购的续作方式、1月10日稀土暂停措施到期前的中美表态，以及两会前对超长期特别国债规模的预期。</div>
+  <!-- /SLOT:bowls --></div>
+</section>
+
+<style>
+.qt{min-width:620px}.qt th,.qt td{text-align:center;font-size:14px}.qt td:first-child,.qt th:first-child{text-align:left;color:var(--label2);white-space:nowrap}
+.qt .cur{background:color-mix(in srgb,var(--tint) 14%,transparent);font-weight:600}.qt th.cur{color:var(--tint)}
+.qt .part{box-shadow:inset 0 0 0 2px color-mix(in srgb,var(--up) 60%,transparent)}
+.qv{background:var(--card);border-radius:var(--r);padding:16px;margin:12px 0 0;font-size:16px}
+.pring{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px;margin-top:12px}
+.pring div{background:var(--card);border-radius:var(--r);padding:16px}
+.pring h3{font-size:16px;margin-bottom:8px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.pring ul{margin:0;padding-left:1.1em;font-size:15px;color:var(--label2)}.pring li{margin:4px 0}
+.quad-wrap>.scroll{background:var(--card);border-radius:var(--r);margin-top:8px}
+.hint{display:none;font-size:13px;color:var(--label3);margin:0 4px}
+@media(max-width:700px){.hint{display:block}}
+</style>
+<section id="quad" data-g="g2">
+ <h2>宏观象限与周期<small>框架中的四象限资产表与领先、同步、滞后指标体系（普林格周期）。蓝底为当前主象限，红框为残留特征。</small></h2>
+ <p class="hint">表格较宽，可左右滑动查看全部四个象限。</p>
+ <div class="quad-wrap"><!-- SLOT:quad -->
+  <div class="scroll qtwrap"><table class="qt">
+   <thead><tr><th></th><th class="cur">衰退</th><th>复苏</th><th>过热</th><th>滞涨</th></tr></thead>
+   <tbody>
+    <tr><td>基本面表现</td><td class="cur">增速下行、产能利用率下行、通胀下行、主动去库</td><td>增速上行、产能利用率上行、通胀下行、被动去库</td><td>增速上行、通胀上行、主动补库</td><td class="part">增速下行、通胀上行、被动补库</td></tr>
+    <tr><td>政策组合</td><td class="cur">紧信用、宽货币、宽财政</td><td>宽信用、宽货币、宽财政</td><td>宽信用、紧货币、紧财政</td><td>紧信用、紧货币、紧财政</td></tr>
+    <tr><td>最佳配置资产</td><td class="cur">债券</td><td>股票</td><td>大宗商品</td><td>现金</td></tr>
+    <tr><td>最佳股票风格</td><td class="cur">防御成长</td><td>周期成长</td><td>周期价值</td><td>防御价值</td></tr>
+   </tbody>
+  </table></div>
+  <p class="qv">当前定位：<b>衰退象限为主</b>（紧信用、宽货币、宽财政），<b>滞涨残影仍在</b>：11月工业利润单月增速从20.1%降到4.9%，产成品存货同比升至13.0%，是“增速下行、被动补库”的组合。30日的新信息继续指向“宽财政”（贴息延续、第一批490亿元设备更新与400亿元以旧换新资金下达）和“宽货币”（隔夜逆回购净投放1085亿元），信用端没有扩张迹象。A股30日银行、保险等权重上涨而4130只个股下跌，风格偏向高股息防御，与衰退象限一致。</p>
+  <div class="pring">
+   <div><h3>领先指标 <em class="bull">走弱</em></h3><ul><li>社融存量同比 7.0%；前11个月增量比上年少3.18万亿元</li><li>M1同比 4.2%（较上月 −0.2个百分点）</li><li>居民贷款 −3400亿元（居民中长贷偏弱）</li><li>两本账财政支出约 −3%（1–11月；本报推算）；2027年首批资金已下达</li></ul></div>
+   <div><h3>同步指标 <em class="neu">分化</em></h3><ul><li>工业增加值 4.6%（1–11月累计5.2%）；制造业PMI 49.4（今天公布12月）</li><li>社零 0.5%；1–11月固投 −8.9%</li><li>1–11月地产投资 −22.1%；商品房销售面积 −14.6%</li><li>出口（美元，11月）+30.2%；韩国12月全月出口1月1日公布（按惯例）</li></ul></div>
+   <div><h3>滞后指标 <em class="bull">利润放缓</em></h3><ul><li>1–11月规上工业企业利润 +14.8%（1–10月 +16.0%）</li><li>11月单月利润 +4.9%（10月 +20.1%）</li><li>产成品存货同比 +13.0%（10月末 +12.0%）</li><li>PMI从业人员 48.3（−0.1）；PMI原材料库存 47.8</li></ul></div>
+  </div>
+  <p class="note">普林格阶段判断：领先、同步、滞后三组指标同向走弱，仍处阶段 I（经济收缩、利率下行，“Buy Bonds”）。财政资金提前下达会让一季度两本账支出前置，若1月中旬公布的12月社融与M1企稳，领先指标可能先回暖，届时要提防切向股票的阶段 II。下一次检验：今天12月PMI（同步）、1月中旬12月金融数据（领先）、1月下旬12月工业利润（滞后，按惯例）。</p>
+  <!-- /SLOT:quad --></div>
+</section>
+
+<style>
+.ft{min-width:0}.sc{display:grid;grid-template-columns:1fr 1fr;width:88px;height:10px;position:relative;border-radius:5px;background:var(--fill)}
+.sc::before{content:"";position:absolute;left:50%;top:-3px;bottom:-3px;border-left:1.5px solid var(--label3)}
+.sc i{display:block;height:100%;border-radius:5px}.sc i.l{justify-self:end}.sc i.r{justify-self:start}
+.score{display:flex;align-items:center;gap:8px;white-space:nowrap}.score b{font-variant-numeric:tabular-nums;min-width:2.4em}
+.tot{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:12px}
+.tot div{background:var(--card);border-radius:var(--r);padding:14px 16px;font-size:14px;color:var(--label2)}.tot b{display:block;font-size:clamp(22px,6vw,28px);color:var(--label);font-variant-numeric:tabular-nums}
+</style>
+<section id="factors" data-g="g2">
+ <h2>因子分析<small>把宏观信息降维为增长、价格、货币、信用、估值、拥挤度、外部等因子。打分 −2 到 +2，正数代表利好该资产。</small></h2>
+ <div class="tot" id="ftot"></div>
+ <div class="card" style="margin-top:12px"><div class="scroll"><table class="ft stack" id="ftab"><thead><tr><th>因子</th><th>观测指标与最新值</th><th>历史参照</th><th>对利率债</th><th>对A股</th></tr></thead><tbody></tbody></table></div></div>
+ <!-- SLOT:factornote -->
+  <p class="note">本期更新：价格因子的布伦特改为30日结算87.03美元（−2.62%）；货币与资金改为30日净投放1085亿元、29日DR007 1.3561%；增长内需加入2027年第一批设备更新约490亿元已下达；外部因子更新为美元指数106.999、美10年5.062%与美联储纪要偏鹰、在岸人民币6.6626，A股打分由−2调为−1（30日港股涨1.01%、人民币续升；金龙指数当日值未取得）；风险偏好对A股维持0（成交1.25万亿元，但4130只下跌）。估值观测值为10年−DR007约18bp（10年为同花顺快讯口径）。两本账合计同比为本报推算，非官方口径；中证红利股息率4.46%为Wind 12月10日口径，沪深300当日股息率未取得。打分为本报按框架逻辑的定性判断，不是模型输出。</p>
+  <!-- /SLOT:factornote -->
+</section>
+
+<style>
+#ind h3{font-size:13px;font-weight:600;color:var(--label2);margin:18px 4px 8px}
+#ind .ind-wrap>h3:first-child{margin-top:0}
+#ind .ind-wrap>.scroll{background:var(--card);border-radius:var(--r)}
+@media(min-width:601px){#ind table{table-layout:fixed}#ind th:nth-child(1){width:27%}#ind th:nth-child(2){width:15%}#ind th:nth-child(3){width:18%}#ind th:nth-child(4){width:12%}}
+</style>
+<section id="ind" data-g="g2">
+ <h2>关键指标<small>按“观测债市的有效指标”五维度与资金、估值、外部三组整理；“—”表示本期未取得可核实的值。</small></h2>
+ <div class="ind-wrap"><!-- SLOT:indicators -->
+  <h3>价格信号</h3>
+  <div class="scroll"><table class="stack"><thead><tr><th>指标</th><th>最新</th><th>前值/参照</th><th>信号</th><th>框架用法</th></tr></thead><tbody>
+   <tr><td>PPI 同比 / 环比（11月）</td><td class="n">5.3% / −0.3%</td><td>5.7% / +0.7%</td><td><span class="sig bull">利多债</span></td><td>环比由涨转降，输入性有色、原油回落</td></tr>
+   <tr><td>PMI 主要原材料购进价格（11月）</td><td class="n">49.5</td><td>约56.8</td><td><span class="sig bull">利多债</span></td><td>领先PPI环比约1个月；今天12:30公布12月值</td></tr>
+   <tr><td>PMI 价格剪刀差（出厂−购进）</td><td class="n">−3.2</td><td>—</td><td><span class="sig bear">利空股</span></td><td>负值意味中游成本高于售价，利润被挤压</td></tr>
+   <tr><td>CPI / 核心CPI（11月）</td><td class="n">0.6% / 0.8%</td><td>0.7% / 0.8%</td><td><span class="sig bull">利多债</span></td><td>猪肉、鲜菜拖累；核心服务价格仍弱</td></tr>
+   <tr><td>布伦特原油（30日结算）</td><td class="n">87.03美元</td><td>▼ 2.62%；29日89.37美元</td><td><span class="sig bull">利多债</span></td><td>PPI“国外供给”维度：连续回落</td></tr>
+   <tr><td>国内成品油调价（24日24:00起）</td><td class="n">汽油每吨−275元，柴油−270元</td><td>92号汽油每升约−0.22元</td><td><span class="sig bull">利多债</span></td><td>CPI能源分项与PPI石油加工的直接输入</td></tr>
+   <tr><td>首次全国单抗类生物药集采（29日开标）</td><td>8个品种全部采购成功</td><td>24家企业45个产品拟中选</td><td><span class="sig neu">结构</span></td><td>医疗服务价格的结构性下行因素</td></tr>
+  </tbody></table></div>
+  <h3>融资需求与货币信用</h3>
+  <div class="scroll"><table class="stack"><thead><tr><th>指标</th><th>最新</th><th>前值/参照</th><th>信号</th><th>框架用法</th></tr></thead><tbody>
+   <tr><td>新增社融（11月）</td><td class="n">1.6万亿元</td><td>同比少增8915亿</td><td><span class="sig bull">利多债</span></td><td>其中企业债净融资−278亿元，信用事件拖累</td></tr>
+   <tr><td>M1 − M2 剪刀差（11月）</td><td class="n">−2.9个百分点</td><td>4.2% vs 7.1%</td><td><span class="sig bull">利多债</span></td><td>M1代表资金活化，剪刀差为负说明实体活力弱</td></tr>
+   <tr><td>存款增速 − 贷款增速（11月）</td><td class="n">+3.0个百分点</td><td>7.6% vs 4.6%</td><td><span class="sig bull">利多债</span></td><td>预防性储蓄强、银行资产荒，资金流向债券</td></tr>
+   <tr><td>居民贷款（11月）</td><td class="n">−3400亿元</td><td>—</td><td><span class="sig bull">利多债</span></td><td>居民部门仍在去杠杆，地产与消费需求弱</td></tr>
+   <tr><td>LPR（12月21日）</td><td class="n">3.0% / 3.5%</td><td>连续19个月不变</td><td><span class="sig neu">中性</span></td><td>LPR不动，实体融资成本下降靠结构工具与贴息</td></tr>
+   <tr><td>四类贷款贴息（29日六部门）</td><td>延续至2027年12月31日</td><td>服务业贴息纳入生活性服务业；比例未公布</td><td><span class="sig neu">中性</span></td><td>绕过LPR的结构性降成本工具</td></tr>
+   <tr><td>2027年第一批设备更新（发改委）</td><td class="n">约490亿元、约2500个项目</td><td>另下达以旧换新资金400亿元</td><td><span class="sig neu">中性</span></td><td>财政快变量：资金前置，同时对应特别国债供给</td></tr>
+   <tr><td>全国财政工作会议（24–25日）</td><td>2027年“更加积极有效”，扩大支出规模</td><td>赤字率未公布</td><td><span class="sig bear">利空债</span></td><td>扩支意味广义赤字与供给上升</td></tr>
+   <tr><td>两本账财政支出（1–11月）</td><td class="n">约−3%</td><td>一般预算+0.7%；基金−13.2%</td><td><span class="sig bull">利多债</span></td><td>普林格领先指标（本报推算）</td></tr>
+  </tbody></table></div>
+  <h3>经济结构与景气</h3>
+  <div class="scroll"><table class="stack"><thead><tr><th>指标</th><th>最新</th><th>前值/参照</th><th>信号</th><th>框架用法</th></tr></thead><tbody>
+   <tr><td>制造业PMI / 新订单 / 生产（11月）</td><td class="n">49.4 / 49.4 / 50.5</td><td>49.3 / 49.4 / 49.8</td><td><span class="sig bull">利多债</span></td><td>新订单−生产 = −1.1，供大于求；今天更新</td></tr>
+   <tr><td>1–11月固定资产投资</td><td class="n">−8.9%</td><td>−8.1%</td><td><span class="sig bull">利多债</span></td><td>固投（尤其地产）与债务融资最相关</td></tr>
+   <tr><td>1–11月房地产投资 / 商品房销售面积</td><td class="n">−22.1% / −14.6%</td><td>房企到位资金−22.5%</td><td><span class="sig bull">利多债</span></td><td>地产是快变量：销售、投资、资金同向走弱</td></tr>
+   <tr><td>出口（美元，11月）</td><td class="n">30.2%</td><td>35.2%</td><td><span class="sig bear">利空债</span></td><td>外需 × 份额 × 价格；芯片与汽车驱动</td></tr>
+   <tr><td>韩国出口（12月1–20日）</td><td class="n">+83.5%</td><td>芯片+237.3%</td><td><span class="sig bear">利空债</span></td><td>中国出口的前瞻；1月1日公布全月（按惯例）</td></tr>
+   <tr><td>美国芯片出口管制法案</td><td class="n">将不经签署生效</td><td>中方称将坚决反制</td><td><span class="sig bear">利空股</span></td><td>冲击出口“份额”；稀土暂停措施1月10日到期</td></tr>
+   <tr><td>规上工业企业利润（1–11月 / 11月单月）</td><td class="n">+14.8% / +4.9%</td><td>1–10月+16.0%；10月单月+20.1%</td><td><span class="sig bull">利多债</span></td><td>实体回报：单月骤降</td></tr>
+   <tr><td>产成品存货 / 资产负债率（11月末）</td><td class="n">+13.0% / 58.6%</td><td>10月末+12.0% / 58.6%</td><td><span class="sig bull">利多债</span></td><td>利润放缓叠加库存上行：被动补库</td></tr>
+  </tbody></table></div>
+  <h3>资金面与曲线</h3>
+  <div class="scroll"><table class="stack"><thead><tr><th>指标</th><th>最新</th><th>前值/参照</th><th>信号</th><th>框架用法</th></tr></thead><tbody>
+   <tr><td>公开市场（12月30日）</td><td>隔夜2115亿元，利率1.25%</td><td>到期1030亿元，净投放1085亿元</td><td><span class="sig bull">偏松</span></td><td>由净回笼转为净投放，隔夜全额满足</td></tr>
+   <tr><td>2027年1月到期（第一财经）</td><td>买断式约1.2万亿＋1.4万亿元</td><td>1月5日、15日；MLF 9000亿元（25日）</td><td><span class="sig neu">观察</span></td><td>元旦后续作方式决定资金能否回到1.25%</td></tr>
+   <tr><td>DR001 / DR007（29日加权）</td><td class="n">1.2490% / 1.3561%</td><td>+0.09bp / +2.37bp；30日值未取得</td><td><span class="sig neu">中性</span></td><td>DR007高于1.25%操作利率约11bp：跨年分层在7天</td></tr>
+   <tr><td>Shibor隔夜 / 7天（29日）</td><td class="n">1.256% / 1.352%</td><td>+0.3bp / +3.0bp</td><td><span class="sig neu">中性</span></td><td>跨年期限小幅上行</td></tr>
+   <tr><td>12月国债招投标平均利率</td><td class="n">1.1659%</td><td>年内低位（新华财经）</td><td><span class="sig neu">中性</span></td><td>一级定价与配置需求的参照</td></tr>
+   <tr><td>10年国债 − DR007</td><td class="n">约18bp</td><td>1.533% − 1.3561%（29日DR007）；中位数73bp</td><td><span class="sig bear">利空债</span></td><td>期限利差处于分布最左侧，套息空间极薄</td></tr>
+   <tr><td>10年国债 / 10年国开 / 30年（30日15:36快讯）</td><td>1.533% / 1.595% / 1.897%</td><td>+0.55bp / −0.3bp / 持平</td><td><span class="sig neu">中性</span></td><td>同花顺快讯口径；年末在1.5%–1.55%拉锯</td></tr>
+   <tr><td>国债期货（30日午盘）</td><td>30年+0.28%，10年+0.10%</td><td>5年+0.07%，2年+0.03%；收盘值未取得</td><td><span class="sig neu">中性</span></td><td>期货偏强、现券持平，基差小幅变化</td></tr>
+  </tbody></table></div>
+  <h3>估值性价比与外部</h3>
+  <div class="scroll"><table class="stack"><thead><tr><th>指标</th><th>最新</th><th>前值/参照</th><th>信号</th><th>框架用法</th></tr></thead><tbody>
+   <tr><td>中证红利股息率 ÷ 10年国债</td><td class="n">约2.9倍</td><td>股息率4.46%（Wind，12月10日）÷ 1.533%</td><td><span class="sig bull">利多股</span></td><td>红利资产赔率处于极值区间</td></tr>
+   <tr><td>沪深300股债性价比</td><td class="n">5.78%</td><td>华夏基金，11月10日，旧值</td><td><span class="sig bull">利多股</span></td><td>当日股息率未取得</td></tr>
+   <tr><td>中证1000股债性价比（11月）</td><td class="n">2.31%</td><td>国联民生证券：接近2018年以来最高</td><td><span class="sig bull">利多股</span></td><td>小盘股相对债券的估值性价比</td></tr>
+   <tr><td>中美10年利差</td><td class="n">约−353bp</td><td>美5.062%（30日）vs 中1.533%</td><td><span class="sig bear">利空债</span></td><td>倒挂仍深，汇率约束靠资金流对冲</td></tr>
+   <tr><td>美元/人民币中间价（30日）</td><td class="n">6.6998</td><td>调升4个基点；年初7.0230</td><td><span class="sig neu">中性</span></td><td>全年升值约4.6%</td></tr>
+   <tr><td>在岸人民币（30日收盘）</td><td class="n">6.6626</td><td>较前日涨96个基点</td><td><span class="sig bull">约束缓和</span></td><td>美元走强时人民币继续升值：flow主导</td></tr>
+  </tbody></table></div>
+  <!-- /SLOT:indicators --></div>
+</section>
+
+<style>
+.tw h3{font-size:13px;font-weight:600;color:var(--label2);margin:18px 4px 8px}
+.tw>h3:first-child{margin-top:0}
+.tw>.scroll{background:var(--card);border-radius:var(--r)}
+@media(min-width:601px){.tw table{table-layout:fixed}.tw th:nth-child(1){width:27%}.tw th:nth-child(2){width:17%}.tw th:nth-child(3){width:20%}.tw th:nth-child(4){width:12%}#cover th:nth-child(2){width:22%}#cover th:nth-child(3){width:12%}}
+</style>
+<section id="inst" data-g="g2">
+ <h2>机构行为与供给<small>谁在买、谁在卖、供给多少：机构行为决定节奏与拥挤度，供给影响节奏、不决定趋势。</small></h2>
+ <div class="tw"><!-- SLOT:inst -->
+  <h3>机构行为</h3>
+  <div class="scroll"><table class="stack"><thead><tr><th>指标</th><th>最新</th><th>前值/参照</th><th>信号</th><th>框架用法</th></tr></thead><tbody>
+   <tr><td>年末配置盘（新华财经30日）</td><td>银行、保险提前入场锁定票息</td><td>理财、债基、保险接替为边际买盘</td><td><span class="sig bull">利多债</span></td><td>年初配置前置是10年在1.5%附近拉锯的直接推手</td></tr>
+   <tr><td>国债期货持仓 / 成交（11月）</td><td class="n">90.6万手 / 15.5万亿元</td><td>同比+47.3% / +87.3%（中期协）</td><td><span class="sig bear">拥挤</span></td><td>交易盘参与度上升，波动放大器</td></tr>
+   <tr><td>银行理财规模（12月22日）</td><td class="n">约34.7万亿元</td><td>较11月末减少约6000亿元（中信证券，旧值）</td><td><span class="sig bear">利空信用</span></td><td>负债收缩：缩久期、减信用</td></tr>
+   <tr><td>理财破净率</td><td class="n">17.49%（12月第一周）</td><td>11月29日12.38%（旧值）</td><td><span class="sig bear">利空信用</span></td><td>负反馈链：净值跌→赎回→抛售→利差走阔</td></tr>
+   <tr><td>摊余成本法债基</td><td class="n">前四批58只获批</td><td>12只成立、募集约960亿元（旧值）</td><td><span class="sig bull">利多信用</span></td><td>主要买3–5年高等级信用</td></tr>
+   <tr><td>宽基ETF月内净流入（截至24日）</td><td class="n">沪深300类729.74亿元</td><td>科创50类507.46亿元（旧值）</td><td><span class="sig neu">托底</span></td><td>稳市机制下的“耐心资本”；30日上证50+1.40%</td></tr>
+   <tr><td>债基久期、30年国债分机构日度净买入</td><td class="n">—</td><td>本期未取得公开可核实值</td><td><span class="sig neu">中性</span></td><td>拥挤度核心指标；缺失时用周度报道替代</td></tr>
+  </tbody></table></div>
+  <h3>供给</h3>
+  <div class="scroll"><table class="stack"><thead><tr><th>指标</th><th>最新</th><th>前值/参照</th><th>信号</th><th>框架用法</th></tr></thead><tbody>
+   <tr><td>2026年国债发行（新华财经）</td><td class="n">215只、15.53万亿元</td><td>年末存量311只、47.15万亿元</td><td><span class="sig neu">中性</span></td><td>全年供给基数</td></tr>
+   <tr><td>2027年1月 / 2月国债到期</td><td class="n">1.01万亿元 / 7345亿元</td><td>续发规模决定净融资</td><td><span class="sig neu">观察</span></td><td>到期大意味着发行可以“借新还旧”，净供给未必大</td></tr>
+   <tr><td>2027年一季度地方债发行计划</td><td class="n">约1.30万亿元</td><td>24个省市披露；1月超4500亿元</td><td><span class="sig bear">利空债</span></td><td>供给前置：新增专项债约7336亿元</td></tr>
+   <tr><td>超长期特别国债（2027年）</td><td>首批设备更新约490亿元已下达</td><td>全年规模待两会</td><td><span class="sig bear">利空超长</span></td><td>超长端供给与缴款节奏的主要变量</td></tr>
+   <tr><td>普通信用债取消发行（12月）</td><td class="n">70只、超390亿元</td><td>单月年内新高（旧值）</td><td><span class="sig bear">利空信用</span></td><td>AA城投发行利率由2.9%升至3.2%</td></tr>
+  </tbody></table></div>
+  <h3>跨境资金</h3>
+  <div class="scroll"><table class="stack"><thead><tr><th>指标</th><th>最新</th><th>前值/参照</th><th>信号</th><th>框架用法</th></tr></thead><tbody>
+   <tr><td>恒指 / 恒生科技（30日）</td><td class="n">22,723.81点 / 3,525.4点</td><td>+1.01% / +0.37%；国企指数+1.12%</td><td><span class="sig neu">反弹</span></td><td>存储芯片、消费电子领涨，机器人板块大跌</td></tr>
+   <tr><td>南向资金（30日）</td><td class="n">—</td><td>29日净卖出24.21亿港元</td><td><span class="sig neu">中性</span></td><td>30日值仅见AI生成稿，未采用</td></tr>
+   <tr><td>境外机构持有银行间债券（11月末）</td><td class="n">3.28万亿元</td><td>其中国债2.12万亿元、占64.6%</td><td><span class="sig neu">中性</span></td><td>外资以国债为主，回报≈中美利差＋掉期点＋汇率</td></tr>
+   <tr><td>在岸人民币（30日收盘）</td><td class="n">6.6626</td><td>较前日涨96个基点</td><td><span class="sig bull">流入</span></td><td>升值提升外资持有回报</td></tr>
+   <tr><td>银行结售汇（11月）</td><td class="n">顺差532亿美元</td><td>1–11月累计顺差5023亿美元</td><td><span class="sig neu">中性</span></td><td>外汇局：外资净买入境内债券和股票有所回升</td></tr>
+  </tbody></table></div>
+  <p class="note">口径：年末配置、国债发行与到期、期货持仓、境外持债为新华财经12月30日“债市岁望”（引中期协、央行上海总部）；首批设备更新为中国商报（21财经转载）30日；港股为21财经与FX168 30日；理财、破净率、摊余成本债基、宽基ETF、地方债计划、取消发行为上期沿用的旧值。日度分机构数据为付费数据库口径，查不到写“—”。</p>
+  <!-- /SLOT:inst --></div>
+</section>
+<section id="credit" data-g="g2">
+ <h2>信用与转债<small>信用利差拆成流动性溢价与信用风险溢价；转债看估值与正股的“双因素时钟”。</small></h2>
+ <div class="tw"><!-- SLOT:credit -->
+  <h3>信用债</h3>
+  <div class="scroll"><table class="stack"><thead><tr><th>指标</th><th>最新</th><th>前值/参照</th><th>信号</th><th>框架用法</th></tr></thead><tbody>
+   <tr><td>万科境内债整体方案（28日晚公告）</td><td>13只、合计130.34亿元</td><td>条款与时间表未定；本期未检索到新公告</td><td><span class="sig bear">利空地产债</span></td><td>从逐笔展期转向打包协商：回收率仍不确定</td></tr>
+   <tr><td>H1万科02持有人会议</td><td>2027年1月6–7日表决</td><td>审议增加30个工作日宽限期</td><td><span class="sig neu">观察</span></td><td>首个落地节点</td></tr>
+   <tr><td>万科22万科MTN005 / MTN004</td><td class="n">展期未通过，处于宽限期</td><td>宽限期至2027年2月15日、1月27日</td><td><span class="sig bear">利空地产债</span></td><td>宽限期内付清或获豁免不构成违约</td></tr>
+   <tr><td>华发、格力系债券</td><td>29日大幅波动（20华发债−20%）</td><td>30日个券数据未取得</td><td><span class="sig bear">波动加剧</span></td><td>同一主体内部分化：流动性溢价与博弈主导定价</td></tr>
+   <tr><td>AA+中票收益率（12月14–18日当周）</td><td>1年+6.9bp、3年+7.7bp、5年+7.8bp</td><td>旧值，本期未更新</td><td><span class="sig bear">利空信用</span></td><td>利率下行、信用上行：利差走阔来自流动性溢价</td></tr>
+   <tr><td>城投分层</td><td>同评级省级平台二级收益率差超100bp</td><td>旧值，本期未更新</td><td><span class="sig bear">利空城投</span></td><td>退平台后按区域与主体重定价</td></tr>
+   <tr><td>3–5年AAA二永债（12月中旬当周）</td><td class="n">收益率约+7bp，利差+8–9bp</td><td>旧值，本期未更新</td><td><span class="sig bear">利空信用</span></td><td>二永最先反映赎回压力</td></tr>
+  </tbody></table></div>
+  <h3>可转债</h3>
+  <div class="scroll"><table class="stack"><thead><tr><th>指标</th><th>最新</th><th>前值/参照</th><th>信号</th><th>框架用法</th></tr></thead><tbody>
+   <tr><td>中证转债（30日）</td><td class="n">—</td><td>29日收407.91；盘中触及404.67年内新低</td><td><span class="sig bear">利空转债</span></td><td>30日收盘值未取得</td></tr>
+   <tr><td>中证转债年内表现（截至29日）</td><td class="n">跌超17%</td><td>最大回撤近25%，大于上证指数</td><td><span class="sig bear">利空转债</span></td><td>估值压缩与正股调整双杀</td></tr>
+   <tr><td>价格中位数（截至29日）</td><td class="n">约118元</td><td>2025年末130元以上</td><td><span class="sig bull">赔率改善</span></td><td>价格下移，债底保护增强</td></tr>
+   <tr><td>调整百元平价溢价率</td><td class="n">约30%</td><td>年初40%以上（证券时报）</td><td><span class="sig neu">中性</span></td><td>估值从偏贵回到中位附近</td></tr>
+   <tr><td>转股溢价率中位数 / 隐含波动率中位数（11月30日）</td><td class="n">63.61% / 54.65%</td><td>约97% / 89%分位（华源证券，旧值）</td><td><span class="sig bear">估值偏贵</span></td><td>隐波高于正股实际波动时，转债相对偏贵</td></tr>
+   <tr><td>破面与供给</td><td>29日18只价格低于100元</td><td>2026年发行77只、868.52亿元；退出2016.20亿元</td><td><span class="sig neu">分化</span></td><td>存量缩水近1000亿元，低资质个券分化</td></tr>
+   <tr><td>YTM中位数</td><td class="n">—</td><td>本期未取得</td><td><span class="sig neu">中性</span></td><td>看债性品种的安全垫</td></tr>
+   <tr><td>双因素时钟定位</td><td class="n">估值回落 × 权益偏弱</td><td>由“股弱+估值高”向“股弱+估值低”移动</td><td><span class="sig neu">观察</span></td><td>“股弱+估值低”对应高性价比；平价底比纯债底可靠</td></tr>
+  </tbody></table></div>
+  <p class="note">口径：万科公告与表决安排为每日经济新闻29日；两笔中票宽限期为南方都市报25日；华发个券为24TopNews 29日；信用利差与城投分层为新华财经12月21日与21世纪经济报道25日（旧值）；中证转债年内表现、价格中位数、调整百元平价溢价率、发行与退出为证券时报30日年终盘点（截至29日）；转股溢价率与隐波为华源证券11月月报。两组估值口径不同：证券时报口径剔除了平价低于70元与高于200元的样本。</p>
+  <!-- /SLOT:credit --></div>
+</section>
+<section id="global" data-g="g2">
+ <h2>海外、汇率与商品<small>美债按克拉里达框架拆解，汇率短期看资金流、长期看竞争力，商品看全球需求与输入性通胀。</small></h2>
+ <div class="tw"><!-- SLOT:global -->
+  <h3>美债与美联储（克拉里达拆解）</h3>
+  <div class="scroll"><table class="stack"><thead><tr><th>指标</th><th>最新</th><th>前值/参照</th><th>信号</th><th>框架用法</th></tr></thead><tbody>
+   <tr><td>美国10年国债（30日）</td><td class="n">5.062%</td><td>−0.2bp；盘中一度5.08%</td><td><span class="sig bear">利空人民币</span></td><td>名义利率＝实际利率＋通胀补偿＋期限溢价</td></tr>
+   <tr><td>美国2年 / 5年 / 30年（30日）</td><td class="n">4.845% / 4.877% / 5.477%</td><td>−1.9bp / −1.8bp / +1.7bp</td><td><span class="sig bear">利空估值</span></td><td>2s10s约21.7bp：短端已定价加息，长端承受中性利率上调</td></tr>
+   <tr><td>12月FOMC纪要（美东30日）</td><td>几乎所有与会者认为进一步加息可能合适</td><td>几位准备支持超25bp；若干官员上调中性利率</td><td><span class="sig bear">利空人民币</span></td><td>中性利率上调＝期限溢价与实际利率的上行来源</td></tr>
+   <tr><td>美联储1月加息概率（CME FedWatch）</td><td class="n">约85%</td><td>纪要公布前（21世纪经济报道29日）；会后值未取得</td><td><span class="sig bear">利空人民币</span></td><td>12月已加息至4%–4.25%</td></tr>
+   <tr><td>10年TIPS实际利率</td><td class="n">—</td><td>29日2.8751%（旧值）</td><td><span class="sig neu">中性</span></td><td>30日值未取得，拆分暂用上期</td></tr>
+   <tr><td>日本10年国债</td><td class="n">约2.78%</td><td>29日值；30日未取得</td><td><span class="sig bear">利空债</span></td><td>日本央行纪要偏鹰，全球期限溢价不降</td></tr>
+  </tbody></table></div>
+  <h3>美元与人民币</h3>
+  <div class="scroll"><table class="stack"><thead><tr><th>指标</th><th>最新</th><th>前值/参照</th><th>信号</th><th>框架用法</th></tr></thead><tbody>
+   <tr><td>美元指数（30日纽约尾盘）</td><td class="n">106.999</td><td>▲ 0.18%；日内106.697–107.020</td><td><span class="sig bear">利空人民币</span></td><td>美元微笑右端：美国增长与加息预期</td></tr>
+   <tr><td>欧元 / 美元兑日元（30日）</td><td class="n">1.0597 / 162.39</td><td>前日1.0624 / 162.75</td><td><span class="sig neu">中性</span></td><td>欧元走弱贡献美元指数大部分涨幅</td></tr>
+   <tr><td>美元/人民币中间价（30日）</td><td class="n">6.6998</td><td>调升4个基点</td><td><span class="sig neu">中性</span></td><td>升破6.70整数关口</td></tr>
+   <tr><td>在岸人民币收盘（30日）</td><td class="n">6.6626</td><td>较29日涨96个基点</td><td><span class="sig bull">偏强</span></td><td>逆美元走强：短期看flow</td></tr>
+   <tr><td>离岸人民币（30日16:13）</td><td class="n">6.6609</td><td>日内升值0.16%</td><td><span class="sig bull">偏强</span></td><td>纽约尾盘值未取得</td></tr>
+  </tbody></table></div>
+  <h3>商品</h3>
+  <div class="scroll"><table class="stack"><thead><tr><th>指标</th><th>最新</th><th>前值/参照</th><th>信号</th><th>框架用法</th></tr></thead><tbody>
+   <tr><td>布伦特原油（30日结算）</td><td class="n">87.03美元/桶</td><td>▼ 2.62%（跌2.34美元）</td><td><span class="sig bull">利多债</span></td><td>输入性通胀压力回落</td></tr>
+   <tr><td>WTI原油（30日结算）</td><td class="n">76.36美元/桶</td><td>▼ 3.26%（跌2.57美元）</td><td><span class="sig bull">利多债</span></td><td>连续第三日下跌</td></tr>
+   <tr><td>黄金（30日，investingLive口径）</td><td class="n">3,523.10美元/盎司</td><td>▼ 0.50%</td><td><span class="sig neu">中性</span></td><td>强美元与加息预期压制金价</td></tr>
+   <tr><td>铜（30日，investingLive口径）</td><td class="n">5.4875美元/磅</td><td>▲ 0.96%</td><td><span class="sig neu">中性</span></td><td>与17日5.4835美元/磅接近，全球需求预期未变</td></tr>
+  </tbody></table></div>
+  <p class="note">口径：美股、美债（2年、5年、10年、30年）、黄金、铜为investingLive 12月30日美盘总结；纪要内容为金十数据（Odaily转载）与investingLive；美元指数与主要货币为观点网31日（纽约尾盘）；油价为汇通财经31日引新华社；人民币为中新网（中间价）、星岛（收盘）与21财经（离岸）；FedWatch为纪要前口径；日债与TIPS为29日旧值。</p>
+  <!-- /SLOT:global --></div>
+</section>
+
+
+<style>
+.mx{display:grid;grid-template-columns:1.6em minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto auto auto auto;gap:10px}
+.mx .ax{writing-mode:vertical-rl;transform:rotate(180deg);text-align:center;color:var(--label3);font-size:13px;grid-row:1/3}
+.mx .bx{grid-column:2/4;text-align:center;color:var(--label3);font-size:13px}
+.q{background:var(--card);border-radius:var(--r);padding:14px}.q h3{font-size:15px;margin-bottom:6px}.q p{margin:0 0 10px;font-size:13px;color:var(--label2)}
+.q.hot{box-shadow:inset 0 0 0 2px var(--tint),var(--clay-card)}
+.chip{display:inline-block;margin:0 6px 6px 0;padding:4px 10px;line-height:1.35;background:var(--fill);border-radius:999px;font-size:14px}
+</style>
+<section id="odds" data-g="g3">
+ <h2>赔率–胜率矩阵<small>胜率看趋势（宏观与价格动量），赔率看估值（离均值多远、有无安全垫）。蓝框为最佳配置格。</small></h2>
+ <div class="odds-wrap"><!-- SLOT:odds -->
+  <div class="mx">
+   <div class="ax">胜率 ↑</div>
+   <div class="q"><h3>高胜率 · 低赔率</h3><p>降低配置权重，交易型资金为主</p><span class="chip">10年国债</span><span class="chip">短端与存单</span><span class="chip">人民币</span></div>
+   <div class="q hot"><h3>高胜率 · 高赔率</h3><p>绝佳机会，加大配置</p><span class="chip">暂无</span></div>
+   <div class="q"><h3>低胜率 · 低赔率</h3><p>配置无机会，低配或回避</p><span class="chip">30年国债</span><span class="chip">中低等级城投</span><span class="chip">弱资质地产债</span><span class="chip">转债</span><span class="chip">A股算力与元件</span></div>
+   <div class="q"><h3>低胜率 · 高赔率</h3><p>左侧小仓位试探</p><span class="chip">高等级二永债</span><span class="chip">港股</span><span class="chip">A股红利与宽基</span></div>
+   <div class="bx">赔率 →</div>
+  </div>
+  <p class="note">本期不调格。人民币：在岸30日收6.6626，中间价升破6.70，胜率仍在，但中金预计2027年升幅约3%、低于2026年，赔率继续变薄。A股红利与宽基：30日上证50+1.40%、沪深300+0.98%，国有大行全线上涨，但全市场4130只下跌，属于权重托底而非全面走强，仍放“低胜率·高赔率”。转债：证券时报统计中证转债年内跌超17%、29日盘中创年内新低，价格中位数降到118元附近，赔率在改善，但正股胜率没有改善，暂留“低胜率·低赔率”。</p>
+  <!-- /SLOT:odds --></div>
+</section>
+
+<section id="cycle" data-g="g3">
+ <h2>拐点检查表与曲线形态<small>把当下逐条对照历史上六轮债牛转熊的触发剂，再看利率锚与期限利差处在什么形态。</small></h2>
+ <div class="tw"><!-- SLOT:cycle -->
+  <h3>牛转熊触发剂对照</h3>
+  <div class="scroll"><table class="stack"><thead><tr><th>触发剂（历史年份）</th><th>当下</th><th>状态</th><th>信号</th><th>框架要点</th></tr></thead><tbody>
+   <tr><td>经济与通胀走强（2007、2010）</td><td>韩国12月前20日出口+83.5%；但11月工业利润单月+4.9%、地产投资−22.1%、PPI环比−0.3%；布伦特跌至87.03美元</td><td>观察</td><td><span class="sig neu">观察</span></td><td>需要内需与价格同时回升才算触发；今天PMI检验</td></tr>
+   <tr><td>信用扩张、宽财政（2009四万亿）</td><td>社融同比少增8915亿元；贴息延续、首批490亿元设备更新下达，但没有新增规模</td><td>未触发</td><td><span class="sig neu">未触发</span></td><td>财政托底不等于信用扩张；特别国债规模若明显上调再改为观察</td></tr>
+   <tr><td>监管收紧（2013非标、2016严监管）</td><td>央行例会关注“非理性交易行为”；国债期货11月持仓同比+47.3%</td><td>观察</td><td><span class="sig neu">观察</span></td><td>宏观审慎对长端交易行为的关注升级</td></tr>
+   <tr><td>货币收紧、整治资金空转（2013、2020、2024）</td><td>30日净投放1085亿元，DR007 1.3561%（29日）；1月初约2.6万亿元买断式逆回购到期</td><td>观察</td><td><span class="sig neu">观察</span></td><td>看元旦后续作方式与DR007能否回落</td></tr>
+   <tr><td>股市走强与理财赎回（2025）</td><td>30日成交1.25万亿元、上证50+1.40%，但4130只下跌；理财12月减少约6000亿元</td><td>观察</td><td><span class="sig neu">观察</span></td><td>权重护盘不等于股市走强，赎回资金未流向股市</td></tr>
+   <tr><td>外部约束：海外加息、汇率</td><td>纪要显示几乎所有官员认为进一步加息合适；美10年5.062%、美元指数106.999；人民币升至6.6626</td><td>亮灯</td><td><span class="sig bear">亮灯</span></td><td>美联储加息这一环强化；汇率本身暂时缓和</td></tr>
+   <tr><td>估值极致</td><td>10Y−DR007约18bp，中位数约73bp</td><td>亮灯</td><td><span class="sig bear">亮灯</span></td><td>低利率环境下，收益率低本身就是风险</td></tr>
+  </tbody></table></div>
+  <h3>曲线形态</h3>
+  <div class="scroll"><table class="stack"><thead><tr><th>指标</th><th>最新</th><th>前值/参照</th><th>信号</th><th>框架用法</th></tr></thead><tbody>
+   <tr><td>10年国债 − DR007</td><td class="n">约18bp</td><td>1.533% − 1.3561%（29日DR007）；上期约18bp；中位数约73bp</td><td><span class="sig bear">赔率薄</span></td><td>两项口径都换了来源，结论对资金价格敏感</td></tr>
+   <tr><td>30年 − 10年国债</td><td class="n">约36bp</td><td>1.897% − 1.533%（同一快讯）；上期约39bp</td><td><span class="sig neu">中性</span></td><td>口径变化，暂不解读为曲线变平</td></tr>
+   <tr><td>形态判断</td><td>短端平稳、长端窄幅拉锯</td><td>DR007 +2.37bp（29日）；10年+0.55bp、30年持平（30日快讯）</td><td><span class="sig neu">观察</span></td><td>四形态：牛平、牛陡、熊平、熊陡；当前无明确形态，区间震荡</td></tr>
+  </tbody></table></div>
+  <p class="note">合计：2项亮灯、4项观察、1项未触发（与上期相同）。亮灯条件：降准落空且跨年后资金利率快速回升、二永债利差继续走阔、两会特别国债规模明显上调并带动社融回升，或A股放量普涨叠加理财赎回。牛市中逐条对照牛转熊触发剂；转入熊市后改为对照五轮熊转牛经验。</p>
+  <!-- /SLOT:cycle --></div>
+</section>
+
+
+<style>
+article{background:var(--card);border-radius:var(--r);padding:16px 16px 14px}
+article+article{margin-top:12px}
+article h3{font-size:19px;margin-bottom:12px}
+article dl{display:grid;grid-template-columns:6.4em minmax(0,1fr);gap:8px 14px;margin:0}
+article dt{color:var(--label2);font-size:14px;font-weight:600;padding-top:2px}article dd{margin:0;font-size:16px}
+article dd.th{font-weight:500}article dd.th b{color:var(--tint)}
+article .src{font-size:13px;color:var(--label3);margin:12px 0 0;padding-top:10px;border-top:.5px solid var(--sep)}
+@media(max-width:600px){article dl{grid-template-columns:1fr;gap:2px}article dt{padding-top:10px}}
+</style>
+<section id="news" data-g="g3">
+ <h2>事件解读<small>每条按“事实、框架定位、传导链、资产含义、预期差与反方”展开，事实与解读分开写。</small></h2>
+ <div class="news-wrap"><!-- SLOT:news -->
+  <article>
+   <h3>美联储纪要：几乎所有官员认为进一步加息合适</h3>
+   <dl>
+    <dt>事实</dt><dd>美东30日14:00公布12月8–9日会议纪要。据金十数据转述，纪要称“几乎所有与会者”认为按基准预测进一步加息可能合适；通胀持续更多归因于经济强劲与企业AI投资，而非油价或关税等暂时因素；几位与会者准备在通胀进展不够有力时支持超过25bp的加息。investingLive另报道，若干官员上调了中性利率估计。当日道指收49962.51点、跌0.98%，标普500跌0.84%，纳指跌0.83%；美2年4.845%（−1.9bp）、10年5.062%（−0.2bp）、30年5.477%（+1.7bp）；ICE美元指数收106.999、涨0.18%。</dd>
+    <dt>框架定位</dt><dd class="th"><b>汇率与外部</b>：美元微笑、四种无风险利率对应四类资金；<b>美债克拉里达拆解</b>：中性利率上调对应期限溢价与实际利率。</dd>
+    <dt>传导链</dt><dd>纪要确认加息路径 → 短端已充分定价（2年反而下行）→ 中性利率上调抬高长端 → 30年升、2年降，美债曲线变陡 → 全球期限溢价不降；美元指数站上107附近 → 人民币面临的利差压力不减 → 国内降息的汇率约束只能靠资金流对冲。</dd>
+    <dt>资产含义</dt><dd>对港股：美债5%以上继续压制估值分母，30日恒指涨1.01%的反弹面临隔夜美股回落。对利率债：外部约束让央行更倾向数量工具（买断式、国债买卖）而非降息。对人民币：短期仍由结汇主导（见第4条）。</dd>
+    <dt>预期差与反方</dt><dd>会前CME FedWatch显示1月加息概率约85%（21世纪经济报道29日），纪要偏鹰基本在预期内，美10年几乎没动。反方：纪要反映的是12月初的判断，若1月公布的就业与通胀数据转弱，加息节奏仍可能放缓。</dd>
+   </dl>
+   <p class="src">来源：Odaily／金十数据（12月31日03:05）、investingLive（12月30日美盘总结）、Yahoo Finance（12月30日）、观点网（美元指数，12月31日）</p>
+  </article>
+  <article>
+   <h3>财政托底前置：贴息延续一年，2027年首批资金已下达</h3>
+   <dl>
+    <dt>事实</dt><dd>据新华财经早报与中国商报（21财经转载）：财政部、国家发展改革委等六部门29日发文，自2027年1月1日起延续并优化财政金融协同促内需政策，中小微企业、设备更新、服务业经营主体、个人消费四类贷款贴息延续至2027年12月31日，增加经办机构，服务业贴息在原11类消费领域外纳入生活性服务业（贴息比例未在报道中给出）。发改委下达2027年第一批超长期特别国债支持设备更新项目清单，安排约490亿元、约2500个项目，另下达400亿元消费品以旧换新资金。新华财经统计：2026年国债发行215只、15.53万亿元，2027年1月、2月国债到期分别为1.01万亿元、7345亿元。</dd>
+    <dt>框架定位</dt><dd class="th"><b>政策面</b>：财政从慢变量变为快变量；<b>货币–信用</b>：贴息是绕过LPR、降低实体融资成本的结构工具；<b>供给</b>：特别国债节奏。</dd>
+    <dt>传导链</dt><dd>资金在元旦前下达 → 一季度设备更新与以旧换新不出现空窗 → 耐用品与设备投资托底；贴息延续 → 实际融资成本下降 → 信贷需求边际改善有限（居民仍在去杠杆，11月居民贷款−3400亿元）；资金来源是超长期特别国债 → 一季度超长端供给节奏（本报判断）。</dd>
+    <dt>资产含义</dt><dd>对A股：汽车、家电与设备链条受益，30日乘用车（+3.47%）、电池（+3.15%）领涨。对利率债：基本面托底有限，供给更直接；1月国债到期1.01万亿元，续发规模决定净融资。对信用：贴息降低中小微融资成本，对产业债信用风险偏正面。</dd>
+    <dt>预期差与反方</dt><dd>延续本身在预期内，提前下达的速度略快于上年同期（本报判断，未取得上年对照数据）。反方：贴息政策已执行一年，居民消费贷需求没有明显放大，边际效果递减。</dd>
+   </dl>
+   <p class="src">来源：新华财经早报（网易转载，12月30日）、21财经／中国商报（12月30日）、新华财经“债市岁望”（21经济网转载，12月30日）、21经济网／新浪（12月30日A股收评）</p>
+  </article>
+  <article>
+   <h3>央行由净回笼转为净投放1085亿元，跨年资金分层在7天</h3>
+   <dl>
+    <dt>事实</dt><dd>30日央行开展2115亿元隔夜逆回购，利率1.25%，当日到期1030亿元，净投放1085亿元（观点网）。29日DR001加权1.2490%（+0.09bp）、DR007 1.3561%（+2.37bp），隔夜Shibor 1.256%、7天Shibor 1.352%（21世纪经济报道引第一财经）。东方金诚王青称过去三年年末DR001平均环比上行22bp，预计今年31日上行幅度控制在10bp以内；兴业证券认为跨年压力集中在跨年期限与非银机构。新华财经称DR007年末在1.27%附近运行，资金面持续宽松。</dd>
+    <dt>框架定位</dt><dd class="th"><b>资金面</b>：量、价、结构、波动；<b>利率锚</b>：10年−DR007对照73bp中位数。</dd>
+    <dt>传导链</dt><dd>隔夜逆回购全额满足 → 隔夜锚在1.25%附近 → 7天跨年溢价约10bp → 非银跨年成本小幅抬升；元旦后跨年需求消失 → DR007有回落条件 → 但1月5日约1.2万亿元买断式到期 → 续作方式决定资金能否回到1.25%。</dd>
+    <dt>资产含义</dt><dd>对短端：跨年后回落的概率较高。对长端：资金平稳只是“不添乱”，10年−DR007只有约18bp，套息空间薄。对非银杠杆：跨年成本基本可控（本报判断）。</dd>
+    <dt>预期差与反方</dt><dd>上期担心的净回笼推高资金价格没有出现，央行用隔夜工具补足。反方：财通证券预计1月央行“收长放短”，若买断式缩量续作，中长期限资金可能比隔夜更紧。</dd>
+   </dl>
+   <p class="src">来源：观点网（12月30日央行操作）、21世纪经济报道／第一财经（12月30日）、新浪财经（12月30日）、新华财经“债市岁望”（12月30日）</p>
+  </article>
+  <article>
+   <h3>人民币中间价升破6.70，在岸收6.6626</h3>
+   <dl>
+    <dt>事实</dt><dd>30日美元兑人民币中间价6.6998，调升4个基点（中新网）。在岸人民币16:30收盘6.6626，较上一交易日涨96个基点（星岛）；截至16:13离岸报6.6609、日内升值0.16%。21世纪经济报道称在岸人民币年内最高升值约5.1%，中间价由1月初7.0230升至6.6998、全年升值约4.6%。中金公司预计2027年人民币升幅约3%、双向波动增强；华福证券管涛提醒风险主要来自市场顺周期行为。同期美元指数收106.999、为年内高位附近。</dd>
+    <dt>框架定位</dt><dd class="th"><b>汇率</b>：短期看flow、长期看竞争力；<b>货币政策约束</b>：降息三大约束之一。</dd>
+    <dt>传导链</dt><dd>美元走强而人民币升值 → 定价由年末结汇与出口商资金流主导，而非中美利差（约−353bp）→ 汇率对国内宽松的约束边际放松 → 但跨年后季节性结汇回落 → 若美联储1月加息兑现，升值动能可能减弱。</dd>
+    <dt>资产含义</dt><dd>对利率债：汇率不再是降准降息的障碍，偏利多。对港股与外资：人民币升值提升外资持有人民币资产的美元回报。对出口：升值削弱价格竞争力，“出口 = 外需 × 份额 × 价格”中价格项承压。</dd>
+    <dt>预期差与反方</dt><dd>在美元指数接近107时，人民币逆势升值属于预期差。反方：同花顺财经快讯认为出口商结汇意愿已取代利差成为定价锚，一旦结汇放缓，回调可能较快。</dd>
+   </dl>
+   <p class="src">来源：中新网（12月30日中间价）、星岛（在岸收盘）、21财经（12月30日）、同花顺财经（12月30日）、观点网（美元指数）</p>
+  </article>
+  <article>
+   <h3>A股权重护盘、个股普跌，港股涨1.01%</h3>
+   <dl>
+    <dt>事实</dt><dd>30日上证指数涨0.59%报3583.57点，深证成指涨0.06%报10324.18点，创业板指跌0.19%报2195.34点，科创50涨0.11%报1217.91点，沪深300涨0.98%报3950.52点，上证50涨1.40%（同花顺）。两市成交12502亿元，较前日放量856亿元；1365只上涨、4130只下跌。乘用车、电池、航运港口、煤炭开采领涨，旅游及景区、电机、通用设备领跌；国有大型银行6只全涨，交通银行创历史新高（新浪）。恒指涨1.01%报22723.81点，国企指数涨1.12%，恒生科技涨0.37%报3525.4点（21财经）。</dd>
+    <dt>框架定位</dt><dd class="th"><b>股市三因子</b>：盈利、无风险利率、风险溢价；<b>风格</b>：衰退象限中的防御价值与高股息。</dd>
+    <dt>传导链</dt><dd>央企稳市机制与年末资金 → 银行、保险等权重上涨 → 指数收红；题材股（机器人、旅游）获利回吐 → 个股普跌；以旧换新资金下达 → 汽车与电池走强。股强在权重、弱在中小盘 → 不构成“股市走强引发理财赎回”的条件。</dd>
+    <dt>资产含义</dt><dd>对A股：红利与宽基赔率仍高，但市场宽度很差。对债市：股债跷跷板影响有限。对港股：今天半日市（按惯例），面临隔夜美股回落与纪要偏鹰。</dd>
+    <dt>预期差与反方</dt><dd>节前放量好于预期。反方：上涨集中在少数权重，4130只下跌显示风险偏好没有改善，元旦后成交可能回落。</dd>
+   </dl>
+   <p class="src">来源：同花顺（A股每日行情复盘，12月30日）、新浪财经（收评，12月30日）、24TopNews（12月30日A股）、21财经（12月30日港股收评）、FX168（恒指收盘）</p>
+  </article>
+  <!-- /SLOT:news --></div>
+</section>
+
+<style>
+#col .colcard{background:var(--card);border-radius:var(--r);padding:18px 18px 6px}
+#col .colcard h2{font-size:20px;margin-bottom:12px}
+#col .body{columns:2 320px;column-gap:32px;font-size:16px}#col .body p{margin:0 0 14px;break-inside:avoid-column}
+#col .refs{font-size:13px;color:var(--label3)}
+</style>
+<section id="col" data-g="g3">
+ <div class="colcard"><!-- SLOT:column -->
+  <h2>框架专栏：美联储放鹰、人民币却走强，降息约束到底松了没有</h2>
+  <div class="body">
+   <p>华泰框架把降息的约束概括为三条：汇率、银行息差、防空转。30日的组合很少见：美联储纪要显示几乎所有官员认为还要加息，美元指数升到107附近，人民币却升到6.6626，中间价升破6.70。汇率这条约束是松了还是紧了，要分两层看。</p>
+   <p>第一层是价格。框架强调“汇率短期看flow、长期看竞争力”。中美10年利差约−353bp，按利差逻辑人民币应当承压；它反而升值，说明定价来自出口商结汇等资金流。年末结汇是季节性的，跨年后会回落，所以价格上的“约束放松”有时效。</p>
+   <p>第二层是资金。框架用“四种无风险利率对应四类资金”：美债美元利率决定外资的机会成本。美10年在5%以上，外资持有中国国债的回报主要靠汇率升值和掉期点，而不是票息。中金预计2027年人民币升幅约3%、低于2026年，若升值放缓，外资增持国债的动力也会减弱。</p>
+   <p>结论：汇率暂时不再是降准降息的障碍，但美联储加息让这个窗口依赖资金流而非基本面。对债市，这意味着央行更可能继续用隔夜、买断式和国债买卖等数量工具，而不是动政策利率；短端受益、长端缺少新的下行理由，与10年在1.5%–1.55%拉锯一致。</p>
+   <p class="refs">框架出处：《华泰固收分析框架合集（2025版）》“基本面：从政策到市场”中的降息三大约束，“大类资产配置框架”中的四种无风险利率与汇率分析（短期看flow、长期看竞争力），“债市分析：从理念到策略”中的海外利率与汇率部分。</p>
+  </div>
+  <!-- /SLOT:column --></div>
+</section>
+
+<section id="cal" data-g="g4">
+ <h2>接下来要看<small>时间均为墨尔本时间。“按惯例”的日期按发布规律推算，未在官方日程中核实。</small></h2>
+ <div class="card"><!-- SLOT:calendar -->
+  <div class="scroll"><table class="stack">
+   <thead><tr><th>时间</th><th>事件</th><th>为什么重要</th></tr></thead>
+   <tbody>
+    <tr><td class="n">12月31日 周四 12:20（北京9:20，按惯例）</td><td>央行公开市场操作；30日2115亿元隔夜逆回购今日到期</td><td>年内最后一个交易日的投放力度</td></tr>
+    <tr><td class="n">12月31日 周四 12:30（北京9:30）</td><td>12月官方制造业PMI（金十日历）</td><td>新订单、购进价格与新出口订单；港股半日市（按惯例）</td></tr>
+    <tr><td class="n">12月31日 周四 18:00（北京15:00）</td><td>商务部例行新闻发布会（金十日历）</td><td>对芯片法案与1月10日到期的稀土暂停措施是否表态</td></tr>
+    <tr><td class="n">12月31日 周四 19:00</td><td>晚报</td><td>补齐今天A股、债市收盘与资金利率</td></tr>
+    <tr><td class="n">2027年1月1日 周五 00:30（北京31日21:30）</td><td>美国初请失业金人数</td><td>加息路径的就业一侧检验</td></tr>
+    <tr><td class="n">2027年1月1日–3日</td><td>A股元旦休市，1月4日周一开市（交易所公告）；韩国12月全月出口（按惯例）</td><td>确认外需与芯片周期势头</td></tr>
+    <tr><td class="n">2027年1月5日 周二</td><td>约1.2万亿元买断式逆回购到期（第一财经）</td><td>续作方式决定资金能否回到1.25%</td></tr>
+    <tr><td class="n">2027年1月6–7日</td><td>H1万科02持有人会议表决（按公告）</td><td>万科整体方案的第一个落地节点</td></tr>
+    <tr><td class="n">2027年1月10日 周日</td><td>稀土等出口管制暂停措施到期（商务部、海关总署2026年第58号公告）</td><td>是否续停，是观察中方反制的关键窗口</td></tr>
+    <tr><td class="n">2027年1月中旬（按惯例）</td><td>12月金融数据、进出口；15日约1.4万亿元买断式逆回购到期</td><td>普林格领先指标能否止跌</td></tr>
+    <tr><td class="n">2027年1月25日 周一</td><td>MLF到期9000亿元（第一财经）</td><td>中期流动性是否转为净投放</td></tr>
+    <tr><td class="n">2027年1月27日 周三</td><td>22万科MTN004宽限期截止（按公告）；镓锗锑等对美出口限制暂停措施到期（按报道）</td><td>地产债与中美科技博弈的双重节点</td></tr>
+   </tbody>
+  </table></div>
+  <!-- /SLOT:calendar --></div>
+</section>
+
+<style>
+#arc ol{margin:0;padding:0;list-style:none}#arc li{padding:12px 16px;border-top:.5px solid var(--sep);font-size:16px}#arc li:first-child{border-top:0}
+#arc li span{display:block;color:var(--label3);font-size:13px;margin-bottom:2px}
+</style>
+<section id="arc" data-g="g4">
+ <h2>往期标题<small>最近20期，新的在上；完整内容只保留当期。</small></h2>
+ <div class="card"><!-- SLOT:archive -->
+  <ol>
+   <li><span>第19期 · 12月30日 早报</span>两新续作、万科境内债打包，人民币涨120点</li>
+   <li><span>第18期 · 12月29日 早报</span>央行重启7天逆回购，美芯片法案将自动生效</li>
+   <li><span>第17期 · 12月28日 早报</span>11月工业利润增速骤降至4.9%，跨年周看投放</li>
+   <li><span>第16期 · 12月26日 早报（周末版）</span>央行例会盯债市非理性交易，长端利率三连升</li>
+   <li><span>第15期 · 12月25日 早报</span>休战延期、芯片法案将签，MLF缩量续作</li>
+   <li><span>第14期 · 12月24日 早报</span>PCE偏热、油价回吐，资金宽撑住超长债</li>
+   <li><span>第13期 · 12月23日 早报</span>油价跳涨、美芯片股重挫，超长债承接避险</li>
+   <li><span>第12期 · 12月22日 晚报</span>美出口管制冲击科技股，超长债承接避险</li>
+   <li><span>第11期 · 12月22日 早报</span>美债重回5%上方，人民币走弱，今看跨年投放</li>
+   <li><span>第10期 · 12月21日 晚报</span>LPR连19月不变，信用走阔拖累债市</li>
+   <li><span>第9期 · 12月21日 早报</span>今看LPR与跨年投放，周末油轮再遇袭</li>
+   <li><span>第8期 · 12月20日 晚报</span>化债定时间表、政策不急转弯，周一看LPR</li>
+   <li><span>第7期 · 12月20日 早报</span>财政支出偏慢、资金收敛，周一看LPR</li>
+   <li><span>第6期 · 12月19日 早报</span>10年重回1.5%上方，跨年资金收敛待LPR检验</li>
+   <li><span>第5期 · 12月18日 晚报</span>日银加息、全球长端上行，国债期货全线回调</li>
+   <li><span>第4期 · 12月18日 早报</span>人民币夜盘回升，今天看国债招标与日银</li>
+   <li><span>第3期 · 12月17日 晚报</span>中间价意外偏强：央行出手稳汇率</li>
+   <li><span>第2期 · 12月17日 早报</span>美元走强、人民币连跌：汇率重新约束降息</li>
+   <li><span>第1期 · 12月16日 晚报</span>10年国债破1.5%：胜率仍在，赔率已薄</li>
+  </ol>
+  <!-- /SLOT:archive --></div>
+</section>
+
+<section id="cover" data-g="g5">
+ <h2>框架覆盖<small>对照《华泰固收分析框架合集（2025版）》七部分逐项核查：每个模块在本页落在哪里，哪些只能部分覆盖、为什么。</small></h2>
+ <div class="tw">
+  <div class="scroll"><table class="stack"><thead><tr><th>框架模块（页码）</th><th>本页落点</th><th>覆盖</th><th>说明</th></tr></thead><tbody>
+   <tr><td>基本面：宏观思维、五碗面（P2–40）</td><td>五碗面、核心结论</td><td><span class="sig neu">● 每期</span></td><td>五个维度逐一给出对利率债的信号与证据</td></tr>
+   <tr><td>基本面：增长（需求、供给、景气PMI）</td><td>关键指标、宏观象限、因子分析</td><td><span class="sig neu">● 每期</span></td><td>出口、地产、基建、消费与PMI分项；数据发布日即时更新</td></tr>
+   <tr><td>基本面：中观结构与高频</td><td>关键指标</td><td><span class="sig neu">◐ 部分</span></td><td>地产销售、开工率等周度高频多在付费库，公开可核实时才写入</td></tr>
+   <tr><td>基本面：通胀、从政策到市场</td><td>关键指标、周期定位、五碗面②</td><td><span class="sig neu">● 每期</span></td><td>CPI/PPI、购进价格领先PPI、价格剪刀差；货币–信用组合与降息三大约束</td></tr>
+   <tr><td>债市分析：利率锚与资金面（P230–349）</td><td>行情、五碗面④、拐点与曲线</td><td><span class="sig neu">● 每期</span></td><td>政策利率→资金利率→短端→期限利差→长端；10Y−DR007对照73bp中位数</td></tr>
+   <tr><td>债市分析：曲线形态、历史牛熊</td><td>拐点检查表与曲线形态</td><td><span class="sig neu">● 每期</span></td><td>六轮牛转熊触发剂逐条亮灯；牛平、牛陡、熊平、熊陡四形态</td></tr>
+   <tr><td>债市分析：供给、海外利率与汇率</td><td>机构行为与供给、海外、汇率与商品</td><td><span class="sig neu">● 每期</span></td><td>政府债净缴款与招标；美债克拉里达拆解、美元微笑、中美利差</td></tr>
+   <tr><td>大类资产配置：四象限、普林格（P350–489）</td><td>宏观象限与周期</td><td><span class="sig neu">● 每期</span></td><td>四象限表标注当前象限；领先、同步、滞后三组指标</td></tr>
+   <tr><td>大类资产配置：赔率胜率、跟踪指标体系</td><td>赔率胜率矩阵、因子分析</td><td><span class="sig neu">● 每期</span></td><td>2×2决策矩阵；8类以上因子对债与A股打分；股债性价比</td></tr>
+   <tr><td>大类资产配置：底层资产（商品、黄金、港股）</td><td>海外、汇率与商品、行情</td><td><span class="sig neu">● 每期</span></td><td>原油、铜、黄金与南向资金</td></tr>
+   <tr><td>可转债：定价、估值指标、双因素时钟（P490–593）</td><td>信用与转债</td><td><span class="sig neu">● 每期</span></td><td>价格与转股溢价率中位数、百元平价拟合溢价率、隐含波动率；时钟定位</td></tr>
+   <tr><td>可转债：个券分析与操作策略</td><td>—</td><td><span class="sig neu">○ 未纳入</span></td><td>本报不做个券，也不给买卖建议</td></tr>
+   <tr><td>信用债：信用利差、信用策略（P594–709）</td><td>信用与转债、事件解读</td><td><span class="sig neu">◐ 部分</span></td><td>利差位置与事件每期写；等级、期限利差的bp值依赖中债估值，公开渠道常缺</td></tr>
+   <tr><td>信用债：评级、个体研究流程</td><td>—</td><td><span class="sig neu">○ 未纳入</span></td><td>属发行人层面的尽调方法，不适合日报</td></tr>
+   <tr><td>机构行为：图谱与银行、保险、理财、基金、外资、券商、年金（P710–858）</td><td>机构行为与供给、五碗面③</td><td><span class="sig neu">◐ 部分</span></td><td>用公开的周度、月度报道；债基久期与日度分机构净买入为付费数据，缺失时标“—”</td></tr>
+   <tr><td>量化AI（P859–916）</td><td>—</td><td><span class="sig neu">○ 未纳入</span></td><td>是建模方法论（模型、回测、大模型应用），不是可逐日观测的指标，日报不直接套用</td></tr>
+  </tbody></table></div>
+  <p class="note">● 每期都写；◐ 部分覆盖（原因见说明）；○ 有意不纳入。本表随页面结构调整，不随每期数据更新。</p>
+ </div>
+</section>
+
+<style>
+#fw details{background:var(--card);border-radius:var(--r);overflow:hidden}
+#fw details+details{margin-top:10px}
+#fw summary{cursor:pointer;list-style:none;min-height:52px;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0 16px;font-weight:600;font-size:16px}
+#fw summary::-webkit-details-marker{display:none}
+#fw summary::after{content:"";width:9px;height:9px;border-right:2px solid var(--label3);border-bottom:2px solid var(--label3);transform:rotate(-45deg);transition:transform .2s;flex:none}
+#fw details[open] summary::after{transform:rotate(45deg)}
+#fw ul{margin:0;padding:4px 16px 14px 34px;font-size:15px;color:var(--label2)}#fw li{margin:6px 0}#fw b{color:var(--label);font-weight:600}
+</style>
+<section id="fw" data-g="g5">
+ <h2>框架速查<small>本报判断背后的方法论，提炼自《华泰固收分析框架合集（2025版）》的文字与图表页。</small></h2>
+ <details open><summary>总纲：宏观研究的道与术</summary><ul>
+   <li>研究“风动、幡动、心动”：重点在<b>基本面（幡动）</b>，其次政策（风动），情绪（心动）最弱；宏观“强在趋势、弱在波动；强在β、弱在α”。</li>
+   <li>宏观研究要感知“温度”、推断“季节”：复苏、过热、滞涨、衰退各有就业、产能利用率与通胀的特征。</li>
+   <li>资产定价起点：债券 = 票息 ÷（无风险利率 + 信用溢价）；股票 = 盈利 × 派息 ÷（无风险利率 + 风险溢价）。</li>
+   <li>经济运行 = 五部门 + 四循环（地产、盈利投资、收入消费、外部）+ 实物流、资金流、政策流。</li>
+   <li>宏观指标的勾稽：需求vs供给、宏观vs微观、总量vs结构、不同口径；背离本身就是信息。</li>
+  </ul></details>
+  <details><summary>宏观象限与指标体系（图表页）</summary><ul>
+   <li>四象限：衰退（紧信用宽货币宽财政 → 债券、防御成长）、复苏（三宽 → 股票、周期成长）、过热（宽信用紧货币紧财政 → 商品、周期价值）、滞涨（三紧 → 现金、防御价值）。</li>
+   <li><b>领先指标</b>：社融同比、M1同比、居民中长期贷款增速、两本账财政支出同比；<b>同步指标</b>：工业增加值、服务业生产指数、制造业/服务业/建筑业PMI、社零、固投、出口、进口；<b>滞后指标</b>：库存、PMI从业人员、工业企业利润。</li>
+   <li>处理方法：分位数剔除极端值、均线解决中枢变动、主成分分析降维，刻画普林格六阶段。</li>
+   <li>高频经济指数：用消费、出口、投资、供给、价格五类高频数据做PCA合成。</li>
+  </ul></details>
+  <details><summary>增长与通胀怎么看</summary><ul>
+   <li><b>出口和地产是快变量，基建托而不举</b>；政策常“先松基建、再松地产”。</li>
+   <li>出口 = 外需 × 份额 × 价格；前瞻看海外PMI、新出口订单、韩国与越南出口、港口吞吐量。</li>
+   <li>PMI分项用法：购进价格领先PPI环比；新出口订单领先出口；新订单−产成品库存 = 经济动能；（生产+产成品库存）对（新订单+在手订单）= 供需缺口；出厂−购进 = 价格剪刀差，影响利润。</li>
+   <li>CPI四因素：食品（猪价核心）、能源（油价核心）、核心商品（滞后PPI）、服务（就业与薪资）；PPI供需矩阵：国内供给（供给侧、环保、碳中和）、国内需求（地产、库存、M1）、国外供给（OPEC+、铜矿、铁矿）、国外需求（出口、全球PMI）。</li>
+  </ul></details>
+  <details><summary>政策与资金面</summary><ul>
+   <li>传导主线：<b>基本面 → 货币政策 → 资金面 → 短端 → 长端</b>；资金面看量、价、结构、波动四维度。</li>
+   <li>新利率锚：政策利率 → 资金利率 → 期限利差；<b>10年国债−DR007利差2015年以来中位数约73bp</b>。</li>
+   <li>“货币–信用”框架：<b>宽货币 + 紧信用（有心无力）对债最好</b>；社融失灵后看M1、居民存款倾向、实际利率、存量与新发贷款利差、广义财政。</li>
+   <li>观测债市五维度：经济结构（固投、地产）、价格信号（PPI、核心CPI、房价）、融资需求（真实社融）、实体回报（工业企业利润率、ROA）、中观结构（高负债行业ROA）。</li>
+   <li>财政：预算赤字 ≈ 新增国债 + 新增地方一般债；广义赤字再加专项债；看财政存款变动、两本账收支、政府债发行节奏。</li>
+  </ul></details>
+  <details><summary>债市策略工具箱</summary><ul>
+   <li>五碗面：基本面、政策面、投资者行为及供需、资金面、情绪估值与技术面——框架的意义在于过滤噪音。</li>
+   <li>曲线四形态：牛平（经济转弱、货币偏松）、牛陡（经济衰退、货币宽松）、熊陡、熊平；理论上牛平意味基本面已被定价，熊陡常源于恐慌。</li>
+   <li>相对价值：品种利差分位、信用利差历史分位、中美利差、10–1年利差、股债相对回报。</li>
+   <li>六轮牛转熊“时间越来越短、幅度越来越小”；五轮熊转牛“时间越来越长、幅度越来越小”。</li>
+  </ul></details>
+  <details><summary>信用、机构与转债</summary><ul>
+   <li>信用利差 = 流动性溢价 + 信用风险溢价；日常跟踪二级成交、各等级收益率曲线与利差、评级与违约新闻。</li>
+   <li>机构图谱：银行偏利率短久期，保险偏超长，理财偏短端信用，债基最灵活；用“递推法”从日度净买卖推算各机构久期。</li>
+   <li>转债“估值–股市预期”双因素时钟：股强+估值低 → 全力做多；股强+估值高 → 强股性轮动；股弱+估值低 → 高性价比；股弱+估值高 → 规避或中低价轮动。</li>
+  </ul></details>
+  <details><summary>大类资产配置：赔率与胜率</summary><ul>
+   <li>回报三来源：<b>趋势（胜率）、反转（赔率）、套利</b>；决策：低胜率+高赔率左侧试探，高胜率+高赔率加大配置，高胜率+低赔率降权交易，低胜率+低赔率回避。</li>
+   <li>股债性价比：沪深300股息率 ÷ 10年国债，以3年均值±1倍标准差、5年滚动20/80分位判断便宜与否。</li>
+   <li>四种无风险利率对应四类资金：美债美元 → 外资；国内长端 → 长线资金；国内短端 → 短线资金；货基理财利率 → 居民理财。</li>
+   <li>美债拆分（克拉里达框架）：短端实际利率 + 短端通胀预期 + 实际期限溢价 + 通胀风险溢价；汇率短期看flow、长期看竞争力。</li>
+  </ul></details>
+</section>
+
+<style>
+#src ol{margin:0;padding:12px 16px 12px 36px;font-size:15px;columns:2 300px;column-gap:32px}#src li{margin:6px 0;break-inside:avoid}
+footer{padding:24px 4px 8px;font-size:13px;color:var(--label3)}
+</style>
+<section id="src" data-g="g5">
+ <h2>来源</h2>
+ <div class="card"><!-- SLOT:sources -->
+  <ol>
+   <li><a href="https://www.odaily.news/zh-CN/newsflash/552585">Odaily／金十数据：美联储会议纪要显示进一步加息的强烈倾向（12月31日）</a></li>
+   <li><a href="https://investinglive.com/news/investinglive-americas-fx-news-wrap-30-dec-it-s-a-wrap-hawkish-fed-minutes-add-to-stock-market-woes/">investingLive：Americas FX news wrap 30 Dec（美股、美债、商品与纪要）</a></li>
+   <li><a href="https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html">Yahoo Finance：Stock market today, December 30</a></li>
+   <li><a href="https://www.guandian.hk/article/20261231/10110287.html">观点网：美元指数12月30日上涨0.18%，尾市收于106.999</a></li>
+   <li><a href="https://news.fx678.com/202612310439161121.shtml">汇通财经：国际油价30日显著下跌（引新华社）</a></li>
+   <li><a href="https://www.163.com/dy/article/LFCO6A8T05568W0A.html">新华财经早报：12月30日（网易转载）</a></li>
+   <li><a href="https://m.21jingji.com/article/20261230/herald/c0b90272394ef7864b9730766b35caf3.html">21财经／中国商报：事关A股、消费，利好又来了（12月30日）</a></li>
+   <li><a href="https://www.21jingji.com/article/20261230/herald/493ae3ed7dc0396416073a7b0cb65e2e.html">21经济网／新华财经：债市岁望（12月30日）</a></li>
+   <li><a href="https://www.guandian.hk/article/20261230/10109573.html">观点网：央行开展2115亿元逆回购操作，当日净投放1085亿元（12月30日）</a></li>
+   <li><a href="https://www.21jingji.com/article/20261230/herald/46d51a7c9900f1a92637930e7d8c90a4.html">21经济网／第一财经：央行长短工具齐发，护资金面平稳跨年（12月30日）</a></li>
+   <li><a href="https://finance.sina.com.cn/tech/roll/2026-12-30/doc-inkfwiwn9405348.shtml">新浪：央行多工具精准调控保障年末资金面（12月30日）</a></li>
+   <li><a href="https://finance.sina.com.cn/jjxw/2026-12-30/doc-inkfvsyy1089697.shtml">新浪财经：呵护跨年流动性 央行开展两千亿元七天期逆回购（12月30日）</a></li>
+   <li><a href="http://news.10jqka.com.cn/20261230/c683423570.shtml">同花顺：银行间主要利率债活跃券收益率涨跌互现（12月30日15:36）</a></li>
+   <li><a href="https://m.stnn.cc/detail/6b347d888f9d2b19dd064c47.html">星岛：国债期货午盘全线上涨（12月30日）</a></li>
+   <li><a href="https://www.chinanews.com.cn/cj/2026/12-30/10757005.shtml">中新网：12月30日人民币对美元中间价报6.6998</a></li>
+   <li><a href="https://m.stnn.cc/detail/6b34c3618f9d2b19dd065eb3.html">星岛：在岸人民币兑美元收盘报6.66260（12月30日）</a></li>
+   <li><a href="https://m.21jingji.com/article/20261230/herald/aa00cd579b0ad9ecaf2a5745c82dbcb7.html">21财经：人民币汇率年内升值约5.1%（12月30日）</a></li>
+   <li><a href="http://news.10jqka.com.cn/20261230/c683421834.shtml">同花顺：人民币中间价破6.70（12月30日）</a></li>
+   <li><a href="http://news.10jqka.com.cn/20261230/c683423338.shtml">同花顺：A股每日行情复盘（12月30日）</a></li>
+   <li><a href="https://finance.sina.com.cn/jjxw/2026-12-30/doc-inkfwyun1406226.shtml">新浪财经：收评，A股成交1.25万亿（12月30日）</a></li>
+   <li><a href="https://24topnews.com/news/market/china-stocks-mixed-on-dec-30-shanghai-index-up-21-points-to-3-583-d961c757">24TopNews：12月30日A股分化</a></li>
+   <li><a href="https://m.21jingji.com/article/20261230/herald/3f2d34e01702e2e18245aad395e198b8.html">21财经：12月30日港股收评</a></li>
+   <li><a href="https://www.fx168news.com/express/fastnews/1493132">FX168：恒生指数12月30日收盘</a></li>
+   <li><a href="https://finance.eastmoney.com/a/202612303967531670.html">证券时报（东方财富转载）：2026年可转债市场年终盘点（12月30日）</a></li>
+   <li><a href="https://news.bjd.com.cn/2026/12/23/12078633.shtml">北京日报：上交所发布2027年部分节假日休市安排</a></li>
+   <li><a href="https://shishixinwen.news/news/jin10/20261231000500001800">金十数据（转载）：12月31日财经数据与事件</a></li>
+   <li><a href="https://www.nbd.com.cn/articles/2026-12-29/4690404.html">每日经济新闻：万科130亿元境内债谋划“整体方案”（12月29日）</a></li>
+   <li><a href="https://24topnews.com/news/66db46ed-6eb6-490c-ae11-5c704a25dbc2">24TopNews：中国债市利率信用分化（12月29日）</a></li>
+   <li><a href="https://www.metalsmarket.org/article/policy-watch/shangwubu-haiguanzongshu-2026-58-xitu-jixu-zanting">metalsmarket：商务部、海关总署2026年第58号公告（11月9日）</a></li>
+   <li><a href="https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261227_1966160.html">国家统计局：2026年1—11月份全国规模以上工业企业利润（12月27日）</a></li>
+   <li><a href="https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202612/t20261225_4007323.htm">财政部：全国财政工作会议在北京召开（12月25日）</a></li>
+   <li><a href="https://wap.eastmoney.com/a/202612253964321052.html">南方都市报（东方财富转载）：万科又一中票展期未获通过（12月25日）</a></li>
+   <li><a href="https://finance.eastmoney.com/a/202612253964677594.html">东方财富：央行例会催生降准预期，紧盯债市非理性交易（12月25日）</a></li>
+   <li><a href="https://www.21jingji.com/article/20261225/4cbb8b55ace24f4be630bfc9b3bb6061.html">21世纪经济报道：利率1.5%关口拉锯战、信用资质分化进行时（12月25日）</a></li>
+   <li><a href="https://finance.eastmoney.com/a/202612253964008597.html">财联社／东方财富：债市早参12月25日（一季度地方债）</a></li>
+   <li><a href="https://www.cnfin.com/zs-lb/detail/20261221/4511792_1.html">新华财经：【债市观察】信用利差大幅走阔（12月21日）</a></li>
+   <li><a href="https://en.sedaily.com/economy/2026/12/21/koreas-dec-1-20-exports-hit-record-789-billion-chips-498">Seoul Economic Daily：Korea Dec 1–20 exports（12月21日）</a></li>
+   <li><a href="https://www.chinanews.com.cn/cj/2026/12-15/10749183.shtml">中新网：11月银行结售汇顺差532亿美元</a></li>
+   <li><a href="https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966047.html">国家统计局：11月CPI和PPI解读</a></li>
+   <li><a href="https://finance.sina.com.cn/china/2026-12-14/doc-inkeawzz1711012.shtml">中国人民银行（新浪转载）：11月金融统计数据</a></li>
+   <li><a href="https://finance.eastmoney.com/a/202612153955554289.html">国家统计局（东方财富转载）：11月工业与社零</a></li>
+   <li><a href="https://www.stats.gov.cn/sj/sjjd/202611/t20261130_1965954.html">国家统计局：11月PMI解读（价格分项）</a></li>
+   <li><a href="https://www.21jingji.com/article/20261218/herald/7e348130c0f3e4f28577d9556a2e23eb.html">21经济网：前11月全国一般公共预算收入增长4.5%</a></li>
+   <li><a href="https://wap.eastmoney.com/a/202612143954406122.html">东方财富：中证红利股息率与股债性价比</a></li>
+  </ol>
+  <!-- /SLOT:sources --></div>
+</section>
+<footer>本页按华泰固收分析框架整理公开信息，仅供学习研究，不构成投资建议。每日墨尔本时间约 9:00（早报）与 19:00（晚报）自动更新。</footer>
+</div>
+</main>
+
+<script>
+{
+// SLOT:data —— g 分组，n 名称，v 最新值（文本），c 变动（数字；u 为 '%' 或 'bp' 或 'pt'），查不到填 null
+ const D=[
+ {g:'A股与港股（涨跌%）',n:'上证指数（30日）',v:'3,583.57',c:0.59,u:'%'},
+ {g:'A股与港股（涨跌%）',n:'深证成指',v:'10,324.18',c:0.06,u:'%'},
+ {g:'A股与港股（涨跌%）',n:'创业板指',v:'2,195.34',c:-0.19,u:'%'},
+ {g:'A股与港股（涨跌%）',n:'科创50',v:'1,217.91',c:0.11,u:'%'},
+ {g:'A股与港股（涨跌%）',n:'沪深300',v:'3,950.52',c:0.98,u:'%'},
+ {g:'A股与港股（涨跌%）',n:'上证50',v:'2,794.98',c:1.40,u:'%'},
+ {g:'A股与港股（涨跌%）',n:'沪深成交额',v:'12,502亿元（+856亿）',c:null,u:'%'},
+ {g:'A股与港股（涨跌%）',n:'恒生指数（30日）',v:'22,723.81',c:1.01,u:'%'},
+ {g:'A股与港股（涨跌%）',n:'恒生科技',v:'3,525.40',c:0.37,u:'%'},
+ {g:'A股与港股（涨跌%）',n:'恒生国企指数',v:'7,732.12',c:1.12,u:'%'},
+ {g:'A股与港股（涨跌%）',n:'中证转债（30日）',v:'收盘未取得',c:null,u:'%'},
+ {g:'利率与资金（变动bp）',n:'10年国债（30日15:36快讯）',v:'1.533%',c:0.55,u:'bp'},
+ {g:'利率与资金（变动bp）',n:'30年国债（30日15:36快讯）',v:'1.897%',c:0,u:'bp'},
+ {g:'利率与资金（变动bp）',n:'10年国开（30日15:36快讯）',v:'1.595%',c:-0.3,u:'bp'},
+ {g:'利率与资金（变动bp）',n:'DR001加权（29日）',v:'1.2490%',c:0.09,u:'bp'},
+ {g:'利率与资金（变动bp）',n:'DR007加权（29日）',v:'1.3561%',c:2.37,u:'bp'},
+ {g:'利率与资金（变动bp）',n:'Shibor隔夜（29日）',v:'1.256%',c:0.3,u:'bp'},
+ {g:'利率与资金（变动bp）',n:'Shibor 7天（29日）',v:'1.352%',c:3.0,u:'bp'},
+ {g:'利率与资金（变动bp）',n:'美国10年（30日）',v:'5.062%',c:-0.2,u:'bp'},
+ {g:'利率与资金（变动bp）',n:'美国2年（30日）',v:'4.845%',c:-1.9,u:'bp'},
+ {g:'利率与资金（变动bp）',n:'美国30年（30日）',v:'5.477%',c:1.7,u:'bp'},
+ {g:'利率与资金（变动bp）',n:'日本10年（29日，旧值）',v:'约2.78%',c:6,u:'bp'},
+ {g:'期货与汇率',n:'30年国债期货（30日午盘）',v:'120.260',c:0.28,u:'%'},
+ {g:'期货与汇率',n:'10年国债期货（午盘）',v:'110.745',c:0.10,u:'%'},
+ {g:'期货与汇率',n:'5年国债期货（午盘）',v:'107.220',c:0.07,u:'%'},
+ {g:'期货与汇率',n:'2年国债期货（午盘）',v:'102.858',c:0.03,u:'%'},
+ {g:'期货与汇率',n:'美元/人民币中间价（30日）',v:'6.6998',c:-4,u:'pt'},
+ {g:'期货与汇率',n:'在岸人民币收盘（30日）',v:'6.6626',c:-96,u:'pt'},
+ {g:'期货与汇率',n:'在岸人民币夜盘（31日03:00）',v:'未取得',c:null,u:'pt'},
+ {g:'期货与汇率',n:'离岸人民币（30日16:13）',v:'6.6609',c:null,u:'pt'},
+ {g:'期货与汇率',n:'富时A50期货（30日夜盘）',v:'未取得',c:null,u:'%'},
+ {g:'隔夜海外与商品（涨跌%）',n:'标普500（30日）',v:'7,331.42',c:-0.84,u:'%'},
+ {g:'隔夜海外与商品（涨跌%）',n:'纳斯达克',v:'24,729.82',c:-0.83,u:'%'},
+ {g:'隔夜海外与商品（涨跌%）',n:'道琼斯',v:'49,962.51',c:-0.98,u:'%'},
+ {g:'隔夜海外与商品（涨跌%）',n:'纳斯达克中国金龙指数',v:'未取得',c:null,u:'%'},
+ {g:'隔夜海外与商品（涨跌%）',n:'美元指数（30日）',v:'106.999',c:0.18,u:'%'},
+ {g:'隔夜海外与商品（涨跌%）',n:'布伦特原油（30日结算）',v:'87.03',c:-2.62,u:'%'},
+ {g:'隔夜海外与商品（涨跌%）',n:'WTI原油（30日结算）',v:'76.36',c:-3.26,u:'%'},
+ {g:'隔夜海外与商品（涨跌%）',n:'黄金（30日）',v:'3,523.10',c:-0.50,u:'%'},
+ {g:'隔夜海外与商品（涨跌%）',n:'铜（30日，美元/磅）',v:'5.4875',c:0.96,u:'%'}
+];
+
+// /SLOT:data
+// SLOT:factors —— f 因子，i 观测指标与最新值，r 历史参照，b 对利率债打分，s 对A股打分（−2..+2），查不到填 null
+ const F=[
+ {f:'增长（内需）',i:'11月工业利润单月+4.9%（10月+20.1%）；产成品存货+13.0%；PMI 49.4（今天公布12月）；1–11月固投−8.9%、地产投资−22.1%；2027年首批设备更新约490亿元已下达',r:'PMI枯荣线50；利润为滞后指标',b:2,s:-1},
+ {f:'增长（外需）',i:'11月出口+30.2%；韩国12月前20日出口+83.5%；芯片法案将不经签署生效',r:'出口 = 外需 × 份额 × 价格',b:-1,s:0},
+ {f:'价格',i:'PPI 5.3%（环比−0.3%）；购进价格49.5；布伦特30日结算87.03美元（−2.62%）',r:'购进价格领先PPI环比；供给主导时PPI指示作用弱化',b:0,s:-1},
+ {f:'货币与资金',i:'30日净投放1085亿元（隔夜2115亿元）；DR007 1.3561%（29日）；1月初约2.6万亿元买断式到期',r:'资金利率是曲线的锚；跨年分层在7天',b:1,s:0},
+ {f:'信用',i:'社融少增8915亿元；M1−M2 −2.9个百分点；四类贴息延续至2027年底；万科130.34亿元境内债方案未出',r:'宽货币+紧信用对债最好',b:2,s:-1},
+ {f:'估值与赔率',i:'10年−DR007约18bp；中证红利股息率÷10年国债约2.9倍',r:'10年−DR007中位数73bp',b:-2,s:2},
+ {f:'拥挤度',i:'国债期货11月持仓90.6万手、同比+47.3%；年末银行、保险提前配置；央行提示避免交易过度拥挤',r:'一致预期未必错，要看仓位',b:-2,s:0},
+ {f:'外部',i:'美联储纪要偏鹰；美元指数106.999；美10年5.062%；在岸人民币6.6626（涨96个基点）；港股30日+1.01%',r:'汇率短期看flow；降息三大约束之一',b:0,s:-1},
+ {f:'风险偏好',i:'两市成交1.25万亿元，上证50+1.40%，但4130只下跌；隔夜美股跌0.8%–1.0%',r:'股市三因子：风险溢价',b:0,s:0}
+];
+
+// /SLOT:factors
+const esc=s=>String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+const fmt=(c,u)=>c==null?'—':(c>0?'▲ +':c<0?'▼ ':'')+(u==='%'?c.toFixed(2)+'%':u==='bp'?c+'bp':c+'点');
+const board=document.getElementById('board');
+board.innerHTML=[...new Set(D.map(d=>d.g))].map(g=>'<div class="card list"><h3>'+esc(g)+'</h3>'+D.filter(d=>d.g===g).map(r=>{
+ const cls=r.c==null||r.c===0?'':(r.c>0?'up':'dn');
+ return '<div class="row"><span class="n">'+esc(r.n)+'</span><span class="v">'+esc(r.v)+'</span><span class="pill '+cls+'">'+esc(fmt(r.c,r.u))+'</span></div>';
+}).join('')+'</div>').join('');
+board.removeAttribute('aria-busy');
+const sc=v=>{if(v==null)return '—';const w=Math.abs(v)/2*100,cls=v>0?'up':v<0?'dn':'';const bar=v<0?'<i class="l" style="width:'+w+'%;background:var(--dn)"></i><i></i>':'<i></i><i class="r" style="width:'+w+'%;background:var(--up)"></i>';return '<span class="score"><span class="sc" aria-hidden="true">'+bar+'</span><b class="'+cls+'">'+(v>0?'+':'')+v+'</b></span>'};
+document.querySelector('#ftab tbody').innerHTML=F.map(x=>'<tr><td><b>'+esc(x.f)+'</b></td><td>'+esc(x.i)+'</td><td>'+esc(x.r)+'</td><td>'+sc(x.b)+'</td><td>'+sc(x.s)+'</td></tr>').join('');
+const sum=k=>F.reduce((a,x)=>a+(x[k]||0),0),fs=v=>(v>0?'+':'')+v;
+document.getElementById('ftot').innerHTML='<div>利率债因子合计<b>'+fs(sum('b'))+'</b></div><div>A股因子合计<b>'+fs(sum('s'))+'</b></div><div>满分<b>±'+F.length*2+'</b></div>';
+const sides=[...document.querySelectorAll('#side a')],tabs=[...document.querySelectorAll('#tabs a')];
+const secs=[...document.querySelectorAll('main [data-g]')];
+const sub=document.getElementById('sub'),groups={};let curG='',gi=0;
+for(const el of document.querySelectorAll('#side h3, #side a')){if(el.tagName==='H3'){gi++;continue}(groups['g'+gi]=groups['g'+gi]||[]).push(el)}
+const showSub=(g,id)=>{if(g!==curG){curG=g;sub.innerHTML=(groups[g]||[]).length>1?groups[g].map(a=>'<a href="'+a.getAttribute('href')+'">'+esc(a.textContent)+'</a>').join(''):''}
+ for(const a of sub.querySelectorAll('a')){const on=a.getAttribute('href')==='#'+id;a.classList.toggle('on',on);if(on){a.setAttribute('aria-current','true');const l=a.offsetLeft-16,r=a.offsetLeft+a.offsetWidth-sub.clientWidth+16;if(sub.scrollLeft>l)sub.scrollLeft=l;else if(sub.scrollLeft<r)sub.scrollLeft=r}else a.removeAttribute('aria-current')}};
+const io=new IntersectionObserver(es=>{es.forEach(e=>{if(!e.isIntersecting)return;const id=e.target.id,g=e.target.dataset.g;
+ sides.forEach(a=>{const on=a.getAttribute('href')==='#'+id;a.classList.toggle('on',on);on?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current')});
+ showSub(g,id);
+ tabs.forEach(a=>{const on=a.dataset.g===g;a.classList.toggle('on',on);on?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current')});
+})},{rootMargin:'-25% 0px -65% 0px'});
+secs.forEach(s=>io.observe(s));
+}
+</script>
+</body>
+</html>
+
+
+</body></html>

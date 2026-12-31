@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>墨尔本午晚餐行程</title>
+<meta name="claude:search" content="12 月 27 日到 1 月 1 日在墨尔本的午饭和晚饭安排表，每天用一种颜色标在自绘地图上，连同住的酒店和两个大学校区。每顿写了菜系、地址、当天营业时间、从酒店走过去要多久、三人估价和 Google 地图链接，每天还有步行、电车和火车的路线说明。柔和的立体卡片界面，手机和电脑都能用，也支持深色。类似旅行美食行程、餐厅时间表。">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f3ece4,#1b1715);--card:light-dark(#fffaf5,#29231f);--well:light-dark(#e9dfd4,#120f0d);--ink:light-dark(#2a1f19,#f6eee7);--sub:light-dark(#665449,#c3b2a5);--acc:light-dark(#b23a16,#ff9466);--on:light-dark(#fff,#2a1208);--hi:light-dark(#ffffffd9,#ffffff12);--sh:light-dark(#b9a28e66,#00000080);
+--d0:light-dark(#d4512b,#ff8a63);--d1:light-dark(#b07a06,#f2c14e);--d2:light-dark(#2f8a4c,#7fd49a);--d3:light-dark(#1f7f99,#6fcbe3);--d4:light-dark(#5a55c4,#a9a5ff);--d5:light-dark(#a8457f,#f293c9)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 -apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang SC","Noto Sans SC","Microsoft YaHei",sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}a{color:var(--acc)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.w{max-width:1200px;margin:auto;padding-inline:max(16px,4vw)}
+.clay{background:var(--card);border-radius:22px;box-shadow:0 8px 20px var(--sh),inset 0 2px 2px var(--hi),inset 0 -3px 6px light-dark(#d9c7b540,#00000040)}
+button{font:inherit;color:var(--ink);cursor:pointer;border:0;background:none;min-height:44px;-webkit-tap-highlight-color:transparent}
+button:active{transform:scale(.97)}
+header{padding:28px 0 14px}h1{font-size:clamp(32px,6vw,44px);line-height:1.08;font-weight:700}
+header p{color:var(--sub);margin-top:8px;max-width:62ch;font-size:16px}
+.days{display:flex;gap:10px;overflow-x:auto;padding:4px 2px 10px;scrollbar-width:thin}
+.chip{flex:none;border-radius:22px;padding:0 16px;background:var(--card);box-shadow:0 4px 10px var(--sh),inset 0 1px 1px var(--hi);font-size:15px;font-weight:600;display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
+.chip i{width:12px;height:12px;border-radius:6px;background:var(--c)}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);box-shadow:inset 0 2px 5px #0006}
+.top{display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:900px){.top{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr)}}
+#map{position:relative;height:min(62vh,560px);min-height:360px;overflow:hidden;padding:0;touch-action:none;border:6px solid var(--card)}
+#cv{position:absolute;inset:0;width:100%;height:100%;border-radius:16px;cursor:grab}
+#pins{position:absolute;inset:0;pointer-events:none}
+.pin{position:absolute;left:0;top:0;pointer-events:auto;min-height:0;width:30px;height:30px;margin:-15px 0 0 -15px;border-radius:15px;background:var(--c);color:#fff;font-size:12px;font-weight:700;box-shadow:0 3px 8px #0005,inset 0 2px 2px #fff6,inset 0 -2px 4px #0003;display:grid;place-items:center;border:2px solid var(--card)}
+.pin.on{width:38px;height:38px;margin:-19px 0 0 -19px;border-radius:19px;z-index:2}
+.pin b{position:absolute;left:34px;white-space:nowrap;font-size:13px;font-weight:600;color:var(--ink);background:var(--card);padding:2px 8px;border-radius:9px;box-shadow:0 2px 6px var(--sh)}
+.pin.sq{border-radius:9px;background:var(--ink);color:var(--bg)}
+.zm{position:absolute;right:10px;top:10px;display:grid;gap:8px;z-index:3}
+.zm button{width:44px;height:44px;border-radius:14px;background:var(--card);box-shadow:0 4px 10px var(--sh),inset 0 1px 1px var(--hi);font-size:20px;font-weight:700}
+.zm button.t{font-size:13px}
+.cr{position:absolute;left:10px;bottom:8px;font-size:12px;color:var(--sub);background:var(--card);padding:2px 8px;border-radius:8px;z-index:3}
+.side{padding:18px;display:grid;gap:12px;align-content:start}
+.side h2{font-size:20px}.side p{font-size:15px;color:var(--sub)}
+.leg{display:grid;gap:8px;font-size:15px}.leg span{display:flex;gap:10px;align-items:center}
+.leg i{width:22px;height:22px;border-radius:11px;background:var(--c);flex:none;display:grid;place-items:center;color:#fff;font-size:11px;font-style:normal;font-weight:700}
+.leg i.sq{border-radius:7px;background:var(--ink);color:var(--bg)}
+main{padding-bottom:40px}
+.day{padding-top:28px}.day h2{font-size:24px;display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.day h2 i{width:16px;height:16px;border-radius:8px;background:var(--c)}.day h2 small{font-size:15px;font-weight:400;color:var(--sub)}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr))}
+.m{padding:18px;display:grid;gap:10px;border-top:6px solid var(--c)}
+.m .h{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.m h3{font-size:19px;line-height:1.25}.tag{flex:none;font-size:14px;font-weight:700;border-radius:10px;padding:3px 10px;background:var(--c);color:#fff}
+.m .k{font-size:15px;color:var(--sub)}
+.m dl{margin:0;display:grid;gap:6px;padding:12px 14px;background:var(--well);border-radius:14px;font-size:15px}
+.m dl div{display:grid;grid-template-columns:5.5em 1fr;gap:8px}.m dt{color:var(--sub)}.m dd{margin:0;font-weight:600}
+.m .note{font-size:15px}
+.acts{display:flex;gap:10px;flex-wrap:wrap}
+.btn{border-radius:14px;padding:0 16px;background:var(--well);font-weight:600;font-size:15px;display:inline-flex;align-items:center;min-height:44px;text-decoration:none;color:var(--ink);box-shadow:inset 0 2px 4px light-dark(#c8b6a440,#00000060)}
+.btn.go{background:var(--acc);color:var(--on);box-shadow:0 4px 10px var(--sh)}
+.tbl{margin-top:32px;padding:18px}.tbl h2{font-size:22px;margin-bottom:10px}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:9px 8px;border-bottom:1px solid light-dark(#e3d6c8,#3a322c);vertical-align:top}th{color:var(--sub);font-weight:600}
+td i{display:inline-block;width:10px;height:10px;border-radius:5px;background:var(--c);margin-right:6px}
+
+.rt{margin:14px 0 0;padding:14px 16px;display:grid;gap:0;list-style:none}
+.rt li{display:grid;grid-template-columns:28px 1fr;gap:10px;padding:8px 0;position:relative}
+.rt li::before{content:"";position:absolute;left:13px;top:34px;bottom:-8px;width:2px;background:var(--c);opacity:.35}
+.rt li:last-child::before{display:none}
+.rt .dot{width:28px;height:28px;border-radius:14px;background:var(--c);color:#fff;display:grid;place-items:center;font-size:12px;font-weight:700;box-shadow:inset 0 2px 2px #fff6,inset 0 -2px 3px #0003}
+.rt .dot.sq{border-radius:8px;background:var(--ink);color:var(--bg)}
+.rt b{font-weight:600}.rt span{display:block;font-size:15px;color:var(--sub)}
+.rt .leg{grid-column:2;font-size:15px;background:var(--well);border-radius:12px;padding:8px 12px;margin-top:6px;color:var(--ink)}
+.day h3.sub{font-size:17px;margin:18px 0 0}
+footer{color:var(--sub);font-size:15px;padding:24px 0 48px}footer li{margin:6px 0}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid light-dark(#e3d6c8,#3a322c)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6.5em}.stack td::before{content:attr(data-l);float:inline-start;width:6em;margin-inline-start:-6.5em;color:var(--sub)}}
+@media(prefers-contrast:more){:root{--sub:var(--ink)}.clay,.chip,.btn{border:1px solid var(--ink)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<header class="w">
+<h1>墨尔本午晚餐行程</h1>
+<p>12 月 27 日午饭到 1 月 1 日晚饭，一共 12 顿，三个人吃，每天附了从酒店到午饭、晚饭再回酒店的路线。住在 Novotel Melbourne Central，早饭在酒店吃。营业时间是 2026 年 12 月 23 日从 Google 地图店铺资料里查的。</p>
+</header>
+<div class="w">
+<div class="days" id="days" role="group" aria-label="按日期查看"></div>
+<div class="top">
+<section id="map" class="clay" aria-label="地图">
+<canvas id="cv" aria-hidden="true"></canvas><div id="pins"></div>
+<div class="zm"><button type="button" id="zi" aria-label="放大">+</button><button type="button" id="zo" aria-label="缩小">−</button><button type="button" id="zc" class="t" aria-label="回到市中心">市区</button><button type="button" id="za" class="t" aria-label="显示全部地点">全部</button></div>
+<p class="cr" id="cr">底图 © OpenStreetMap 贡献者</p>
+</section>
+<aside class="side clay">
+<h2>地图上的标记</h2>
+<p>点日期只看那一天的路线，点圆点跳到那顿饭的卡片。拖动可以移动地图，双指或滚轮可以缩放。地图上的连线只表示先后顺序，实际怎么走看每天的路线说明。</p>
+<div class="leg" id="leg"></div>
+</aside>
+</div>
+</div>
+<main class="w" id="list"></main>
+<section class="w"><div class="tbl clay"><h2>营业时间总表</h2><div class="scroll"><table class="stack"><thead><tr><th>日期</th><th>餐</th><th>店名</th><th>当天营业</th><th>离酒店</th><th>3 人估价</th></tr></thead><tbody id="tb"></tbody></table></div></div></section>
+<footer class="w"><ul>
+<li>Google 只写了平日营业时间、没写节日休息的店，按平日时间算。</li>
+<li>步行时间按直线距离估算，实际可能多一两分钟。</li>
+<li>3 人估价按 Google 人均区间乘 3 算，不是看菜单算的。</li>
+<li>路线和用时是估算的：City 内按直线距离算步行，12/30 的火车和巴士按 PTV 线路估算，出发前请在 Google 地图或 PTV 上再查一次班次。</li>
+<li>City 里的电车段都在免费电车区（Free Tram Zone）内，不用刷卡。12/30 的火车和巴士要用 myki 卡付费。</li>
+<li>还没有订位。Seven Star Pocha、Taiwan Yes 和跨年夜晚饭建议提前订。</li>
+</ul></footer>
+<script>
+{
+const $=i=>document.getElementById(i),e=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+// 站点：酒店、校区、餐厅。之后加白天景点时，在这里加一条，再放进当天的 stops
+// t: H 酒店 / M 校区或景点 / 午 / 晚
+const S={
+hotel:{t:'H',n:'Novotel Melbourne Central',a:'399 Little Lonsdale St, Melbourne',la:-37.8119138,lo:144.960071,id:'ChIJC47so0pd1moRqNWtKSoydl4'},
+ikkai:{t:'午',n:'IKKAI',k:'日式丼饭、咖喱、寿喜烧',a:'113 Hardware St, Melbourne',h:'11:00–21:40（厨房 21:00 停）',wk:'步行约 1 分钟',c:'$60–120',x:'点丼饭或咖喱饭在预算内，寿喜烧会超。可以订位',la:-37.8123715,lo:144.960598,id:'ChIJd_CK355D1moR9Yeh7VKpxDA'},
+max:{t:'晚',n:'Max on Hardware',k:'意大利菜，可以点炭烤袋鼠肉',a:'54–58 Hardware Ln, Melbourne',h:'11:30–21:30',wk:'步行约 3 分钟',c:'$120–180',x:'人均 $40–60，比其他几顿贵一点，换来澳洲特色的袋鼠肉',la:-37.8133738,lo:144.9612479,id:'ChIJYSmyK8hC1moRBj7OVQ2UhkA'},
+omi:{t:'午',n:'OMI 380',k:'和牛拉面、和牛丼',a:'380 Lonsdale St, Melbourne',h:'10:00–21:00（Google 写了这天的节日时间）',wk:'步行约 2 分钟',c:'$60–120',x:'北海道牛奶和牛拉面最出名',la:-37.8123541,lo:144.9612398,id:'ChIJM2mYlQ9D1moRXh63RXjwmbY'},
+seven:{t:'晚',n:'Seven Star Pocha',k:'韩式锅物、炸鸡',a:'Shop H/535 Little Lonsdale St, Melbourne',h:'12:00–15:30、17:00–次日 2:30',wk:'步行约 7 分钟',c:'$60–120',x:'鸡爪锅是招牌，晚上常排队，建议订位',la:-37.8132664,lo:144.9557856,id:'ChIJux8D30td1moR6xgPxMKtqiU'},
+hs:{t:'午',n:'The Hardware Société',k:'墨尔本 brunch',a:'10 Katherine Pl, Melbourne',h:'7:30–15:00（厨房 14:30 停）',wk:'步行约 15 分钟',c:'$60–120',x:'西班牙辣肠焗蛋、三文鱼千层酥，常要等位',la:-37.8200386,lo:144.9566619,id:'ChIJGTbCqEpd1moRvbLaxevnLtw'},
+katsu:{t:'晚',n:'Katsuhon',k:'日式炸猪排',a:'Lower Shop 3, 200 Queen St, Melbourne',h:'12:00–14:00、17:00–21:00',wk:'步行约 3 分钟',c:'$60–120',x:'不能订位，晚上 17:00 开门，早点去',la:-37.8137557,lo:144.9607363,id:'ChIJVZ3_amFd1moRD_OuGPSDBFM'},
+bkk:{t:'午',n:'BKK Laboratory',k:'泰式 brunch',a:'63 Koornang Rd, Carnegie',h:'8:30–15:00',wk:'火车，见当天路线',c:'$60–120',x:'15:00 关门，午饭别去太晚',la:-37.8866069,lo:145.0574101,id:'ChIJybhSfyRq1moRnmqupP4OZWU'},
+cau:{t:'M',n:'Monash Caulfield 校区',a:'900 Dandenong Rd, Caulfield East',la:-37.8773524,lo:145.0450003,id:'ChIJwQo-s4xp1moRCnq_1koT-WM'},
+cla:{t:'M',n:'Monash Clayton 校区',a:'Wellington Rd, Clayton',la:-37.9110351,lo:145.1371671,id:'ChIJuXNG9stq1moRBHFYmhabrw8'},
+ty:{t:'晚',n:'Taiwan Yes',k:'台湾菜',a:'162 Clayton Rd, Clayton',h:'17:00–23:00',wk:'见当天路线',c:'$60–120',x:'卤肉双蛋饭、盐酥鸡，建议订位。备选：潮粤 Phoenix Kitchen Clayton（Clayton 站旁，11:00–21:00）',la:-37.9144734,lo:145.1219581,id:'ChIJ-97RhWlr1moR_WWJQ7jdH3k'},
+mensho:{t:'午',n:'Mensho Tokyo Ramen',k:'日式拉面',a:'166 Russell St, Melbourne',h:'12:00–15:00、17:00–22:00',wk:'步行约 12 分钟',c:'$60–120',x:'不能订位，汤底浓郁',la:-37.8123248,lo:144.9681952,id:'ChIJ1XOw4hZD1moR-lFaSp_5dms'},
+dodee:{t:'晚',n:'Dodee Paidang',k:'泰国菜',a:'Basement/353 Little Collins St, Melbourne',h:'12:00–15:00、17:00–22:00（Google 写了这天的节日时间）',wk:'步行约 8 分钟',c:'$60–120',x:'22:00 关门，吃完正好去看跨年烟花',la:-37.8157985,lo:144.9631073,id:'ChIJ7zg777RC1moRaJFvBU3kV9E'},
+prologue:{t:'午',n:'Prologue Cafe',k:'澳式 brunch',a:'338 Russell St, Melbourne',h:'8:00–16:00（Google 写了这天的节日时间）',wk:'步行约 11 分钟',c:'$60–120',x:'野蘑菇班尼迪克蛋最受推荐',la:-37.8082548,lo:144.9662518,id:'ChIJ8wM51CxD1moR8BHRIQ_Xzv8'},
+phoenix:{t:'晚',n:'Phoenix Kitchen City',k:'粤式烧腊',a:"Retail 9/120 A'Beckett St, Melbourne",h:'12:00–22:30',wk:'步行约 5 分钟',c:'$60–120',x:'烧鸭饭、炒贵刁，口味家常',la:-37.8094134,lo:144.9596804,id:'ChIJNRDlrXFd1moRqNmd64k4iaQ'}};
+// 每天一串站点，legs[i] 是 stops[i] 到 stops[i+1] 怎么走（估算）
+const DAYS=[
+{dt:'12/27',wd:'周日',stops:['hotel','ikkai','max','hotel'],legs:['步行约 1 分钟，就在酒店旁的 Hardware St','步行约 2 分钟，沿 Hardware St 走到 Hardware Ln','步行约 3 分钟回酒店']},
+{dt:'12/28',wd:'周一 · 公众假期',stops:['hotel','omi','seven','hotel'],legs:['步行约 2 分钟，在 Lonsdale St 上','沿 Lonsdale St 往西步行约 8 分钟','步行约 7 分钟回酒店']},
+{dt:'12/29',wd:'周二',stops:['hotel','hs','katsu','hotel'],legs:['步行约 15 分钟往南；不想走可以在 William St 坐往南的电车（免费电车区内）','往北步行约 13 分钟到 Queen St','步行约 3 分钟回酒店']},
+{dt:'12/30',wd:'周三 · Caulfield 和 Clayton',stops:['hotel','bkk','cau','cla','ty','hotel'],legs:['从酒店走到 Melbourne Central 站（约 2 分钟），坐 Frankston 线火车到 Caulfield 站（约 20 分钟），换乘 Pakenham 或 Cranbourne 线坐一站到 Carnegie 站，出站步行约 2 分钟','步行到 Carnegie 站，坐往市区方向的火车一站回 Caulfield 站（约 3 分钟），校区就在车站旁','在 Caulfield 站坐 900 路巴士往 Rowville 方向，途经 Chadstone，到 Monash 大学 Clayton 校区（约 30 分钟）','从校区往西步行约 23 分钟到 Clayton Rd，也可以打车','步行约 19 分钟到 Clayton 站，坐往市区方向的 Pakenham 或 Cranbourne 线到 Caulfield 站，换乘 Frankston 线到 Melbourne Central 站（全程约 50 分钟）']},
+{dt:'12/31',wd:'周四 · 跨年夜',stops:['hotel','mensho','dodee','hotel'],legs:['往东步行约 12 分钟；也可以在 La Trobe St 坐往东的电车到 Russell St（免费电车区内）','步行约 10 分钟；也可以在 Bourke St 坐往西的电车到 Elizabeth St（免费电车区内）','步行约 8 分钟回酒店；跨年夜 City 人很多，留点时间']},
+{dt:'1/1',wd:'周五 · 公众假期',stops:['hotel','prologue','phoenix','hotel'],legs:['往东步行约 11 分钟；也可以在 La Trobe St 坐往东的电车到 Russell St（免费电车区内）','往西步行约 10 分钟；也可以在 La Trobe St 坐往西的电车到 Elizabeth St（免费电车区内）','步行约 5 分钟回酒店']}];
+const PAL={l:['#d4512b','#b07a06','#2f8a4c','#1f7f99','#5a55c4','#a8457f'],d:['#ff8a63','#f2c14e','#7fd49a','#6fcbe3','#a9a5ff','#f293c9']};
+const gm=x=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(x.n+' '+x.a)+'&query_place_id='+x.id;
+const col=d=>`var(--d${d})`,meal=x=>x.t=='午'||x.t=='晚',dot=x=>meal(x)?`<span class="dot">${x.t}</span>`:`<span class="dot sq">${x.t}</span>`;
+let day=-1;
+$('days').innerHTML=`<button type="button" class="chip" data-d="-1">全部日期</button>`+DAYS.map((x,i)=>`<button type="button" class="chip" data-d="${i}" style="--c:${col(i)}"><i></i>${x.dt} ${x.wd.split(' · ')[0]}</button>`).join('');
+$('leg').innerHTML=DAYS.map((x,i)=>`<span style="--c:${col(i)}"><i>${i+1}</i>${x.dt} ${e(x.wd)}</span>`).join('')+`<span><i class="sq">H</i>Novotel Melbourne Central（住的酒店）</span><span><i class="sq">M</i>Monash 校区（12/30）</span>`;
+const card=(x,k)=>`<article class="m clay" id="m-${k}" tabindex="-1"><div class="h"><h3>${e(x.n)}</h3><span class="tag">${x.t}饭</span></div><p class="k">${e(x.k)}</p><dl><div><dt>营业</dt><dd>${e(x.h)}</dd></div><div><dt>离酒店</dt><dd>${e(x.wk)}</dd></div><div><dt>3 人估价</dt><dd>${e(x.c)}</dd></div><div><dt>地址</dt><dd>${e(x.a)}</dd></div></dl><p class="note">${e(x.x)}</p><div class="acts"><a class="btn go" href="${e(gm(x))}" target="_blank" rel="noopener">在 Google 地图打开</a><button type="button" class="btn" data-f="${k}">在上方地图看</button></div></article>`;
+$('list').innerHTML=DAYS.map((x,i)=>`<section class="day" id="d${i}" style="--c:${col(i)}"><h2><i></i>${x.dt}<small>${e(x.wd)}</small></h2><div class="grid">${x.stops.filter(k=>meal(S[k])).map(k=>card(S[k],k)).join('')}</div><h3 class="sub">当天路线</h3><ol class="rt clay">${x.stops.map((k,j)=>`<li>${dot(S[k])}<div><b>${e(S[k].n)}</b><span>${e(S[k].a)}</span></div>${x.legs[j]?`<p class="leg">${e(x.legs[j])}</p>`:''}</li>`).join('')}</ol></section>`).join('');
+$('tb').innerHTML=DAYS.flatMap((x,i)=>x.stops.filter(k=>meal(S[k])).map(k=>{const y=S[k];return`<tr style="--c:${col(i)}"><td><i></i>${x.dt}</td><td>${y.t}</td><td>${e(y.n)}</td><td>${e(y.h.replace(/（.*）/,''))}</td><td>${e(y.wk)}</td><td>${e(y.c)}</td></tr>`})).join('');
+document.querySelectorAll('.stack td').forEach(c=>{let i=0,p=c;while(p=p.previousElementSibling)i++;c.dataset.l=c.closest('table').rows[0].cells[i].textContent});
+
+// —— 地图：自绘底图（OpenStreetMap 道路与郊区边界，见 map.json），不依赖外部地图瓦片 ——
+const mx=lo=>(lo+180)/360,my=la=>{const s=Math.sin(la*Math.PI/180);return .5-Math.log((1+s)/(1-s))/(4*Math.PI)};
+for(const k in S){S[k].X=mx(S[k].lo);S[k].Y=my(S[k].la)}
+const box=$('map'),cv=$('cv'),pins=$('pins'),g=cv.getContext('2d'),O=[mx(144.9631),my(-37.8136)],U=2**20;
+let z=14.6,cx=mx(144.9625),cy=my(-37.8125),w=0,h=0,base=null,raf=0,sel='';
+const MIN=10,MAX=18.5,px=()=>256*2**z,sx=X=>(X-cx)*px()+w/2,sy=Y=>(Y-cy)*px()+h/2,wx=X=>(X-O[0])*U*256,wy=Y=>(Y-O[1])*U*256;
+const dark=()=>{const t=document.documentElement.dataset.theme;return t?t=='dark':matchMedia('(prefers-color-scheme:dark)').matches};
+async function load(){try{const j=await(await fetch('map.json')).json(),line=(p,a,c)=>{let x=0,y=0;for(let i=0;i<a.length;i+=2){x+=a[i];y+=a[i+1];const X=wx(mx(x/1e5)),Y=wy(my(y/1e5));i?p.lineTo(X,Y):p.moveTo(X,Y)}if(c)p.closePath()};
+ const roads=j.roads.slice(0,6).map(r=>{const p=new Path2D;r.forEach(a=>line(p,a));return p}),minor=new Path2D;for(const a of j.roads[6])line(minor,a);
+ const land=new Path2D;j.suburbs.forEach(s=>s[4].forEach(a=>line(land,a,1)));
+ base={roads,minor,land,sub:j.suburbs.map(s=>({n:s[0],X:mx(s[1]/1e5),Y:my(s[2]/1e5),a:s[3]})).sort((a,b)=>b.a-a.a)};req()}catch{$('cr').textContent='底图没有加载成功，标记位置仍然准确'}}
+function paint(){const r=devicePixelRatio||1;if(cv.width!=Math.round(w*r)||cv.height!=Math.round(h*r)){cv.width=Math.round(w*r);cv.height=Math.round(h*r)}
+ const dk=dark(),C=dk?{sea:'#15242c',land:'#2a2420',edge:'#4a403a',lo:'#473d37',mid:'#5d5049',hi:'#7a675a',mo:'#9a7a4e',tx:'#c3b2a5'}:{sea:'#c9dde6',land:'#f1e9df',edge:'#d9cbbd',lo:'#ffffff',mid:'#ffffff',hi:'#f8d59d',mo:'#eaa95e',tx:'#7a675a'};
+ g.setTransform(r,0,0,r,0,0);g.fillStyle=C.sea;g.fillRect(0,0,w,h);
+ if(base){const k=px()/(U*256);g.setTransform(r*k,0,0,r*k,r*(w/2-wx(cx)*k),r*(h/2-wy(cy)*k));g.lineJoin=g.lineCap='round';
+ g.fillStyle=C.land;g.fill(base.land);g.strokeStyle=C.edge;g.lineWidth=1/k;g.stroke(base.land);
+ const s=(p,c,l)=>{g.strokeStyle=c;g.lineWidth=l/k;g.stroke(p)},f=Math.max(0,z-13),R=base.roads;
+ if(z>14.2)s(base.minor,C.lo,1+f*.6);if(z>12.5)s(R[4],C.lo,1+f*1.1);
+ s(R[3],C.mid,z<12?.7:1.4+f*2);s(R[2],C.mid,z<12?1:1.8+f*2.2);s(R[5],C.hi,z<12?.5:1.4+f*1.4);s(R[1],C.hi,z<12?1.4:2.4+f*2.3);s(R[0],C.mo,z<12?2:3.2+f*2.3)}
+ g.setTransform(r,0,0,r,0,0);g.lineJoin=g.lineCap='round';
+ // 当天顺序连线（示意）
+ const pal=PAL[dk?'d':'l'];DAYS.forEach((x,i)=>{if(day>=0&&i!=day)return;g.strokeStyle=pal[i];g.lineWidth=day<0?3:4.5;g.globalAlpha=day<0?.55:.9;g.setLineDash([9,7]);g.beginPath();x.stops.forEach((k,j)=>{const a=sx(S[k].X),b=sy(S[k].Y);j?g.lineTo(a,b):g.moveTo(a,b)});g.stroke()});g.setLineDash([]);g.globalAlpha=1;
+ if(base&&z<15.5){g.textAlign='center';g.textBaseline='middle';g.lineWidth=3;g.strokeStyle=C.land;g.fillStyle=C.tx;const put=[];g.font='600 13px -apple-system,"Segoe UI",sans-serif';for(const q of base.sub){const x=sx(q.X),y=sy(q.Y);if(x<-40||y<0||x>w+40||y>h)continue;const t=g.measureText(q.n).width/2+10;if(put.some(b=>Math.abs(b[0]-x)<b[2]+t&&Math.abs(b[1]-y)<24))continue;put.push([x,y,t]);g.globalAlpha=.75;g.strokeText(q.n,x,y);g.fillText(q.n,x,y)}g.globalAlpha=1}}
+function marks(){const seen=new Set,L=[];DAYS.forEach((x,i)=>{if(day>=0&&i!=day)return;x.stops.forEach(k=>{if(!seen.has(k)){seen.add(k);L.push([k,meal(S[k])?i:-1])}})});
+ pins.innerHTML=L.map(([k,i])=>{const p=S[k],a=sx(p.X),b=sy(p.Y);if(a<-20||b<-20||a>w+20||b>h+20)return'';const on=k==sel,lab=on||z>15.8||day>=0;
+  return i<0?`<button type="button" class="pin sq" style="translate:${a.toFixed(1)}px ${b.toFixed(1)}px" aria-label="${e(p.n)}">${p.t}${lab?`<b>${e(p.n)}</b>`:''}</button>`
+  :`<button type="button" class="pin${on?' on':''}" style="--c:${col(i)};translate:${a.toFixed(1)}px ${b.toFixed(1)}px" data-k="${k}" aria-label="${DAYS[i].dt} ${p.t}饭：${e(p.n)}">${p.t}${lab?`<b>${e(p.n)}</b>`:''}</button>`}).join('')}
+const req=()=>{if(!raf)raf=requestAnimationFrame(()=>{raf=0;paint();marks()})};
+const size=()=>{w=box.clientWidth-12;h=box.clientHeight-12;req()};new ResizeObserver(size).observe(box);
+const clamp=()=>{z=Math.min(MAX,Math.max(MIN,z));cx=Math.min(mx(145.4),Math.max(mx(144.7),cx));cy=Math.min(my(-38.05),Math.max(my(-37.65),cy))};
+const zoomAt=(n,x,y)=>{n=Math.min(MAX,Math.max(MIN,n));const X=cx+(x-w/2)/px(),Y=cy+(y-h/2)/px();z=n;cx=X-(x-w/2)/px();cy=Y-(y-h/2)/px();clamp();req()};
+function fit(ks){const xs=ks.map(k=>S[k].X),ys=ks.map(k=>S[k].Y),x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys);
+ z=Math.min(16.5,Math.log2(Math.min((w-140)/Math.max(x1-x0,1e-9),(h-100)/Math.max(y1-y0,1e-9))/256));cx=(x0+x1)/2;cy=(y0+y1)/2;clamp();req()}
+const city=()=>{z=w<500?14.2:14.8;cx=mx(144.9625);cy=my(-37.8135);clamp();req()};
+const press=d=>document.querySelectorAll('#days .chip').forEach(b=>b.setAttribute('aria-pressed',b.dataset.d==d));
+const pick=d=>{day=d;sel='';press(d);d<0?city():fit(DAYS[d].stops)};
+$('zi').onclick=()=>zoomAt(z+1,w/2,h/2);$('zo').onclick=()=>zoomAt(z-1,w/2,h/2);$('zc').onclick=city;$('za').onclick=()=>fit(Object.keys(S));
+$('days').onclick=ev=>{const b=ev.target.closest('button');if(b)pick(+b.dataset.d)};
+pins.onclick=ev=>{const b=ev.target.closest('[data-k]');if(!b)return;sel=b.dataset.k;req();const c=$('m-'+sel);c.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'center'});c.focus({preventScroll:true})};
+$('list').onclick=ev=>{const b=ev.target.closest('[data-f]');if(!b)return;const k=b.dataset.f,i=DAYS.findIndex(x=>x.stops.includes(k));day=i;sel=k;press(i);z=16;cx=S[k].X;cy=S[k].Y;clamp();req();box.scrollIntoView({block:'center'})};
+const pt=new Map;
+cv.addEventListener('pointerdown',ev=>{cv.setPointerCapture(ev.pointerId);pt.set(ev.pointerId,[ev.offsetX,ev.offsetY])});
+cv.addEventListener('pointermove',ev=>{if(!pt.has(ev.pointerId))return;const o=pt.get(ev.pointerId),n=[ev.offsetX,ev.offsetY];
+ if(pt.size==1){cx-=(n[0]-o[0])/px();cy-=(n[1]-o[1])/px();clamp();req();pt.set(ev.pointerId,n)}
+ else{const [a,b]=[...pt.values()],d0=Math.hypot(a[0]-b[0],a[1]-b[1]);pt.set(ev.pointerId,n);const [c,d]=[...pt.values()],d1=Math.hypot(c[0]-d[0],c[1]-d[1]);if(d0>0)zoomAt(z+Math.log2(d1/d0),(c[0]+d[0])/2,(c[1]+d[1])/2)}});
+const up=ev=>pt.delete(ev.pointerId);cv.addEventListener('pointerup',up);cv.addEventListener('pointercancel',up);
+cv.addEventListener('wheel',ev=>{ev.preventDefault();zoomAt(z-ev.deltaY/300,ev.offsetX,ev.offsetY)},{passive:false});
+matchMedia('(prefers-color-scheme:dark)').addEventListener('change',req);new MutationObserver(req).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+size();pick(-1);load();
+}
+</script>
+
+</body>
+</html>

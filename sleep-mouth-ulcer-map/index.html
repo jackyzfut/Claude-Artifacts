@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<title>睡眠与口腔溃疡机制网络图</title>
+<meta name="claude:search" content="一张可交互的机制网络图，展示睡眠不足经应激系统、免疫细胞和炎症因子影响复发性阿弗他溃疡的可能路径。轻点节点可查看说明、统计数字和文献，按钮可筛选路径，线型表示证据强弱，并对比三项中国大陆人群研究。薄荷绿软陶风格，又称因果图、通路图、mechanism diagram。">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#E7F3EE,#14201B);--card:light-dark(#F3FAF6,#1B2A24);--ink:light-dark(#173126,#E2F2EA);--sub:light-dark(#4A6358,#A3BFB2);--acc:light-dark(#18845A,#4FD49A);--on:light-dark(#fff,#062217);--ani:light-dark(#A0521C,#F0A66E);--mid:light-dark(#5B7A6D,#8FB3A3);
+--sd:light-dark(color-mix(in srgb,#E7F3EE,#000 14%),color-mix(in srgb,#14201B,#000 45%));--sl:light-dark(color-mix(in srgb,#E7F3EE,#fff 70%),color-mix(in srgb,#14201B,#fff 6%))}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "PingFang SC","Noto Sans SC","Microsoft YaHei",system-ui,sans-serif;overflow-x:clip}
+main{max-width:1240px;margin:auto;padding:max(20px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) calc(40px + env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}
+h1{font-size:clamp(28px,4.4vw,42px);line-height:1.15;margin:0 0 8px;text-wrap:balance}h2{font-size:22px;line-height:1.3;margin:0 0 12px}h3{font-size:17px;margin:0}p{margin:0 0 10px;max-width:44em}
+button{font:inherit;color:inherit;border:0;cursor:pointer}a{color:var(--acc)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.clay{background:var(--card);border-radius:24px;box-shadow:8px 8px 20px var(--sd),-8px -8px 20px var(--sl),inset 2px 2px 4px var(--sl),inset -2px -2px 5px color-mix(in srgb,var(--sd) 45%,transparent)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body><main>
+<h1>睡眠不足如何影响口腔溃疡</h1>
+<p>上游几步有人体证据，但从炎症因子到人的复发性阿弗他溃疡（RAS）这一步仍是假说，所以整条机制的可信度为低。</p>
+
+<style>
+.bar{display:flex;flex-wrap:wrap;gap:12px;margin:16px 0}
+.bar button{min-height:44px;padding:8px 18px;border-radius:22px;background:var(--card);box-shadow:4px 4px 10px var(--sd),-4px -4px 10px var(--sl)}
+.bar button:hover{color:var(--acc)}.bar button:active{transform:scale(.97)}
+.bar button[aria-pressed=true]{background:var(--acc);color:var(--on);font-weight:600;box-shadow:inset 3px 3px 7px color-mix(in srgb,var(--acc),#000 30%)}
+.key{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:14px;color:var(--sub);margin-bottom:14px}.key span{display:flex;align-items:center;gap:8px}.key svg{width:36px;height:10px}
+.lay{display:grid;gap:24px;align-items:start}
+.net{position:relative;padding:22px 34px}
+.net>svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.row{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:26px;margin-bottom:62px;align-items:center}.row:last-child{margin:0}
+.n{position:relative;min-height:58px;width:100%;padding:7px 5px;border-radius:18px;background:var(--card);font-size:14px;line-height:1.3;font-weight:600;box-shadow:5px 5px 11px var(--sd),-4px -4px 10px var(--sl),inset 2px 2px 3px var(--sl),inset -2px -2px 4px color-mix(in srgb,var(--sd) 50%,transparent);transition:opacity .2s,transform .15s}
+.n small{display:block;font-size:13px;font-weight:400;color:var(--sub)}
+.n:hover{transform:translateY(-2px)}.n:active{transform:scale(.97)}
+.n.core{background:var(--acc);color:var(--on)}.n.core small{color:inherit}
+.n.ani small{color:var(--ani)}
+.n[aria-pressed=true]{outline:3px solid var(--ink);outline-offset:2px}
+.off{opacity:.22}path.e{fill:none;transition:opacity .2s}path.e.off{opacity:.08}
+.h{stroke:var(--acc);stroke-width:3.4}.m{stroke:var(--mid);stroke-width:1.8}.l{stroke:var(--mid);stroke-width:1.8;stroke-dasharray:7 5}.a{stroke:var(--ani);stroke-width:2.4;stroke-dasharray:1 5;stroke-linecap:round}
+#info{padding:20px}#info ul{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:10px;font-size:15px}
+#info li{border-top:1px solid color-mix(in srgb,var(--sub) 30%,transparent);padding-top:10px}
+.tag{font-size:13px;font-weight:600;white-space:nowrap}.th{color:var(--acc)}.tm,.tl{color:var(--sub)}.ta{color:var(--ani)}
+.head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:6px}
+#close{min-width:64px;min-height:44px;border-radius:22px;background:var(--bg)}
+#info:not(.sel) #close{display:none}
+@media(min-width:900px){.lay{grid-template-columns:minmax(0,1.75fr) minmax(300px,1fr)}#info{position:sticky;top:20px;max-height:calc(100vh - 40px);overflow:auto}.net{padding:28px 52px}.row{column-gap:52px}.n{font-size:16px;min-height:62px}}
+@media(max-width:899px){#info.sel{position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));max-height:46vh;overflow:auto;z-index:5}body.open main{padding-bottom:50vh}}
+@media(max-width:480px){.net{padding:18px 25px;margin-inline:-8px}.row{column-gap:17px}.n{padding-inline:3px}}
+</style>
+<div class="bar" role="group" aria-label="筛选路径" id="bar"></div>
+<div class="key"><span><svg viewBox="0 0 36 10"><path class="h" d="M0 5H36"/></svg>证据较强</span><span><svg viewBox="0 0 36 10"><path class="m" d="M0 5H36"/></svg>证据中等</span><span><svg viewBox="0 0 36 10"><path class="l" d="M0 5H36"/></svg>证据弱或假说</span><span><svg viewBox="0 0 36 10"><path class="a" d="M2 5H36"/></svg>仅动物实验</span></div>
+<div class="lay"><div class="net clay" id="net" role="group" aria-label="机制网络图，轻点节点查看说明"></div>
+<section class="clay" id="info" aria-live="polite"></section></div>
+
+<style>.sec{margin-top:44px}.rel{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}.rel div{padding:14px 16px;border-radius:18px;background:var(--card);box-shadow:3px 3px 8px var(--sd),-3px -3px 8px var(--sl)}.rel p{margin:4px 0 0;font-size:15px;color:var(--sub)}.refs{padding-left:1.3em;overflow-wrap:anywhere;font-size:15px}.refs li{margin-bottom:8px}</style>
+<style>.cn{padding:18px 20px}.fr{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) minmax(0,12em);gap:4px 18px;align-items:center;padding:12px 0;border-top:1px solid color-mix(in srgb,var(--sub) 30%,transparent)}.fr:first-child{border:0}.fr small{display:block;font-size:14px;color:var(--sub)}.tr{position:relative;height:28px}.tr i{position:absolute;top:0;bottom:0;border-left:2px dashed var(--sub)}.tr b{position:absolute;top:12px;height:4px;border-radius:2px;background:var(--c)}.tr u{position:absolute;top:7px;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:var(--c)}@media(max-width:640px){.fr{grid-template-columns:minmax(0,1fr)}}</style>
+<section class="sec"><h2>大陆人群研究：晚睡与 RAS，结果并不一致</h2><div class="clay cn" id="cn"></div>
+<p style="margin-top:14px">虚线是 OR = 1，即没有差别；横条是 95% 置信区间，跨过虚线表示不显著。横轴为对数刻度。</p>
+<p>三项都是横断面问卷，测的是就寝时间，不是睡眠时长或质量。四川大学的 OR 高达 16.55，区间也很宽，与另外两项相差悬殊，不宜单独引用。</p></section>
+<section class="sec"><h2>全部关系与证据</h2><div class="rel" id="rel"></div></section>
+<section class="sec"><h2>怎么读这张图</h2>
+<p>证据强弱是根据研究类型和一致性作的判断，不是统计结果。箭头表示推测的作用方向，不等于已证实的因果。</p>
+<p>各环节来自不同人群和物种，可信度不能相乘。要检验整条链，需要在同一批人中同时测量睡眠、炎症指标和 RAS，再做中介分析。</p>
+<p>本图用于学习，不能代替诊断。单个溃疡超过 2–3 周不愈，请看牙医或医生。</p></section>
+<section class="sec"><h2>文献</h2><ul class="refs" id="refs"></ul><p>多数文献只核对了摘要或摘录，引用前请阅读原文。知网和万方未能系统检索，中文文献仍可能有遗漏。</p></section>
+</main>
+<script>{
+const R={irwin16:['Irwin et al. (2016)，72 项研究的荟萃分析','https://doi.org/10.1016/j.biopsych.2015.05.014'],ball:['Ballesio et al. (2026)，35 项睡眠剥夺实验的荟萃分析','https://doi.org/10.1111/jsr.70099'],opp:['Irwin & Opp (2017)，睡眠与先天免疫综述','https://pmc.ncbi.nlm.nih.gov/articles/PMC5143488/'],s12:['SLEEP 35(8) (2012)，睡眠与感染性疾病述评','https://teams.semel.ucla.edu/sites/default/files/publications/2012%20-%20%20Sleep%20and%20Infectious%20Disease.pdf'],cb:['Communications Biology (2021)，睡眠剥夺与免疫相关疾病综述','https://www.nature.com/articles/s42003-021-02825-4.pdf'],cort:['失眠者糖皮质激素与炎症反应研究','https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6586925/'],therm:['睡眠紊乱、炎症与感染风险综述 (2022)','https://pmc.ncbi.nlm.nih.gov/articles/PMC10274531/'],sle:['Ślebioda et al. (2014)，RAS 免疫机制综述','https://doi.org/10.1007/s00005-013-0261-y'],chen:['Chen et al. (2019)，中山大学等，大鼠实验','https://doi.org/10.1016/j.lfs.2019.116594'],xie:['Xie et al. (2026)，重庆医科大学，小鼠实验','https://doi.org/10.1093/rb/rbag180'],toh:['Tohidinik et al. (2022)，11,210 名学生队列','https://doi.org/10.1111/odi.13955'],liu:['Liu, Q., et al. (2023)，四川大学，孟德尔随机化','https://doi.org/10.1186/s12903-023-03417-w'],alt:['Altenburg et al. (2014)，RAS 综述','https://doi.org/10.3238/arztebl.2014.0665'],mou:['Mousavi et al. (2024)，血液指标荟萃分析','https://doi.org/10.1186/s12903-024-04072-5'],chen22:['Chen et al. (2022)，中山大学，大鼠多组学实验','https://doi.org/10.3389/fimmu.2022.847132'],sang:['Sang et al. (2023)，北京生命科学研究所等，小鼠实验，Cell','https://doi.org/10.1016/j.cell.2023.10.025'],ma:['Ma et al. (2015)，四川大学学生调查','https://doi.org/10.1016/j.oooo.2014.10.014'],du:['Du et al. (2018)，北京中医药大学学生调查','https://doi.org/10.1155/2018/2907812'],xu:['许开源等 (2020)，南京市中青年调查，口腔疾病防治 28(11)','https://doi.org/10.12016/j.issn.2096-1456.2020.11.006'],shi:['施琳俊、周曾同 (2022)，中华口腔医学杂志 57(3)，314–318','https://weixin.incongress.cn/zhkqyxnotes.do?method=getNotesByIdLMV2&openid=okxmkuEPebybBZSBnjUbIXzthcaw&notesId=42946'],ple:['Plewa & Chatterjee (2023)，StatPearls','https://www.ncbi.nlm.nih.gov/books/NBK431059/']};
+// id:[行,列,名称,副标题,说明,类]
+const N={
+stress:[0,0,'压力、焦虑','混杂因素','可能同时影响睡眠和溃疡，使两者看起来相关。解读观察性研究时必须考虑它。'],
+sleep:[0,1,'睡眠不足','或失眠','单独一晚缺觉没有引起血液炎症指标的显著变化；连续 3 晚以上、每晚约 4.3 小时，IL-6 和 CRP 平均升高。','core'],
+hpa:[1,0,'HPA 轴','反复激活','下丘脑—垂体—肾上腺轴，负责释放皮质醇。失眠者的皮质醇是否升高，各研究结果不一。大鼠慢性缺觉 21 天后，促肾上腺皮质激素和皮质酮升高。'],
+sns:[1,1,'交感神经','兴奋','应激系统的快速通路。综述认为缺觉激活交感神经的证据充分，强于 HPA 轴。'],
+gr:[2,0,'皮质醇抵抗','抗炎减弱','皮质醇平时抑制炎症。长期偏高后，细胞可能不再响应，抗炎作用随之减弱。'],
+ne:[2,1,'去甲肾上腺素','释放','交感神经末梢释放的信号分子，作用于免疫细胞上的肾上腺素能受体。'],
+ox:[2,2,'氧化应激','动物','睡眠剥夺使大鼠口腔黏膜的丙二醛升高，超氧化物歧化酶的恢复延迟。','ani'],
+mono:[3,0,'单核细胞','预激活','睡眠受限后，单核细胞基础产生的 IL-6 和 TNF 增加，遇到刺激时反应更强。'],
+nfkb:[3,1,'NF-κB','炎症开关','调控多种炎症基因的转录因子。激活后，促炎因子的基因表达增加。'],
+pgd:[1,2,'脑源 PGD2','动物','小鼠长时间睡眠剥夺后，脑内前列腺素 D2 外流增加，引起中性粒细胞聚集和类似细胞因子风暴的反应。阻断该通路后炎症明显减轻。实验条件极端，不能直接套用到日常熬夜。','ani'],
+nets:[3,2,'中性粒细胞','NETs，动物','睡眠剥夺使小鼠循环中的中性粒细胞聚集。NETs 即中性粒细胞胞外诱捕网。小鼠研究认为，睡眠剥夺促进其释放，从而妨碍溃疡愈合。','ani'],
+crp:[4,0,'CRP','全身指标','睡眠障碍：ES 0.12 [0.05, 0.19]。多晚缺觉：d = 0.76 [0.09, 1.43]，剔除一项离群研究后不再显著。它反映全身炎症，不代表口腔黏膜发炎。'],
+il6:[4,1,'IL-6','促炎因子','睡眠障碍：ES 0.20 [0.08, 0.31]。多晚缺觉：d = 0.42 [0.11, 0.73]，P < 0.01。大鼠每天缺觉 18 小时、连续 21 天，血清和颊黏膜的 IL-6 均升高。'],
+tnf:[4,2,'TNF-α','证据矛盾','人体多晚缺觉后，血液 TNF-α 没有显著变化：d = −0.34 [−0.88, 0.20]，P = 0.213。大鼠口腔黏膜中则升高，P < 0.05。'],
+flora:[5,2,'口腔菌群','因果不明','RAS 患者的黏膜菌群有变化，但尚不足以推导因果。大鼠慢性缺觉后，菌群整体构成有差异（P = 0.003），多样性指数没有显著变化。'],
+treg:[5,0,'Treg、IL-10','抑制减弱','RAS 患者的调节性 T 细胞抑制炎症的能力较弱，多项研究中 IL-10 偏低。大鼠慢性缺觉后，血清 IL-10 也下降。'],
+th1:[5,1,'Th1 偏移','免疫失衡','RAS 患者的 IL-2、IFN-γ 和 TNF-α 较多，提示 Th1 型细胞免疫占优。这也可能是患病的结果，而不是原因。'],
+ras:[6,1,'RAS','复发性溃疡','复发性阿弗他溃疡，口腔黏膜的慢性炎症性疾病。确切病因不明，目前认为由多因素引起。','core'],
+heal:[6,2,'愈合延迟','动物','睡眠剥夺使大鼠已有的溃疡加重、愈合变慢。这些溃疡由苯酚造成，因此不能证明缺觉会引发人的 RAS。','ani'],
+gene:[7,0,'遗传','','文献报告最多 40%–46% 的患者有家族史。'],
+b12:[7,1,'营养缺乏','B12、铁蛋白','B12 缺乏：OR 2.93 [2.28, 3.78]。铁蛋白低：OR 2.50 [1.48, 4.22]。属于相关，不能证明因果。'],
+trau:[7,2,'局部创伤','','咬伤、过硬食物等黏膜损伤，可在易感者中诱发溃疡。']};
+// [起,止,等级,作用,依据,文献,路由]
+const E=[
+['stress','sleep','m','影响睡眠','属于混杂路径，本图未检索专门研究',[]],
+['sleep','sns','h','激活','综述认为证据充分',['s12']],
+['sleep','hpa','l','反复激活','失眠者皮质醇结果不一致；大鼠慢性缺觉后升高',['s12','cort','chen22']],
+['sns','ne','h','释放','已明确的生理过程',['therm']],
+['hpa','gr','l','长期偏高导致','理论解释，直接证据有限',['therm','ball']],
+['ne','nfkb','m','上调','一派认为经 β 受体促炎，另一篇综述认为 α 受体才是促炎方向',['opp','cb']],
+['gr','nfkb','l','解除抑制','理论解释',['ball']],
+['sleep','mono','m','预激活','人体睡眠受限实验',['opp'],['g1',0,2]],
+['mono','il6','m','产生增多','人体细胞实验',['opp']],
+['mono','tnf','m','产生增多','细胞层面升高，血液中未见显著变化',['opp','ball']],
+['nfkb','il6','m','促进表达','炎症基因表达上调',['opp']],
+['nfkb','tnf','m','促进表达','炎症基因表达上调',['opp']],
+['il6','crp','h','诱导产生','IL-6 诱导 CRP 生成',['irwin16']],
+['il6','th1','l','可能加重失衡','假说，未查到直接人体证据',[]],
+['tnf','th1','l','可能加重失衡','假说，未查到直接人体证据',[]],
+['treg','th1','m','失去制约','一项研究将 IL-10 降低与 Th1 占优联系起来',['sle']],
+['th1','ras','m','攻击黏膜','患者中较一致，但可能是结果而非原因',['sle','shi']],
+['treg','ras','m','炎症难以平息','患者抑制功能较弱',['sle']],
+['sleep','ox','a','加重','大鼠口腔黏膜',['chen'],['g2b',0,1]],
+['sleep','pgd','a','增加外流','小鼠长时间睡眠剥夺',['sang']],
+['pgd','nets','a','引起聚集','小鼠实验，阻断通路后炎症减轻',['sang'],['R1',1,2]],
+['sleep','treg','a','降低 IL-10','大鼠血清 IL-10 下降，未测 Treg 功能',['chen22'],['g1b',0,4]],
+['flora','ras','l','可能参与','菌群有差异，不能推导因果',['shi']],
+['il6','heal','a','口腔黏膜炎症','大鼠颊黏膜 IL-6 升高；对愈合的作用为推测',['chen22'],['g2',4,5]],
+['sleep','nets','a','促进释放','小鼠实验',['xie'],['g2',0,2]],
+['ox','heal','a','妨碍愈合','大鼠实验，作者推测的机制',['chen'],['R1',2,5]],
+['nets','heal','a','妨碍愈合','小鼠实验',['xie'],['R3',3,5]],
+['tnf','heal','a','妨碍愈合','大鼠黏膜中同时出现，因果为推测',['chen'],['g2b',4,5]],
+['sleep','ras','m','统计相关','失眠最重组 IRR 1.29 [1.15, 1.45]；基因研究中睡眠时长每增加 1 个标准差，OR 0.67 [0.54, 0.83]。大陆调查结果不一致，见下方对比',['toh','liu','ma','du','xu'],['R2',0,5]],
+['ras','sleep','l','疼痛影响睡眠','可能的反向作用，横断面研究无法分清先后',[],['L1',5,0]],
+['stress','ras','m','诱发','南京调查中，低压力者风险较低，OR 0.42 [0.18, 0.96]；四川大学和北京的调查未见显著',['sle','xu','ma','du'],['L2',0,5]],
+['gene','ras','m','增加易感性','家族史',['alt','ple']],
+['b12','ras','m','相关','2024 年荟萃分析',['mou']],
+['trau','ras','m','诱发','临床综述',['alt','ple']]];
+const CN=['chen','chen22','xie','sang','ma','du','xu','shi','liu'];
+const P={all:['显示全部'],sym:['交感神经',['sleep>sns','sns>ne','ne>nfkb','nfkb>il6','nfkb>tnf','il6>crp','il6>th1','tnf>th1','th1>ras']],cor:['皮质醇',['sleep>hpa','hpa>gr','gr>nfkb','nfkb>il6','nfkb>tnf','il6>th1','tnf>th1','th1>ras']],cn:['大陆研究',E.filter(e=>e[5].some(k=>CN.includes(k))).map(e=>e[0]+'>'+e[1])],ani:['动物实验',E.filter(e=>e[2]=='a').map(e=>e[0]+'>'+e[1])],oth:['混杂与其他病因',['stress>sleep','stress>ras','ras>sleep','gene>ras','b12>ras','trau>ras','sleep>ras']]};
+const L={h:'证据较强',m:'证据中等',l:'证据弱或假说',a:'仅动物实验'};
+const $=i=>document.getElementById(i),net=$('net'),info=$('info'),nm=i=>N[i][2],key=e=>e[0]+'>'+e[1];
+const cite=r=>r.map(k=>`<a href="${R[k][1]}">${R[k][0].split('，')[0]}</a>`).join('、');
+let path='all',sel=null;
+net.innerHTML='<svg aria-hidden="true"><defs>'+[['h','acc',4.2],['m','mid',6.5],['l','mid',6.5],['a','ani',5.4]].map(([k,c,s])=>`<marker id="k${k}" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="${s}" markerHeight="${s}" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--${c})"/></marker>`).join('')+'</defs><g></g></svg>'+[0,1,2,3,4,5,6,7].map(r=>'<div class="row">'+Object.entries(N).filter(([,n])=>n[0]==r).map(([i,n])=>`<button class="n ${n[5]||''}" id="n-${i}" aria-pressed="false" style="grid-row:1;grid-column:${n[1]+1}">${n[2]}${n[3]?`<small>${n[3]}</small>`:''}</button>`).join('')+'</div>').join('');
+$('bar').innerHTML=Object.entries(P).map(([k,p])=>`<button id="p-${k}">${p[0]}</button>`).join('');
+$('rel').innerHTML=['h','m','l','a'].flatMap(k=>E.filter(e=>e[2]==k)).map(e=>`<div><h3>${nm(e[0])} → ${nm(e[1])}</h3><span class="tag t${e[2]}">${L[e[2]]}</span><p>${e[3]}。${e[4]}。${e[5].length?cite(e[5]):''}</p></div>`).join('');
+{const lx=v=>Math.log(v/.4)/Math.log(50/.4)*100;$('cn').innerHTML=[['ma','四川大学，1,006 名学生','23 点后就寝',16.55,6.49,42.16,'显著，P < 0.001'],['du','北京中医药大学，1,011 名学生','23 点后就寝',1.515,1.005,2.285,'勉强显著，P = 0.047'],['xu','南京市，799 名中青年','1 点后与 23 点前相比',1.069,.514,2.223,'不显著，P = 0.859']].map(([k,a,b,o,l,h,s])=>`<div class="fr" style="--c:var(--${s[0]=='不'?'mid':'acc'})"><div>${a}<small>${b}，${cite([k])}</small></div><div class="tr" aria-hidden="true"><i style="left:${lx(1)}%"></i><b style="left:${lx(l)}%;width:${lx(h)-lx(l)}%"></b><u style="left:${lx(o)}%"></u></div><div>OR ${o} [${l}, ${h}]<small>${s}</small></div></div>`).join('')}
+$('refs').innerHTML=Object.values(R).map(r=>`<li><a href="${r[1]}">${r[0]}</a></li>`).join('');
+function round(p,r=9){let d=`M${p[0]}`;for(let i=1;i<p.length-1;i++){const [a,b,c]=[p[i-1],p[i],p[i+1]],u=(s,t)=>{const l=Math.hypot(t[0]-s[0],t[1]-s[1])||1,k=Math.min(r,l/2)/l;return[s[0]+(t[0]-s[0])*k,s[1]+(t[1]-s[1])*k]};d+=`L${u(b,a)}Q${b} ${u(b,c)}`}return d+`L${p.at(-1)}`}
+function draw(){
+ const o=net.getBoundingClientRect(),B={};for(const i in N){const b=$('n-'+i),r=b.getBoundingClientRect();B[i]={x:r.left-o.left,y:r.top-o.top,w:r.width,h:r.height}}
+ const rows=[...net.querySelectorAll('.row')].map(r=>{const b=r.getBoundingClientRect();return[b.top-o.top,b.bottom-o.top]}),c=B.sleep,g=B.sleep.x-(B.stress.x+B.stress.w),W=o.width,lp=B.stress.x;
+ const q=g*.17,X={g1:c.x-g/2-q,g1b:c.x-g/2+q,g2:c.x+c.w+g/2-q,g2b:c.x+c.w+g/2+q,L1:lp*.66,L2:lp*.3,R1:W-lp*.76,R3:W-lp*.53,R2:W-lp*.3,c3:B.ox.x+B.ox.w/2};
+ // 端口分配
+ const side=e=>e[6]?'v':N[e[0]][0]==N[e[1]][0]?'s':'v',port={};
+ for(const i in N)for(const s of['t','b']){const a=E.filter(e=>side(e)=='v').flatMap(e=>{const up=N[e[0]][0]>N[e[1]][0];const z=[];
+   if(e[0]==i&&key(e)!='ras>sleep'&&key(e)!='stress>ras'&&(up?'t':'b')==s)z.push([e,'o',e[6]?X[e[6][0]]:B[e[1]].x]);
+   if(e[1]==i&&((key(e)=='ras>sleep'||up)?'b':'t')==s)z.push([e,'i',e[6]?X[e[6][0]]:B[e[0]].x]);return z}).sort((p,q)=>p[2]-q[2]);
+   a.forEach(([e,d],k)=>port[key(e)+d]=B[i].x+B[i].w*(k+1)/(a.length+1))}
+ const gap=(r,f)=>rows[r][1]+(rows[r+1][0]-rows[r][1])*f,T={'sleep>mono':[.3,.5],'sleep>treg':[.45,.5],'pgd>nets':[.4,.28],'il6>heal':[.3,.3],'tnf>heal':[.42,.42],'sleep>ox':[.55,.45],'sleep>nets':[.38,.45],'sleep>ras':[.22,.3],'ras>sleep':[0,.72],'stress>ras':[0,.5],'ox>heal':[.62,.66],'nets>heal':[.45,.52]};
+ net.querySelector('g').innerHTML=E.map(e=>{const a=B[e[0]],b=B[e[1]],k=key(e);let d;
+  if(k=='ras>sleep')d=round([[a.x,a.y+a.h/2],[X.L1,a.y+a.h/2],[X.L1,gap(0,.72)],[port[k+'i'],gap(0,.72)],[port[k+'i'],b.y+b.h+2]]);
+  else if(k=='stress>ras')d=round([[a.x,a.y+a.h/2],[X.L2,a.y+a.h/2],[X.L2,gap(5,.5)],[port[k+'i'],gap(5,.5)],[port[k+'i'],b.y-2]]);
+  else if(e[6]){const [l,r1,r2]=e[6],y1=gap(r1,T[k][0]),y2=gap(r2,T[k][1]),x1=port[k+'o'],x2=port[k+'i'];d=l=='c3'?round([[x1,a.y+a.h],[x1,y1],[x2,y1],[x2,b.y-2]]):round([[x1,a.y+a.h],[x1,y1],[X[l],y1],[X[l],y2],[x2,y2],[x2,b.y-2]])}
+  else if(side(e)=='s'){const rt=b.x>a.x,x1=rt?a.x+a.w:a.x,x2=rt?b.x-2:b.x+b.w+2,y=a.y+a.h/2;d=`M${x1} ${y}L${x2} ${y}`}
+  else{const up=a.y>b.y,x1=port[k+'o'],x2=port[k+'i'],y1=up?a.y:a.y+a.h,y2=up?b.y+b.h+2:b.y-2,m=(y1+y2)/2;d=`M${x1} ${y1}C${x1} ${m} ${x2} ${m} ${x2} ${y2}`}
+  return `<path class="e ${e[2]}" data-k="${k}" d="${d}" marker-end="url(#k${e[2]})"/>`}).join('');paint()}
+function paint(){
+ const on=new Set(sel?E.filter(e=>e[0]==sel||e[1]==sel).map(key):path=='all'?E.map(key):P[path][1]),ns=new Set([...on].flatMap(k=>k.split('>')));
+ if(sel)ns.add(sel);if(!sel&&path=='all')Object.keys(N).forEach(i=>ns.add(i));
+ net.querySelectorAll('path.e').forEach(p=>p.classList.toggle('off',!on.has(p.dataset.k)));
+ for(const i in N){$('n-'+i).classList.toggle('off',!ns.has(i));$('n-'+i).setAttribute('aria-pressed',i==sel)}
+ for(const k in P)$('p-'+k).setAttribute('aria-pressed',k==path)}
+function show(){
+ info.classList.toggle('sel',!!sel);document.body.classList.toggle('open',!!sel);
+ if(!sel){info.innerHTML='<h2>最弱的一环</h2><p>人体实验没有发现多晚缺觉会使血液 TNF-α 显著升高，而 TNF-α 正是 RAS 机制中的关键因子。</p><p>大陆团队的动物实验补上了一段：慢性缺觉的大鼠即使没有化学损伤，颊黏膜也出现炎症。但这仍不能证明缺觉会引发人的 RAS。</p><p>轻点任一节点，查看它的说明、数字和来源。</p>';return}
+ const li=E.filter(e=>e[0]==sel||e[1]==sel).map(e=>`<li><b>${nm(e[0])} → ${nm(e[1])}</b> <span class="tag t${e[2]}">${L[e[2]]}</span><br>${e[3]}。${e[4]}。${cite(e[5])}</li>`).join('');
+ info.innerHTML=`<div class="head"><h2 style="margin:0">${nm(sel)}</h2><button id="close">关闭</button></div><p>${N[sel][4]}</p><ul>${li}</ul>`;info.scrollTop=0;
+ $('close').onclick=()=>{const s=sel;sel=null;show();paint();$('n-'+s).focus({preventScroll:true})}}
+for(const i in N)$('n-'+i).onclick=()=>{sel=sel==i?null:i;show();paint();if(sel&&innerWidth<900){const r=$('n-'+i).getBoundingClientRect();if(r.bottom>innerHeight*.5)scrollBy({top:r.bottom-innerHeight*.42,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}};
+for(const k in P)$('p-'+k).onclick=()=>{path=k;sel=null;show();paint()};
+addEventListener('keydown',e=>{if(e.key=='Escape'&&sel)$('close').click()});
+show();const ro=new ResizeObserver(draw);ro.observe(net);draw();
+}</script></body></html>

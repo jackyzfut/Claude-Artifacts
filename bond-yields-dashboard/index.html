@@ -1,0 +1,481 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="freeform">
+<style>
+.yl-wrap{display:flex;flex-direction:column;gap:var(--cds-gap-lg);font-family:var(--font-anthropic-sans);color:var(--color-fg)}
+.yl-title{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);margin:0;line-height:1.25}
+.yl-lede{margin:var(--cds-gap-sm) 0 0;font-size:var(--cds-font-size-body);line-height:1.6}
+.yl-lede b{font-weight:var(--cds-font-weight-medium)}
+.yl-num{font-variant-numeric:tabular-nums}
+.yl-card{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg);display:flex;flex-direction:column;gap:var(--cds-gap-md)}
+.yl-h2{margin:0;font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium)}
+.yl-sub{margin:0;color:var(--color-fg-muted);font-size:var(--cds-font-size-caption);line-height:1.5}
+.yl-label{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.yl-ranges{display:flex;flex-wrap:wrap;gap:var(--cds-gap-xs)}
+.yl-btn{font:inherit;font-size:var(--cds-font-size-caption);padding:4px 10px;border-radius:999px;border:1px solid var(--color-border-line);background:var(--color-bg);color:var(--color-fg);cursor:pointer}
+.yl-btn[aria-pressed="true"]{background:var(--color-fg);color:var(--color-bg);border-color:var(--color-fg)}
+.yl-chips{display:flex;flex-wrap:wrap;gap:var(--cds-gap-xs)}
+.yl-chip{display:inline-flex;align-items:center;gap:6px;font-size:var(--cds-font-size-caption);padding:3px 9px 3px 6px;border:1px solid var(--color-border-line);border-radius:999px;cursor:pointer;user-select:none;position:relative}
+.yl-chip input{position:absolute;opacity:0;pointer-events:none}
+.yl-chip:has(input:not(:checked)){opacity:.4}
+.yl-chip:has(input:focus-visible){outline:2px solid var(--color-fg)}
+.yl-sw{width:14px;height:3px;border-radius:2px;background:var(--color-fg-muted)}
+.yl-chart{position:relative;min-height:300px;width:100%}
+.yl-chart svg{display:block;width:100%;overflow:visible}
+.yl-chart .tick text{fill:var(--cds-text-secondary);font-size:var(--cds-font-size-caption)}
+.yl-chart .tick line,.yl-chart .domain{stroke:var(--cds-chart-axis)}
+.yl-chart .yl-grid line{stroke:var(--cds-chart-grid)}
+.yl-chart .yl-zero{stroke:var(--cds-chart-reference);stroke-width:1}
+.yl-tip{position:absolute;pointer-events:none;background:var(--cds-surface-popover);border:1px solid var(--cds-border);box-shadow:var(--cds-shadow-popover);border-radius:var(--cds-radius);padding:8px 10px;font-size:var(--cds-font-size-caption);min-width:130px;z-index:2}
+.yl-tip-d{color:var(--cds-text-secondary);margin-bottom:4px}
+.yl-tip-r{display:flex;justify-content:space-between;gap:12px;font-variant-numeric:tabular-nums}
+.yl-tip-r i{display:inline-block;width:10px;height:3px;border-radius:2px;margin-right:6px;vertical-align:middle}
+.yl-msg{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption);padding:var(--cds-pad-md) 0}
+.yl-tablewrap{overflow-x:auto}
+.yl-table{width:100%;border-collapse:collapse;font-size:var(--cds-font-size-caption);font-variant-numeric:tabular-nums;white-space:nowrap}
+.yl-table th{text-align:left;font-weight:var(--cds-font-weight-medium);color:var(--color-fg-muted);padding:6px 8px;border-bottom:1px solid var(--color-border-line)}
+.yl-table td{padding:6px 8px;border-bottom:1px solid var(--color-border-line)}
+.yl-table .r{text-align:right}
+.yl-table .neg{color:var(--color-bad)}
+.yl-notes{font-size:var(--cds-font-size-caption);line-height:1.6;color:var(--color-fg)}
+.yl-notes summary{cursor:pointer;font-weight:var(--cds-font-weight-medium)}
+.yl-notes ul{margin:var(--cds-gap-sm) 0 0;padding-left:1.2em}
+.yl-notes li{margin-bottom:4px}
+.yl-controls{position:sticky;top:0;z-index:3}
+</style>
+
+<div class="yl-wrap">
+  <header id="intro">
+    <h1 class="yl-title">主要经济体长期国债收益率、政策利率、通胀与利差，1990–2026</h1>
+    <p class="yl-lede">截至 <b class="yl-num dash-skeleton" data-draw="lastmonth" data-source="extremes" data-field="month" data-where="rank=max">—</b>，<b class="dash-skeleton" data-draw="maxname" data-source="extremes" data-field="name" data-where="rank=max">—</b>的 10 年期国债收益率最高（<span class="yl-num dash-skeleton" data-draw="maxval" data-source="extremes" data-field="yield" data-where="rank=max">—</span>%），<b class="dash-skeleton" data-draw="minname" data-source="extremes" data-field="name" data-where="rank=min">—</b>最低（<span class="yl-num dash-skeleton" data-draw="minval" data-source="extremes" data-field="yield" data-where="rank=min">—</span>%）。同月有政策利率可比的 <span class="yl-num dash-skeleton" data-draw="spcount" data-source="spreadstat" data-field="total" data-row="0">—</span> 个经济体中，<span class="yl-num dash-skeleton" data-draw="spneg" data-source="spreadstat" data-field="inverted" data-row="0">—</span> 个的长端收益率低于政策利率（利差为负）。</p>
+  </header>
+
+  <section class="yl-card yl-controls" id="controls">
+    <span class="yl-label">时间范围（五张图同步）</span>
+    <div class="yl-ranges" role="group" aria-label="时间范围">
+      <button type="button" class="yl-btn" data-from="" aria-pressed="true">全部</button>
+      <button type="button" class="yl-btn" data-from="2000-01-01" aria-pressed="false">2000 年起</button>
+      <button type="button" class="yl-btn" data-from="2010-01-01" aria-pressed="false">2010 年起</button>
+      <button type="button" class="yl-btn" data-from="2020-01-01" aria-pressed="false">2020 年起</button>
+    </div>
+    <span class="yl-label">经济体（点击显示或隐藏）</span>
+    <div class="yl-chips" role="group" aria-label="经济体">
+      <label class="yl-chip"><input type="checkbox" value="US" checked><span class="yl-sw"></span>美国</label>
+      <label class="yl-chip"><input type="checkbox" value="DE" checked><span class="yl-sw"></span>德国</label>
+      <label class="yl-chip"><input type="checkbox" value="JP" checked><span class="yl-sw"></span>日本</label>
+      <label class="yl-chip"><input type="checkbox" value="GB" checked><span class="yl-sw"></span>英国</label>
+      <label class="yl-chip"><input type="checkbox" value="FR" checked><span class="yl-sw"></span>法国</label>
+      <label class="yl-chip"><input type="checkbox" value="IT" checked><span class="yl-sw"></span>意大利</label>
+      <label class="yl-chip"><input type="checkbox" value="CA" checked><span class="yl-sw"></span>加拿大</label>
+      <label class="yl-chip"><input type="checkbox" value="AU" checked><span class="yl-sw"></span>澳大利亚</label>
+      <label class="yl-chip"><input type="checkbox" value="KR" checked><span class="yl-sw"></span>韩国</label>
+      <label class="yl-chip"><input type="checkbox" value="GR" checked><span class="yl-sw"></span>希腊</label>
+      <label class="yl-chip"><input type="checkbox" value="IN" checked><span class="yl-sw"></span>印度</label>
+      <label class="yl-chip"><input type="checkbox" value="CN" checked><span class="yl-sw"></span>中国大陆</label>
+    </div>
+  </section>
+
+  <section class="yl-card" id="chart-card">
+    <h2 class="yl-h2">① 10 年期国债收益率（%）</h2>
+    <p class="yl-sub">月均值。缺数据的月份断开，不做插值；序列起点晚于 1990 年的从起点开始画。</p>
+    <div class="yl-chart dash-skeleton" id="yield-chart" data-draw="chart" data-source="yields"></div>
+  </section>
+
+  <section class="yl-card" id="policy-card">
+    <h2 class="yl-h2">② 央行政策利率（%）</h2>
+    <p class="yl-sub">BIS 各国央行政策利率，月末值。德、法、意 1999 年起、希腊 2001 年起为欧洲央行主要再融资利率。日本央行以货币量为目标的时期（1999–2000、2001–2006、2013–2016 年）没有政策利率，图上断开。</p>
+    <div class="yl-chart dash-skeleton" id="policy-chart" data-draw="policychart" data-source="policy"></div>
+  </section>
+
+  <section class="yl-card" id="spread-card">
+    <h2 class="yl-h2">③ 长短端利差：10 年期国债收益率 − 政策利率（百分点）</h2>
+    <p class="yl-sub">利差为负（零线以下）即长端收益率低于政策利率，通常出现在加息周期末段或市场预期将降息时。任一端缺数据的月份断开。注意：中国大陆用的是贷款利率（LPR），比央行实际操作利率高，所以它的利差系统性偏低，为负不代表收益率曲线倒挂。</p>
+    <div class="yl-chart dash-skeleton" id="spread-chart" data-draw="spreadchart" data-source="spread"></div>
+  </section>
+
+  <section class="yl-card" id="cpi-card">
+    <h2 class="yl-h2">④ 通胀率：CPI 同比（%）</h2>
+    <p class="yl-sub">消费者价格指数较上年同月的涨幅，来自 OECD。澳大利亚只有季度 CPI，按季度连线。这套序列 2025 年停更，各国结束时间不同，见页面底部说明。</p>
+    <div class="yl-chart dash-skeleton" id="cpi-chart" data-draw="cpichart" data-source="inflation"></div>
+  </section>
+
+  <section class="yl-card" id="realspread-card">
+    <h2 class="yl-h2">⑤ 收益率与通胀的利差：10 年期国债收益率 − CPI 同比（百分点）</h2>
+    <p class="yl-sub">即「事后实际收益率」。高于 0 表示名义收益率跑赢了通胀；低于 0 表示持有国债的实际回报为负。两者同月都有数据才计算；澳大利亚用季度内 3 个月收益率的均值减季度 CPI。</p>
+    <div class="yl-chart dash-skeleton" id="realspread-chart" data-draw="realspreadchart" data-source="realspread"></div>
+  </section>
+
+  <section class="yl-card" id="summary-card">
+    <h2 class="yl-h2">最新值与数据覆盖</h2>
+    <p class="yl-sub">「最新月份」为该经济体 10 年期收益率最后一个有数据的月份，政策利率与利差取同一月份；「12 个月变化」为收益率与一年前同月之差（百分点）。</p>
+    <div class="yl-tablewrap">
+      <table class="yl-table" id="summary-table" data-source="summary" data-row-key="economy">
+        <thead><tr>
+          <th data-field="name">经济体</th>
+          <th data-field="latestMonth">最新月份</th>
+          <th class="r" data-field="yield">10 年期 %</th>
+          <th class="r" data-field="policy">政策利率 %</th>
+          <th class="r" data-field="spread">利差</th>
+          <th class="r" data-field="chg12">12 个月变化</th>
+          <th data-field="start">收益率起始</th>
+        </tr></thead>
+        <tbody data-draw="tbl"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <details class="yl-notes" id="notes">
+    <summary>数据来源、缺失数据处理与未收录的经济体</summary>
+    <ul>
+      <li><b>10 年期收益率</b>：OECD Main Economic Indicators（主要经济指标）的长期利率序列，经美联储圣路易斯分行 FRED 获取（序列代码 IRLTLT01xxM156N；印度为 INDIRLTLT01STM），为当月日度收益率的月均值。中国大陆不在 OECD 序列中，改用中债国债收益率曲线 10 年期的日度收盘值（经东方财富数据中心获取，2002 年 1 月 4 日至 2026 年 12 月 9 日，共 6,228 个交易日），按同样方法算成月均值；2026 年 12 月不满一个月，未计入。</li>
+      <li><b>政策利率</b>：国际清算银行（BIS）Central bank policy rates 数据库，月末值。美国为联邦基金目标区间中值；欧元区为欧洲央行主要再融资利率，1999 年前德、法、意及 2001 年前希腊为本国央行利率；中国大陆在 BIS 中 2019 年 8 月前为 1 年期贷款基准利率，之后为 1 年期贷款市场报价利率（LPR）。这两者都是银行贷款利率，不是人民银行的操作利率（7 天逆回购利率，2025 年 5 月起为 1.4%，同期 1 年期 LPR 为 3.0%，两者相差约 1.6 个百分点），因此中国大陆的利差比用操作利率算出的明显偏低；韩国基准利率始于 1999 年 5 月；印度 1990 年代为银行利率，后为回购利率。</li>
+      <li><b>利差口径</b>：收益率是月均值，政策利率是月末值。月中调息时两者有半个月左右的时间错位，单月利差可能偏差 0.1–0.3 个百分点，但不影响长期走势判断。</li>
+      <li><b>中国大陆早期数据</b>：2002–2005 年中债曲线样本较少，日度值波动明显偏大（个别交易日偏离当月中位数达 0.6–0.9 个百分点，2006 年以后除 2008 年金融危机期间外都在 0.4 个百分点以内），月均值已经能平滑大部分噪音，但这几年的月度起伏仍应谨慎解读。</li>
+      <li><b>频率</b>：10 年期收益率有日度数据，但这里统一用月度。原因是本次能可靠获取的日度数据源大多被访问限制挡住了，用月度数据也能保证各国口径一致。</li>
+      <li><b>缺失数据处理</b>：一律断开，不做插值。序列起点不同（意大利 1991 年 3 月、希腊 1997 年 6 月、韩国 2000 年 10 月、中国大陆 2002 年 1 月、印度 2011 年 12 月）的，就从各自起点开始画，不往前推算。希腊 2015 年 7 月因资本管制、市场停摆没有报价，日本数段没有政策利率，图上都在这些地方断开。</li>
+      <li><b>结构性断点</b>：希腊 2012 年 3 月完成私人部门债务重组（PSI），前后的债券并非同一批，2012 年的峰值反映的是违约风险定价，不宜与其他国家直接比较。</li>
+      <li><b>通胀</b>：OECD 主要经济指标中的 CPI 总指数同比（经 FRED 获取，序列代码 CPALTT01xxM659N；澳大利亚为季度序列 CPALTT01AUQ659N），各国官方统计口径，未经季节调整。OECD 在 2025 年改用新的 CPI 分类口径后，这套序列停止更新：美国、希腊、中国大陆到 2025 年 4 月，德、英、法、意、加、印到 2025 年 3 月，澳大利亚到 2025 年第一季度，韩国到 2023 年 11 月，日本到 2021 年 6 月。通胀图和「收益率 − 通胀」利差图在这些时间之后没有数据，不做外推。</li>
+      <li><b>「收益率 − 通胀」利差的含义</b>：用当期通胀近似未来通胀，是常见的简化做法；它衡量的是「事后」实际利率，和通胀挂钩债（如美国 TIPS）给出的「事前」实际收益率不是一回事，通胀快速变化时两者差距会很大（例如 2022 年）。</li>
+      <li><b>未收录</b>：中国台湾、新加坡、巴西、沙特。它们不在 OECD 这套序列里，其他来源本次没有取得。另外，中国大陆（2002 年起）、新加坡（约 1998 年起）、巴西本币 10 年期（约 2000 年代中期起）、沙特（约 2017 年起）的序列本身都不满 30 年。</li>
+    </ul>
+  </details>
+</div>
+
+<script>
+window.YL_CODES = ['US','DE','JP','GB','FR','IT','CA','AU','KR','GR','IN','CN'];
+window.YL_NAMES = {US:'美国',DE:'德国',JP:'日本',GB:'英国',FR:'法国',IT:'意大利',CA:'加拿大',AU:'澳大利亚',KR:'韩国',GR:'希腊',IN:'印度',CN:'中国大陆'};
+window.YL_STATE = {sel: new Set(window.YL_CODES), from: null};
+window.ylColor = (i) => dash.colors[i % dash.colors.length];
+window.ylDash = (i) => (i >= dash.colors.length ? '5 3' : null);
+
+dash.calc('spread', {
+  inputs: ['yields', 'policy'],
+  title: '长短端利差（10 年期收益率 − 政策利率）',
+  description: '按月对齐两张表，同一经济体两端都有数据时相减，单位为百分点；任一端缺失则为空。',
+  fn: (yields, policy) => {
+    const codes = ['US','DE','JP','GB','FR','IT','CA','AU','KR','GR','IN','CN'];
+    const has = (v) => v !== null && v !== undefined && v !== '';
+    const byDate = {};
+    policy.forEach((r) => { byDate[String(r.date).slice(0, 10)] = r; });
+    return yields.map((y) => {
+      const d = String(y.date).slice(0, 10);
+      const p = byDate[d] || {};
+      const row = {date: d};
+      codes.forEach((c) => {
+        row[c] = has(y[c]) && has(p[c]) ? Math.round((Number(y[c]) - Number(p[c])) * 1000) / 1000 : null;
+      });
+      return row;
+    });
+  },
+});
+
+dash.calc('summary', {
+  inputs: ['yields', 'policy'],
+  title: '各经济体最新值与覆盖范围',
+  description: '每个经济体 10 年期收益率最后一个有数据的月份、该月收益率、同月政策利率与利差、与 12 个月前之差，以及收益率序列起点。',
+  fn: (yields, policy) => {
+    const names = {US:'美国',DE:'德国',JP:'日本',GB:'英国',FR:'法国',IT:'意大利',CA:'加拿大',AU:'澳大利亚',KR:'韩国',GR:'希腊',IN:'印度',CN:'中国大陆'};
+    const has = (v) => v !== null && v !== undefined && v !== '';
+    const pol = {};
+    policy.forEach((r) => { pol[String(r.date).slice(0, 7)] = r; });
+    return Object.keys(names).map((code) => {
+      const pts = yields.filter((r) => has(r[code])).map((r) => ({d: String(r.date).slice(0, 7), v: Number(r[code])}));
+      if (!pts.length) return null;
+      const last = pts[pts.length - 1];
+      const [y, m] = last.d.split('-');
+      const prev = pts.find((p) => p.d === `${Number(y) - 1}-${m}`);
+      const pr = pol[last.d] && has(pol[last.d][code]) ? Number(pol[last.d][code]) : null;
+      return {
+        economy: code,
+        name: names[code],
+        latestMonth: last.d,
+        yield: Math.round(last.v * 100) / 100,
+        policy: pr,
+        spread: pr === null ? null : Math.round((last.v - pr) * 100) / 100,
+        chg12: prev ? Math.round((last.v - prev.v) * 100) / 100 : null,
+        start: pts[0].d,
+      };
+    }).filter(Boolean);
+  },
+});
+
+dash.calc('extremes', {
+  inputs: ['yields'],
+  title: '最新可比月份的最高与最低',
+  description: '取至少一半经济体都已有数据的最近一个月，比较该月各经济体的 10 年期收益率，给出最高和最低的两个。',
+  fn: (yields) => {
+    const names = {US:'美国',DE:'德国',JP:'日本',GB:'英国',FR:'法国',IT:'意大利',CA:'加拿大',AU:'澳大利亚',KR:'韩国',GR:'希腊',IN:'印度',CN:'中国大陆'};
+    const codes = Object.keys(names);
+    const has = (v) => v !== null && v !== undefined && v !== '';
+    for (let i = yields.length - 1; i >= 0; i--) {
+      const r = yields[i];
+      const at = codes.filter((c) => has(r[c])).map((c) => ({economy: c, name: names[c], yield: Math.round(Number(r[c]) * 100) / 100}));
+      if (at.length * 2 < codes.length) continue;
+      at.sort((a, b) => b.yield - a.yield);
+      const month = String(r.date).slice(0, 7);
+      const hi = at[0], lo = at[at.length - 1];
+      return [
+        {rank: 'max', economy: hi.economy, name: hi.name, yield: hi.yield, month},
+        {rank: 'min', economy: lo.economy, name: lo.name, yield: lo.yield, month},
+      ];
+    }
+    return [];
+  },
+});
+
+dash.calc('spreadstat', {
+  inputs: ['spread'],
+  title: '最新可比月份利差为负的经济体数',
+  description: '取至少一半经济体都有利差的最近一个月，统计有利差的经济体数和其中利差为负的个数。',
+  fn: (spread) => {
+    const codes = ['US','DE','JP','GB','FR','IT','CA','AU','KR','GR','IN','CN'];
+    const has = (v) => v !== null && v !== undefined && v !== '';
+    for (let i = spread.length - 1; i >= 0; i--) {
+      const r = spread[i];
+      const vals = codes.filter((c) => has(r[c])).map((c) => Number(r[c]));
+      if (vals.length * 2 < codes.length) continue;
+      return [{month: String(r.date).slice(0, 7), total: vals.length, inverted: vals.filter((v) => v < 0).length}];
+    }
+    return [];
+  },
+});
+
+dash.calc('realspread', {
+  inputs: ['yields', 'inflation'],
+  title: '收益率减通胀的利差',
+  description: '每个经济体每月的 10 年期收益率减去同月 CPI 同比（百分点）。澳大利亚 CPI 为季度数据，用该季度 3 个月收益率的均值减季度 CPI，记在季度首月。',
+  fn: (yields, inflation) => {
+    const codes = ['US','DE','JP','GB','FR','IT','CA','AU','KR','GR','IN','CN'];
+    const has = (v) => v !== null && v !== undefined && v !== '';
+    const key = (d) => String(d).slice(0, 7);
+    const ymap = {};
+    yields.forEach((r) => { ymap[key(r.date)] = r; });
+    const shift = (k, n) => { const [y, m] = k.split('-').map(Number); const t = y * 12 + (m - 1) + n; return `${Math.floor(t / 12)}-${String(t % 12 + 1).padStart(2, '0')}`; };
+    return inflation.map((c) => {
+      const k = key(c.date);
+      const out = {date: String(c.date).slice(0, 10)};
+      codes.forEach((code) => {
+        out[code] = null;
+        if (!has(c[code])) return;
+        const cpi = Number(c[code]);
+        if (code === 'AU') {
+          const ys = [0, 1, 2].map((n) => ymap[shift(k, n)]).filter((r) => r && has(r.AU)).map((r) => Number(r.AU));
+          if (ys.length === 3) out.AU = Math.round((ys.reduce((a, b) => a + b, 0) / 3 - cpi) * 100) / 100;
+          return;
+        }
+        const yr = ymap[k];
+        if (yr && has(yr[code])) out[code] = Math.round((Number(yr[code]) - cpi) * 100) / 100;
+      });
+      return out;
+    }).filter((r) => codes.some((code) => r[code] !== null));
+  },
+});
+
+document.querySelectorAll('.yl-chip').forEach((lab) => {
+  const input = lab.querySelector('input');
+  const sw = lab.querySelector('.yl-sw');
+  if (!input) return;
+  const i = window.YL_CODES.indexOf(input.value);
+  if (sw && i >= 0) sw.style.background = window.ylColor(i);
+  input.addEventListener('change', () => {
+    if (input.checked) window.YL_STATE.sel.add(input.value); else window.YL_STATE.sel.delete(input.value);
+    ['chart', 'policychart', 'spreadchart', 'cpichart', 'realspreadchart'].forEach((n) => dash.draw(n));
+  });
+});
+document.querySelectorAll('.yl-btn[data-from]').forEach((btn) => {
+  btn.addEventListener('click', () => {
+    window.YL_STATE.from = btn.getAttribute('data-from') || null;
+    document.querySelectorAll('.yl-btn[data-from]').forEach((b) => b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'));
+    ['chart', 'policychart', 'spreadchart', 'cpichart', 'realspreadchart'].forEach((n) => dash.draw(n));
+  });
+});
+</script>
+
+<script>
+function ylSkel(el, status) { if (status !== 'loading') el.classList.remove('dash-skeleton'); }
+
+function ylLineChart(el, sourceId, opts) {
+  const res = dash.data(sourceId);
+  ylSkel(el, res.status);
+  if (res.status !== 'ok' || !Array.isArray(res.data)) {
+    el.replaceChildren();
+    const msg = document.createElement('div');
+    msg.className = 'yl-msg';
+    msg.textContent = res.status === 'error' ? '数据加载失败。' : '—';
+    el.append(msg);
+    return;
+  }
+  const codes = window.YL_CODES;
+  const parse = d3.utcParse('%Y-%m-%d');
+  const from = window.YL_STATE.from ? parse(window.YL_STATE.from) : null;
+  const rows = res.data
+    .map((r) => {
+      const o = {date: parse(String(r.date).slice(0, 10))};
+      codes.forEach((c) => { const v = r[c]; o[c] = (v === null || v === undefined || v === '') ? null : Number(v); });
+      return o;
+    })
+    .filter((r) => r.date && (!from || r.date >= from));
+  const sel = codes.filter((c) => window.YL_STATE.sel.has(c));
+
+  el.replaceChildren();
+  const vals = [];
+  rows.forEach((r) => sel.forEach((c) => { if (r[c] !== null) vals.push(r[c]); }));
+  if (!rows.length || !sel.length || !vals.length) {
+    const msg = document.createElement('div');
+    msg.className = 'yl-msg';
+    msg.textContent = sel.length ? '所选范围内没有数据。' : '请至少选择一个经济体。';
+    el.append(msg);
+    return;
+  }
+
+  const W = Math.max(280, el.clientWidth || 600);
+  const H = Math.round(Math.max(280, Math.min(480, W * 0.62)));
+  const m = {top: 12, right: 14, bottom: 28, left: 44};
+  const lo = Math.min(0, d3.min(vals)), hi = Math.max(0, d3.max(vals));
+  const x = d3.scaleUtc().domain(d3.extent(rows, (r) => r.date)).range([m.left, W - m.right]);
+  const y = d3.scaleLinear().domain([lo, hi]).nice().range([H - m.bottom, m.top]);
+  const nT = Math.max(3, Math.floor(H / 60));
+
+  const svg = d3.select(el).append('svg')
+    .attr('viewBox', `0 0 ${W} ${H}`).attr('height', H)
+    .attr('role', 'img')
+    .attr('aria-label', `${opts.label}月度折线图：${sel.map((c) => window.YL_NAMES[c]).join('、')}`);
+
+  svg.append('g').attr('class', 'yl-grid').attr('transform', `translate(${m.left},0)`)
+    .call(d3.axisLeft(y).ticks(nT).tickSize(-(W - m.left - m.right)).tickFormat(''))
+    .call((g) => g.select('.domain').remove());
+  svg.append('g').attr('transform', `translate(${m.left},0)`)
+    .call(d3.axisLeft(y).ticks(nT).tickFormat((d) => d + opts.unit))
+    .call((g) => g.select('.domain').remove());
+  svg.append('g').attr('transform', `translate(0,${H - m.bottom})`)
+    .call(d3.axisBottom(x).ticks(Math.max(2, Math.floor(W / 90))).tickFormat(d3.utcFormat('%Y')));
+  if (lo < 0) svg.append('line').attr('class', 'yl-zero').attr('x1', m.left).attr('x2', W - m.right).attr('y1', y(0)).attr('y2', y(0));
+
+  // Each series is drawn point to point and broken where the gap between two
+  // observations exceeds 1.6x its usual step: a missing month breaks a monthly
+  // line, while a quarterly series (Australian CPI) still connects quarter to quarter.
+  const ser = {};
+  sel.forEach((c) => {
+    const i = codes.indexOf(c);
+    const pts = rows.filter((r) => r[c] !== null).map((r) => ({d: r.date, v: r[c]}));
+    const steps = [];
+    for (let k = 1; k < pts.length; k++) steps.push(pts[k].d - pts[k - 1].d);
+    const step = steps.length ? d3.median(steps) : 31 * 864e5;
+    ser[c] = {pts, step};
+    const segs = [];
+    let cur = [];
+    pts.forEach((p, k) => {
+      if (k > 0 && p.d - pts[k - 1].d > step * 1.6) { if (cur.length) segs.push(cur); cur = []; }
+      cur.push(p);
+    });
+    if (cur.length) segs.push(cur);
+    const line = d3.line().x((p) => x(p.d)).y((p) => y(p.v));
+    segs.forEach((seg) => {
+      if (seg.length === 1) {
+        svg.append('circle').attr('cx', x(seg[0].d)).attr('cy', y(seg[0].v)).attr('r', 1.8).style('fill', window.ylColor(i));
+        return;
+      }
+      svg.append('path').datum(seg).attr('fill', 'none')
+        .style('stroke', window.ylColor(i)).attr('stroke-width', 1.5)
+        .attr('stroke-dasharray', window.ylDash(i)).attr('stroke-linejoin', 'round')
+        .attr('d', line);
+    });
+  });
+  const bisP = d3.bisector((p) => p.d).right;
+
+  const guide = svg.append('line').attr('y1', m.top).attr('y2', H - m.bottom)
+    .style('stroke', 'var(--cds-chart-reference)').attr('stroke-width', 1).style('display', 'none');
+  const tip = document.createElement('div');
+  tip.className = 'yl-tip';
+  tip.hidden = true;
+  el.append(tip);
+  const fmtM = d3.utcFormat('%Y 年 %-m 月');
+  const bis = d3.bisector((r) => r.date).center;
+
+  function show(evt) {
+    const rect = el.getBoundingClientRect();
+    const px = (evt.clientX - rect.left) * (W / rect.width);
+    const r = rows[bis(rows, x.invert(px))];
+    if (!r) return;
+    const gx = x(r.date);
+    guide.attr('x1', gx).attr('x2', gx).style('display', null);
+    tip.replaceChildren();
+    const d = document.createElement('div'); d.className = 'yl-tip-d'; d.textContent = fmtM(r.date); tip.append(d);
+    const at = {};
+    sel.forEach((c) => {
+      const s = ser[c];
+      if (!s) return;
+      const j = bisP(s.pts, r.date) - 1;
+      const p = j >= 0 ? s.pts[j] : null;
+      if (p && r.date - p.d < s.step * 0.9) at[c] = p.v;
+    });
+    Object.keys(at).sort((a, b) => at[b] - at[a]).forEach((c) => {
+      const row = document.createElement('div'); row.className = 'yl-tip-r';
+      const nm = document.createElement('span');
+      const sw = document.createElement('i'); sw.style.background = window.ylColor(codes.indexOf(c));
+      nm.append(sw, document.createTextNode(window.YL_NAMES[c] + (ser[c].step > 40 * 864e5 ? '（季度）' : '')));
+      const v = document.createElement('span');
+      v.textContent = (opts.signed && at[c] > 0 ? '+' : '') + at[c].toFixed(2) + opts.unit;
+      row.append(nm, v); tip.append(row);
+    });
+    if (tip.childNodes.length === 1) { const n = document.createElement('div'); n.textContent = '无数据'; tip.append(n); }
+    tip.hidden = false;
+    const left = gx * (rect.width / W);
+    const tw = tip.offsetWidth;
+    tip.style.left = (left + 12 + tw > rect.width ? Math.max(0, left - 12 - tw) : left + 12) + 'px';
+    tip.style.top = '8px';
+  }
+  svg.append('rect').attr('x', m.left).attr('y', m.top).attr('width', W - m.left - m.right).attr('height', H - m.top - m.bottom)
+    .attr('fill', 'transparent').style('cursor', 'crosshair')
+    .on('pointermove', show).on('pointerdown', show)
+    .on('pointerleave', () => { tip.hidden = true; guide.style('display', 'none'); });
+}
+
+dash.draw('chart', (el) => ylLineChart(el, 'yields', {label: '10 年期国债收益率', unit: '%'}));
+dash.draw('policychart', (el) => ylLineChart(el, 'policy', {label: '央行政策利率', unit: '%'}));
+dash.draw('spreadchart', (el) => ylLineChart(el, 'spread', {label: '10 年期收益率与政策利率之差', unit: '', signed: true}));
+dash.draw('cpichart', (el) => ylLineChart(el, 'inflation', {label: 'CPI 同比通胀率', unit: '%'}));
+dash.draw('realspreadchart', (el) => ylLineChart(el, 'realspread', {label: '10 年期收益率与 CPI 同比之差', unit: '', signed: true}));
+
+dash.draw('tbl', (tb) => {
+  const res = dash.data('summary');
+  tb.replaceChildren();
+  if (res.status !== 'ok' || !Array.isArray(res.data)) {
+    if (res.status === 'error') {
+      const tr = document.createElement('tr'); const td = document.createElement('td');
+      td.colSpan = 7; td.className = 'yl-msg'; td.textContent = '数据加载失败。'; tr.append(td); tb.append(tr);
+    }
+    return;
+  }
+  const f2 = d3.format('.2f');
+  const sgn = (v) => (v === null ? '—' : (v > 0 ? '+' : '') + f2(v));
+  res.data.slice().sort((a, b) => b.yield - a.yield).forEach((r) => {
+    const tr = document.createElement('tr');
+    tr.setAttribute('data-key', r.economy);
+    const cells = [
+      [r.name, ''], [r.latestMonth, ''], [f2(r.yield), 'r'],
+      [r.policy === null ? '—' : f2(r.policy), 'r'],
+      [sgn(r.spread), r.spread !== null && r.spread < 0 ? 'r neg' : 'r'],
+      [sgn(r.chg12), 'r'], [r.start, ''],
+    ];
+    cells.forEach(([t, cls]) => { const td = document.createElement('td'); td.textContent = t; if (cls) td.className = cls; tr.append(td); });
+    tb.append(tr);
+  });
+});
+
+function ylText(name, source, field, rank, fmt) {
+  dash.draw(name, (el) => {
+    const res = dash.data(source);
+    ylSkel(el, res.status);
+    const rows = res.status === 'ok' && Array.isArray(res.data) ? res.data : [];
+    const row = rank ? rows.find((r) => r.rank === rank) : rows[0];
+    el.textContent = row ? fmt(row[field]) : '—';
+  });
+}
+ylText('lastmonth', 'extremes', 'month', 'max', (v) => { const [y, m] = String(v).split('-'); return `${y} 年 ${Number(m)} 月`; });
+ylText('maxname', 'extremes', 'name', 'max', (v) => v);
+ylText('maxval', 'extremes', 'yield', 'max', (v) => Number(v).toFixed(2));
+ylText('minname', 'extremes', 'name', 'min', (v) => v);
+ylText('minval', 'extremes', 'yield', 'min', (v) => Number(v).toFixed(2));
+ylText('spcount', 'spreadstat', 'total', null, (v) => String(v));
+ylText('spneg', 'spreadstat', 'inverted', null, (v) => String(v));
+</script>
